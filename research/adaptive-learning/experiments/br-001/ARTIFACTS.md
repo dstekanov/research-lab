@@ -17,3 +17,17 @@ The first command retrieves public text and metadata into .local/sources and val
 | Behavioral ZIP | `cannonBehavData_forDryad.zip`, 1,337,958 bytes, MD5 `235fad11706c1b93c7a12b55fcde5757` per Dryad. Verified against Dryad and Zenodo. SHA-256 `62ab36d9dc0c223be0d7cfaf852c0559f77b172f9f8d7636cc022745f53187e6` independently obtained with shasum and Python. |
 
 The anonymous API download returned HTTP 401. The individual file stream returned HTTP 403. The [laboratory resource page](https://sites.brown.edu/mattlab/resources/) referred back to Dryad. Selecting the individual ZIP in a browser opened login. No EEG data files were requested from Dryad. The second attempt used the [public Zenodo mirror](https://zenodo.org/records/5034463/files/cannonBehavData_forDryad.zip?download=1). Its API confirmed the original Dryad DOI, CC0 designation and matching digest. All member CRC checks and the 39-record schema check passed. Do not put credentials or raw data in Git.
+
+## Evidence inventory
+
+| Record | Inspect |
+|---|---|
+| [Plan](PLAN.md) and [scout](SCOUT.md) | Prespecified methods, comparators, exclusions and code locators |
+| [Source checker](sources.py) and [environment](requirements.txt) | Input pins, mirror retrieval and exact library versions |
+| [Primary code](analyze.py) and [output](results.json) | counts, bounds, estimates, comparison and fixed_interaction |
+| [Independent code](audit.py) and [output](audit.json) | counts, primary coefficient statistics and fit diagnostics |
+| [Checks](verify.py) and [tests](test_analysis.py) | Audit tolerances, saved results and numerical identities |
+| [Report](report.html), [template](template.html.in) and [renderer](render.py) | Self-contained HTML, [six slopes](coefficients.svg) and [conditional effects](contexts.svg) |
+| [Review trail](README.md#review-trail) and [log](../../log.md) | Separate review decisions, chronology and links to proposals |
+
+The behavioral source code is an independent Python implementation of the model described in the publication and public MATLAB repository. No original MATLAB files or raw records are redistributed. Use [SHA256SUMS](SHA256SUMS) to check the analysis files and reviewed outputs from this directory with `shasum -a 256 -c SHA256SUMS`.
