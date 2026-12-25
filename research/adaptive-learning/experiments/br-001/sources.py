@@ -13,6 +13,8 @@ CACHE = ROOT / ".local" / "sources"
 ZIP = "cannonBehavData_forDryad.zip"
 ARCHIVE_MD5 = "235fad11706c1b93c7a12b55fcde5757"
 SIZE = 1_337_958
+ARCHIVE_SHA = "62ab36d9dc0c223be0d7cfaf852c0559f77b172f9f8d7636cc022745f53187e6"
+ZENODO = "https://zenodo.org/records/5034463/files/" + ZIP + "?download=1"
 COMMIT = "ed500ff28129c7d9a021fe167782bc07ebf7c23d"
 REPO = "learning-memory-and-decision-lab/NassarBrucknerFrank_eLife_2019"
 ARTICLE = "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-46975-v2.xml"
@@ -86,6 +88,7 @@ def verify_zip(path):
         hashlib.md5(data, usedforsecurity=False).hexdigest() == ARCHIVE_MD5,
         "Dryad digest mismatch",
     )
+    require(hashlib.sha256(data).hexdigest() == ARCHIVE_SHA, "SHA-256 mismatch")
     with zipfile.ZipFile(path) as archive:
         require(archive.testzip() is None, "Damaged archive")
     print(
@@ -96,12 +99,27 @@ def verify_zip(path):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--download",
+        action="store_true",
+        help="Fetch only the behavioral ZIP from Zenodo if missing",
+    )
     parser.add_argument("--metadata-only", action="store_true")
     parser.add_argument("--archive", type=Path, default=ROOT / "setup-local" / ZIP)
     args = parser.parse_args()
     try:
         verify_sources()
         if not args.metadata_only:
+            if args.download and not args.archive.exists():
+                with urllib.request.urlopen(ZENODO, timeout=90) as response:
+                    data = response.read(SIZE + 1)
+                require(
+                    hashlib.sha256(data).hexdigest() == ARCHIVE_SHA,
+                    "Unexpected mirror content",
+                )
+                args.archive.parent.mkdir(exist_ok=True, parents=True)
+                with args.archive.open("xb") as target:
+                    target.write(data)
             verify_zip(args.archive)
     except (OSError, ValueError, KeyError, zipfile.BadZipFile, ET.ParseError) as error:
         raise SystemExit(f"BLOCKED  {error}")
