@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="165" viewBox="0 0 760 165" role="img" aria-label="Surprise effects by context, Figure 2 supplement 1"><title>Surprise effects by context, Figure 2 supplement 1</title>
+<rect width="760" height="165" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#17322f" font-size="17">
+<g fill="#546962" font-size="13" font-weight="bold"><text x="14" y="21">MODERATOR</text><text x="205" y="21">MEAN AND 95% CI</text><text x="740" y="21" text-anchor="end">MEAN</text></g>
+<path d="M207.00 31 V134" stroke="#dbe5e1" stroke-width="1.3"/><text x="207.00" y="156" font-size="15" fill="#4c655d" text-anchor="middle">-0.5</text>
+<path d="M315.75 31 V134" stroke="#dbe5e1" stroke-width="1.3"/><text x="315.75" y="156" font-size="15" fill="#4c655d" text-anchor="middle">-0.25</text>
+<path d="M424.50 31 V134" stroke="#52665e" stroke-width="1.3"/><text x="424.50" y="156" font-size="15" fill="#4c655d" text-anchor="middle">0</text>
+<path d="M533.25 31 V134" stroke="#dbe5e1" stroke-width="1.3"/><text x="533.25" y="156" font-size="15" fill="#4c655d" text-anchor="middle">0.25</text>
+<path d="M642.00 31 V134" stroke="#dbe5e1" stroke-width="1.3"/><text x="642.00" y="156" font-size="15" fill="#4c655d" text-anchor="middle">0.5</text>
+<g fill="#b64517" font-weight="bold"><title>Changepoint 0.38446 [0.28441, 0.48451]</title><text x="14" y="62">Changepoint</text><path d="M548.22 56 H635.26 M548.22 50 v12 M635.26 50 v12" stroke="#b64517" stroke-width="3"/><circle cx="591.74" cy="56" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="62" text-anchor="end">+0.3845</text></g>
+<g fill="#205c9c" font-weight="bold"><title>Oddball -0.33030 [-0.43136, -0.22925]</title><text x="14" y="111">Oddball</text><path d="M236.86 105 H324.78 M236.86 99 v12 M324.78 99 v12" stroke="#205c9c" stroke-width="3"/><circle cx="280.82" cy="105" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="111" text-anchor="end">-0.3303</text></g>
+</g></svg>

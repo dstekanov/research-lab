@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When should surprise change a prediction? · BR-001</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152f2c;background:#f7f7f2;font:17px/1.6 system-ui,sans-serif}
+main,header,footer{max-width:1080px;padding:0 5%;margin:auto}
+header{padding-top:32px;padding-bottom:32px}
+nav,.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center}
+nav{padding-bottom:18px;border-bottom:2px solid #214a40}
+nav,.eyebrow,.meta{font:700 12px/1.6 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+.eyebrow{color:#79511b;margin:36px 0 0}.eyebrow:before{content:"";display:inline-block;background:#b55221;width:9px;height:9px;border-radius:50%;margin-right:9px}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.035em}
+h1{font-size:clamp(40px,6vw,72px);max-width:780px;margin:12px 0 20px}
+h2{font-size:clamp(30px,4vw,42px);margin:14px 0 20px}
+h3{font-size:19px;line-height:1.3;margin:.6em 0}p{max-width:78ch;margin:0 0 1em}
+.lead{font-size:clamp(19px,2.3vw,23px);line-height:1.45;max-width:68ch}
+section{border-top:1px solid #b5c6bd;padding:34px 0}
+figure{background:white;margin:22px 0;border:1px solid #d4e1db;padding:clamp(8px,2.4vw,26px);border-radius:8px}
+svg{width:100%;display:block;height:auto}figcaption,.note,footer{font-size:14px;color:#415d57}
+figcaption{margin:14px 12px 0}a{color:#12594e;text-underline-offset:3px}
+.stats{background:#113f37;color:#fff;display:grid;grid-template-columns:repeat(3,1fr);padding:25px 28px;border-radius:8px;gap:18px;margin-top:30px}
+.stats strong{font:normal 35px Georgia,serif;display:block}.stats span{font-size:14px;color:#d5ebe1}
+.meta{color:#386256}.cols{display:grid;gap:28px;grid-template-columns:1fr 1fr}
+.scroll{overflow-x:auto;max-width:100%}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:12px 9px;border-bottom:1px solid #c5d3cb;text-align:right}th:first-child{text-align:left}thead{background:#e3eee8}tbody tr:nth-child(5){background:#fff2d7}
+.miss{color:#943711;font-weight:bold}.ok{color:#155a4d}.note{margin-top:14px}
+aside{border-left:4px solid #ba5022;padding:12px 20px;background:#fff3e4;margin:22px 0}
+pre{overflow:auto;padding:16px;background:#e7eee8;font-size:14px}code{overflow-wrap:anywhere}footer{padding-bottom:48px}
+@media(max-width:680px){.stats,.cols{grid-template-columns:1fr;gap:10px}.stats strong{font-size:28px}.stats{padding:18px}.scroll svg{min-width:615px}body{font-size:16px}nav{font-size:11px}figure{margin-inline:-4px}}
+@media print{body{font-size:11pt;background:white}main,header,footer{padding:0;max-width:none}figure,table,.stats,aside{break-inside:avoid}table{font-size:8pt}td,th{padding:6px 3px}.stats{color:#17322f;background:white;border:1px solid}.stats span{color:#17322f}h1{font-size:36pt}h2{font-size:23pt}section{padding:18px 0}}
+</style></head>
+<body><header>
+<nav><span>Research Lab &nbsp; / &nbsp; BR-001</span><span>Behavioral reproduction &nbsp; · &nbsp; 25 Dec 2026</span></nav>
+<p class="eyebrow">Directional agreement · Partial numerical agreement</p>
+<h1>When should surprise change a prediction?</h1>
+<p class="lead">People gave surprising observations more weight when the target could suddenly move. When an unusual observation could be a one-off outlier, they gave it less weight. Two calculations recovered this pattern in the original sample.</p>
+<div class="stats"><div><strong>39</strong><span>participants in both contexts</span></div><div><strong>17,089</strong><span>eligible shield updates</span></div><div><strong>+0.7148</strong><span>mean interaction coefficient</span></div></div>
+</header>
+<main>
+<section><div class="meta">01 &nbsp; / &nbsp; The behavioral result</div>
+<h2>Surprise had opposite effects</h2>
+<p>Participants positioned a shield to catch a cannonball. In one context the cannon could abruptly change its aim. In the other the aim drifted gradually, while occasional shots landed at random. The question was how strongly the next shield movement followed the latest prediction error.</p>
+<figure><div class="scroll"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="165" viewBox="0 0 760 165" role="img" aria-label="Surprise effects by context, Figure 2 supplement 1"><title>Surprise effects by context, Figure 2 supplement 1</title>
+<rect width="760" height="165" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#17322f" font-size="17">
+<g fill="#546962" font-size="13" font-weight="bold"><text x="14" y="21">MODERATOR</text><text x="205" y="21">MEAN AND 95% CI</text><text x="740" y="21" text-anchor="end">MEAN</text></g>
+<path d="M207.00 31 V134" stroke="#dbe5e1" stroke-width="1.3"/><text x="207.00" y="156" font-size="15" fill="#4c655d" text-anchor="middle">-0.5</text>
+<path d="M315.75 31 V134" stroke="#dbe5e1" stroke-width="1.3"/><text x="315.75" y="156" font-size="15" fill="#4c655d" text-anchor="middle">-0.25</text>
+<path d="M424.50 31 V134" stroke="#52665e" stroke-width="1.3"/><text x="424.50" y="156" font-size="15" fill="#4c655d" text-anchor="middle">0</text>
+<path d="M533.25 31 V134" stroke="#dbe5e1" stroke-width="1.3"/><text x="533.25" y="156" font-size="15" fill="#4c655d" text-anchor="middle">0.25</text>
+<path d="M642.00 31 V134" stroke="#dbe5e1" stroke-width="1.3"/><text x="642.00" y="156" font-size="15" fill="#4c655d" text-anchor="middle">0.5</text>
+<g fill="#b64517" font-weight="bold"><title>Changepoint 0.38446 [0.28441, 0.48451]</title><text x="14" y="62">Changepoint</text><path d="M548.22 56 H635.26 M548.22 50 v12 M635.26 50 v12" stroke="#b64517" stroke-width="3"/><circle cx="591.74" cy="56" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="62" text-anchor="end">+0.3845</text></g>
+<g fill="#205c9c" font-weight="bold"><title>Oddball -0.33030 [-0.43136, -0.22925]</title><text x="14" y="111">Oddball</text><path d="M236.86 105 H324.78 M236.86 99 v12 M324.78 99 v12" stroke="#205c9c" stroke-width="3"/><circle cx="280.82" cy="105" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="111" text-anchor="end">-0.3303</text></g>
+</g></svg></div>
+<figcaption>Aggregate reconstruction of Figure 2, supplement 1. Each point is a mean coefficient for signed prediction error × model surprise in one context. Whiskers show nominal 95% intervals across people. The vertical line marks zero.</figcaption></figure>
+<p>In the changepoint context, the effect of surprise was positive, <b>+0.3845</b> [0.2844, 0.4845]. In the oddball context it was negative, <b>−0.3303</b> [−0.4314, −0.2292]. A single pooled estimate, +0.0271 [−0.0426, 0.0968], obscures this difference. Its uncertainty leaves room for effects on either side of zero.</p>
+</section>
+<section><div class="meta">02 &nbsp; / &nbsp; Primary test</div>
+<h2>One number missed the planned tolerance</h2>
+<p>The mean difference in surprise slopes was 0.71477 (SEM 0.07159, 95% CI 0.56985 to 0.85969). The participant-level test gave <b>t(38) = 9.98459</b>, two-sided p = 3.56 × 10⁻¹². The paper reports 0.71, SEM 0.07 and t = 9.9.</p>
+<aside><b>Decision under the frozen plan</b><br>The mean and SEM were within ±0.005. The difference in t was 0.08459, above the ±0.05 limit. The direction passed. The full numerical test failed.</aside>
+<figure><div class="scroll"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="361" viewBox="0 0 760 361" role="img" aria-label="Figure 2F coefficients excluding the intercept"><title>Figure 2F coefficients excluding the intercept</title>
+<rect width="760" height="361" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#17322f" font-size="17">
+<g fill="#546962" font-size="13" font-weight="bold"><text x="14" y="21">MODERATOR</text><text x="205" y="21">MEAN AND 95% CI</text><text x="740" y="21" text-anchor="end">MEAN</text></g>
+<path d="M207.00 31 V330" stroke="#dbe5e1" stroke-width="1.3"/><text x="207.00" y="352" font-size="15" fill="#4c655d" text-anchor="middle">-0.2</text>
+<path d="M279.50 31 V330" stroke="#52665e" stroke-width="1.3"/><text x="279.50" y="352" font-size="15" fill="#4c655d" text-anchor="middle">0</text>
+<path d="M352.00 31 V330" stroke="#dbe5e1" stroke-width="1.3"/><text x="352.00" y="352" font-size="15" fill="#4c655d" text-anchor="middle">0.2</text>
+<path d="M424.50 31 V330" stroke="#dbe5e1" stroke-width="1.3"/><text x="424.50" y="352" font-size="15" fill="#4c655d" text-anchor="middle">0.4</text>
+<path d="M497.00 31 V330" stroke="#dbe5e1" stroke-width="1.3"/><text x="497.00" y="352" font-size="15" fill="#4c655d" text-anchor="middle">0.6</text>
+<path d="M569.50 31 V330" stroke="#dbe5e1" stroke-width="1.3"/><text x="569.50" y="352" font-size="15" fill="#4c655d" text-anchor="middle">0.8</text>
+<path d="M642.00 31 V330" stroke="#dbe5e1" stroke-width="1.3"/><text x="642.00" y="352" font-size="15" fill="#4c655d" text-anchor="middle">1</text>
+<g fill="#385c60" font-weight="bold"><title>Prediction error 0.58366 [0.50141, 0.66591]</title><text x="14" y="62">Prediction error</text><path d="M461.26 56 H520.89 M461.26 50 v12 M520.89 50 v12" stroke="#385c60" stroke-width="3"/><circle cx="491.08" cy="56" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="62" text-anchor="end">+0.5837</text></g>
+<g fill="#385c60" font-weight="bold"><title>Context 0.08643 [0.03068, 0.14219]</title><text x="14" y="111">Context</text><path d="M290.62 105 H331.04 M290.62 99 v12 M331.04 99 v12" stroke="#385c60" stroke-width="3"/><circle cx="310.83" cy="105" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="111" text-anchor="end">+0.0864</text></g>
+<g fill="#385c60" font-weight="bold"><title>Uncertainty 0.44723 [0.32782, 0.56664]</title><text x="14" y="160">Uncertainty</text><path d="M398.34 154 H484.91 M398.34 148 v12 M484.91 148 v12" stroke="#385c60" stroke-width="3"/><circle cx="441.62" cy="154" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="160" text-anchor="end">+0.4472</text></g>
+<g fill="#385c60" font-weight="bold"><title>Surprise 0.02708 [-0.04264, 0.09680]</title><text x="14" y="209">Surprise</text><path d="M264.04 203 H314.59 M264.04 197 v12 M314.59 197 v12" stroke="#385c60" stroke-width="3"/><circle cx="289.32" cy="203" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="209" text-anchor="end">+0.0271</text></g>
+<g fill="#105e50" font-weight="bold"><title>Surprise × context 0.71477 [0.56985, 0.85969]</title><text x="14" y="258">Surprise × context</text><path d="M486.07 252 H591.14 M486.07 246 v12 M591.14 246 v12" stroke="#105e50" stroke-width="3"/><circle cx="538.60" cy="252" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="258" text-anchor="end">+0.7148</text></g>
+<g fill="#385c60" font-weight="bold"><title>Hit -0.07855 [-0.12463, -0.03247]</title><text x="14" y="307">Hit</text><path d="M234.32 301 H267.73 M234.32 295 v12 M267.73 295 v12" stroke="#385c60" stroke-width="3"/><circle cx="251.03" cy="301" r="7" stroke="white" stroke-width="1.5"/><text x="740" y="307" text-anchor="end">-0.0786</text></g>
+</g></svg></div>
+<figcaption>Figure 2F, aggregate reconstruction. The first row is the signed error slope. Subsequent rows show its interactions with each listed moderator. All six are raw coefficients with participant-level 95% intervals. Individual points are omitted.</figcaption></figure>
+<h3>Published and recalculated values</h3>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Term</th><th>Paper β ± SEM</th><th>Port β ± SEM</th><th>Paper t</th><th>Port t</th><th>Paper p</th><th>Port p</th><th>Missed limits</th></tr></thead><tbody><tr><th scope="row">Prediction error</th><td>0.58 ± 0.04</td><td>0.5837 ± 0.0406</td><td>14.4</td><td>14.3658</td><td>6 × 10⁻¹⁷</td><td>6.119e-17</td><td><span class="ok">Pass</span></td></tr>
+<tr><th scope="row">Context</th><td>0.08 ± 0.02</td><td>0.0864 ± 0.0275</td><td>3.1</td><td>3.1385</td><td>0.003</td><td>0.003278</td><td><span class="miss">mean, SEM</span></td></tr>
+<tr><th scope="row">Uncertainty</th><td>—</td><td>0.4472 ± 0.0590</td><td>7.5</td><td>7.5820</td><td>4 × 10⁻⁹</td><td>4.068e-09</td><td><span class="miss">t</span></td></tr>
+<tr><th scope="row">Surprise</th><td>0.03 ± 0.03</td><td>0.0271 ± 0.0344</td><td>0.8</td><td>0.7863</td><td>0.43</td><td>0.4366</td><td><span class="ok">Pass</span></td></tr>
+<tr><th scope="row">Surprise × context</th><td>0.71 ± 0.07</td><td>0.7148 ± 0.0716</td><td>9.9</td><td>9.9846</td><td>4 × 10⁻¹²</td><td>3.564e-12</td><td><span class="miss">t</span></td></tr>
+<tr><th scope="row">Hit</th><td>—</td><td>-0.0786 ± 0.0228</td><td>-3.4</td><td>-3.4507</td><td>0.001</td><td>0.001385</td><td><span class="miss">t</span></td></tr>
+<tr><th scope="row">Changepoint</th><td>0.38 ± 0.05</td><td>0.3845 ± 0.0494</td><td>7.7</td><td>7.7792</td><td>2 × 10e-9</td><td>2.227e-09</td><td><span class="miss">t</span></td></tr>
+<tr><th scope="row">Oddball</th><td>-0.33 ± 0.05</td><td>-0.3303 ± 0.0499</td><td>-6.6</td><td>-6.6167</td><td>8 × 10e-8</td><td>8.154e-08</td><td><span class="ok">Pass</span></td></tr></tbody></table></div>
+<p class="note">The last two rows come from a separate fit. Dashes indicate no mean and SEM target in the comparison. P values are descriptive. The text reports 6 × 10⁻¹⁷ for prediction error while the caption prints 10⁻¹⁷. The supplement’s unusual “10e” notation is retained as printed. Only the interaction was the primary test. Secondary intervals have no multiplicity adjustment.</p>
+</section>
+<section><div class="meta">03 &nbsp; / &nbsp; Methods and verification</div>
+<h2>Two routes from the archive to the estimate</h2>
+<div class="cols">
+<div><h3>Primary implementation</h3><p>Each person completed eight 60-trial blocks. We computed signed angles as the argument of a ratio of unit complex numbers. Prediction error was outcome minus current shield position. Update was next minus current shield position.</p>
+<p>We removed 312 terminal trials and 1,319 additional trials immediately following an oddball. No additional rows were nonfinite. Zero updates stayed in the sample. No binning or averages of update-to-error ratios entered the fit.</p></div>
+<div><h3>Independent implementation</h3><p>A second Codex context read the same archive, using block matrices, run lengths and log odds. It optimized the cosine sum with SLSQP and solved separately for concentration. The primary program used joint L-BFGS-B optimization.</p>
+<p>All inclusion counts agreed. Primary t was <b>9.98458995</b> versus <b>9.98459005</b>. The difference of about 0.00000011 is below the audit tolerance of 0.001. Both implementations share the plan and Python libraries.</p></div>
+</div>
+<h3>Model and uncertainty</h3>
+<p>At each block start relative uncertainty was 0.99. A recursive model compared uniform event likelihood with Gaussian predictive density. It incorporated drift only for oddballs. Context, relative uncertainty, surprise and shield hit were centered within each participant before selection. The regression predicted updates from an intercept, signed error, and error multiplied by each centered variable and by the product of surprise and context.</p>
+<p>We fitted von Mises errors with zero uniform mixing, bounded coefficients and concentration, then tested each participant coefficient across 39 people with 38 degrees of freedom. Two concentration estimates reached 100. No location coefficient reached its bound. The supplemental fit replaced the pooled and interaction terms with separate surprise slopes. It reuses the same observations.</p>
+<h3>Why the numerical gap remains open</h3>
+<p>We followed centered binary context coding in the authors’ program. The prose describes ±1 coding. Simple rescaling would leave the t ratio unchanged. The MATLAB prior floor makes the specified log prior constant. Decimal truncation is consistent with some discrepancies but would turn the recalculated error slope t of 14.3658 into 14.3, conflicting with 14.4. No original optimizer trace or live MATLAB comparison was available.</p>
+<p>The original scalar event rate used full-session event labels. Replacing it with the planned fixed 0.14 gave a similar interaction of 0.71149 (t = 9.99019). Both runs used retrospective centering and label-based exclusions. The data cannot establish online predictive performance, a neural mechanism or an AI memory rule.</p>
+</section>
+<section><div class="meta">04 &nbsp; / &nbsp; Evidence and reuse</div>
+<h2>Reproduce the calculation</h2>
+<p>The original <a href="https://doi.org/10.5061/dryad.570pf8n">Dryad dataset</a> was retrieved from <a href="https://zenodo.org/records/5034463">Zenodo record 5034463</a>. Only the 1,337,958-byte behavioral ZIP was used. Its MD5 matched both catalogs. ZIP integrity checks passed.</p>
+<p class="note">SHA-256 &nbsp; <code>62ab36d9dc0c223be0d7cfaf852c0559f77b172f9f8d7636cc022745f53187e6</code></p>
+<p>From the <a href="https://github.com/dstekanov/research-lab/tree/main/research/adaptive-learning/experiments/br-001">experiment directory</a> with a clean Python 3.11.9 virtual environment, run</p>
+<pre>python -m pip install -r requirements.txt
+python sources.py --download
+python verify.py
+python -m unittest -v test_analysis
+python render.py</pre>
+<p class="note">The verifier runs both calculations into a temporary directory. The renderer uses reviewed aggregate JSON. The HTML and SVG figures require no network access to view.</p>
+<p><a href="https://elifesciences.org/articles/46975#fig2">Nassar, Bruckner &amp; Frank · eLife (2019)</a> &nbsp; · &nbsp; <a href="https://github.com/learning-memory-and-decision-lab/NassarBrucknerFrank_eLife_2019/tree/ed500ff28129c7d9a021fe167782bc07ebf7c23d">Original MATLAB</a> &nbsp; · &nbsp; <a href="https://github.com/dstekanov/research-lab/blob/940fa5c0e697d500a19c50321c7c51e3f2cb24c6/research/adaptive-learning/experiments/br-001/PLAN.md">Frozen plan</a></p>
+</section>
+</main><footer><b>AI disclosure.</b> Codex Desktop coordinated this reproduction, ported the model and prepared this report. Separate Codex contexts performed the independent calculation, scientific review and referee review. They share a platform and published targets. The work has no independent human peer review and no new sample.</footer>
+</body></html>
