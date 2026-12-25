@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "blocks": 312,
+    "coefficient_bound_hits": 0,
+    "concentration_bound_hits": 2,
+    "concentration_upper_bound_hits": 2,
+    "error_exact_180": 0,
+    "error_near_180_negative": 1,
+    "error_near_180_positive": 1,
+    "fits": 39,
+    "nonfinite_excluded_after_terminal": 0,
+    "oddball_flags": 1360,
+    "outcomes_360": 26,
+    "participants": 39,
+    "positive_definite_beta_hessian": 39,
+    "post_oddball_also_terminal": 29,
+    "post_oddball_excluded_after_finite": 1319,
+    "retained": 17089,
+    "retained_abs_update_below_half_degree": 5303,
+    "retained_changepoint": 9204,
+    "retained_equal_predictions": 5274,
+    "retained_exact_zero_updates": 5030,
+    "retained_oddball": 7885,
+    "terminal_excluded": 312,
+    "terminal_oddball_flags": 12,
+    "trials": 18720,
+    "update_exact_180": 0,
+    "update_near_180_negative": 1,
+    "update_near_180_positive": 3
+  },
+  "max_projected_gradient": 1.1381997769050953e-05,
+  "md5": "235fad11706c1b93c7a12b55fcde5757",
+  "primary": {
+    "ci95": [
+      0.5698459952309105,
+      0.8596863265999777
+    ],
+    "df": 38,
+    "mean": 0.7147661609154441,
+    "n": 39,
+    "p_two_sided": 3.5635826963444704e-12,
+    "sd": 0.4470602419039733,
+    "sem": 0.0715869311757389,
+    "t": 9.984590052627947
+  },
+  "sha256": "62ab36d9dc0c223be0d7cfaf852c0559f77b172f9f8d7636cc022745f53187e6"
+}
