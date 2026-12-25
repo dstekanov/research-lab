@@ -1,0 +1,6 @@
+Apply Ihor Kendiukhov's four tests. Who in this field asks this question and where? Compare the nearest empirical results, including contradictory ones. Give citations with a checked page, figure or passage, year and link. Log queries, date and gaps. State the delta from existing work, including "replication only" if appropriate. Show what a negative result changes, a feasible cheap test, the beneficiary and competing approach. Look across cognitive science, agent evaluation and software testing. If you cannot actually check the primary source or access required materials, say BLOCKED. Never infer novelty from a short search.
+## Interest
+## Novelty
+## Feasibility
+## Utility
+## Sources and search limits

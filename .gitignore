@@ -1,0 +1,17 @@
+/setup-local/
+/.local/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+*.zip
+*.mat
+*.set
+*.fdt
+*.log
+*.stderr
+*.stdout
+.ruff_cache/
+.pytest_cache/
+*.cookies
