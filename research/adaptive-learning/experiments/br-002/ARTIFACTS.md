@@ -25,3 +25,21 @@ The 100 C entries describe complete group refits. No individual coefficient, tri
 The [protocol freeze](https://github.com/dstekanov/research-lab/commit/f95af519c7b2c45ddd264bcacf9242ef60a40c0d) preceded [implementation](https://github.com/dstekanov/research-lab/commit/c18208ebc2e303a1c50c9716c1b9ad3fbaede53e) and the [first executor result](https://github.com/dstekanov/research-lab/commit/fdd4f9a3c093607a0abcc38c0bd74def23b8a157). After reporting, a module-resolution check found that importing the executor first could cause callers to resolve the parent renderer and verifier. The sole maintenance change to the executor restores the Python module search path after loading the parent model. No estimation code changed.
 
 On 2026-12-27 UTC, 20:04:12–20:04:33, a local rerun with that change used the same [E1 command](RESULTS.md#commands-and-pins) and a fresh ignored output path. It took 20.01 seconds wall time. The new file matched the original byte for byte, SHA-256 `29eac3833eb6134bf80c959fa61709faa2e1376763500d72707a9f18c0a043e9`. All 13 [numerical](test_sensitivity.py) and [package](test_package.py) checks passed with the archive, including reversed test module order. A local Chrome inspection covered the standalone report at 1220 × 910 and 390 × 840. The final layouts fit both viewport widths.
+
+## Derived reviewer quantities
+
+For percentages and maxima in the reviews, use the stored means and counts. No participant-level file is needed. Run in this directory.
+
+```sh
+python3 - <<'PY'
+import json
+r = json.load(open("results.json"))
+a, b = r["A"], r["B"]
+print("Percent eligible oddball rows excluded", 100*r["counts"]["after_oddball"]/r["counts"]["B"]["oddball"])
+print("Percent of change from oddball slope", 100*(b["oddball"]["mean"]-a["oddball"]["mean"])/r["paired"]["mean"])
+print("Percent higher circular loss", 100*(b["dispersion"]["restored"]/b["dispersion"]["other_oddball"]-1))
+print("Maximum absolute C minus B", max(map(abs, r["controls"]["mean_differences"])))
+PY
+```
+
+The [methods audit](AUDIT.md) reconciles the frozen blind report and executor results. Scientific assessment used a separate packet without the audit. The referee, ideas and strategy stages used fresh Codex sessions. Their public copies replace private links with the reviewed records. Access to private manifests is unnecessary to reproduce the scientific comparisons. These are AI reviews on one shared dataset.
