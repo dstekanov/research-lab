@@ -128,3 +128,24 @@ fail closed. Socket timeout and elapsed body-read checks use 1–60 seconds
 retries (default 0) for transient failures with exponential delays.
 Scout pauses a provider after denial or rate limiting. Empty, truncated,
 unavailable or changed APIs cannot establish dataset absence.
+
+## BR-001 · 2026-12-27 UTC
+
+[Reviewed discovery manifest](BR-001.json) records the DOI search and explicit check separately. Both matched the existing behavioral file to the public Zenodo catalog. Use the live commands above with `--cache --retries 1` to refresh each lookup. API response bytes and timestamps can change. A plain quoted DOI had missed the record during development. The field-specific search found it. Anonymous access to Dryad metadata succeeded. We did not retest the historical download denial.
+
+The coordinator also simulated a denied origin with a live Zenodo search. This hybrid check used a stub for Dryad alone. All network adapters separately returned valid metadata responses. The OSF title probe returned no hits. The official author adapter consumed a local synthetic catalog. None of these probes selected a substitute file. The manifest includes a bounded projection of the wider catalog attempts and omits unrelated candidate metadata.
+
+```sh
+python3 -B -m discovery scout --live --cache --timeout 8 --doi 10.5061/dryad.570pf8n
+python3 -B -m discovery scout --live --cache --provider osf --title 'Statistical context dictates the relationship between feedback-related EEG signals and learning'
+python3 -B - <<'PY'
+from discovery import discover, transport
+def reader(url, event):
+    if event["step"] == "dryad":
+        raise transport.Failure("access_denied")
+    return transport.Reader(online=True)(url, event)
+r = discover(reader=reader)
+assert r["attempts"][0]["status"] == "access_denied"
+assert any(c.get("record") == 5034463 and c["pins_agree"] for c in r["candidates"])
+PY
+```
