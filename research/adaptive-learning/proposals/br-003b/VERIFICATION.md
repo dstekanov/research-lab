@@ -1,0 +1,13 @@
+# Local design verification · 27 December 2026 UTC
+
+No behavioral run. No external inference, API-key probe, paid compute, reviewer model, publication or controller transition. Base, source and controller revision 3694bc169cb0813b785f87ce8a705f41e93821da. The 14 queue tests use an isolated fake command. No lab.py run on the research queue. One Codex context performed all work. No independent reviewer had access under this scope.
+
+## Environment and attempts
+
+* 22:15–22:18 UTC. Clean main and origin agreed, checked worktrees and read the private queue status. The chat attachment list was empty. Retrieved the exact file in the open research-lab project, then matched the supplied Downloads path by SHA-256 a0ddd083c84adb80afbc0afe87cd96caf5f7414045bafa6fab16edc942817762. Initial commit failed for missing Git identity. Used the existing Codex attribution for individual commands only. No Git setting changes.
+* 22:18–22:33 UTC. Search plan, expanded [retrieval manifest](SOURCES.json) and [search gaps](SEARCH-LOG.md). Direct source reading with Python 3.12.4, requests 2.32.2, Beautiful Soup 4.12.3 and PyMuPDF 1.26.7. The earlier S55 abstract hash differs from the PDF by construction. Verified the change of medium. No use of individual human observations.
+* 22:23 UTC P1. The first CPU run stopped with incompatible shapes (8,) and (20000,) before joint output. Preserved preliminary tables outside Git. Corrected the axis selection in the interval width calculation. P2 at 22:23–22:24 used unchanged inputs, 351 cells and 14.82 CPU seconds. The separate sign-count calculation and numerical t integration agreed within checks. [Version history](REVIEW/CHANGES.md).
+* 22:35–22:38 UTC P3. Rebuilt the revised 362-cell grid and revised price ledger. The zero-operation cost floor now precludes advance. P4 at 22:41–22:42 followed an extreme-endpoint test failure and resource warnings in the comparison reader. The rerun used 28.55 CPU seconds. Same selected sample sizes. No retry against experimental data.
+* Numerical stack macOS 26.7.3 arm64, CPython 3.11.9, NumPy 1.26.4, SciPy 1.14.0. [Reproduction commands](REPRODUCE.md) and [frozen synthetic RNG](STATISTICAL-PLAN.md). Browser stack Playwright 1.49.1, Chrome 160.0.8195.45. Local offline rendering at 1440, 1024, 390 and 320 pixels passed selection, keyboard, graph, overflow and external request checks.
+
+No live catalog tests, human-data studies or behavioral pilot were part of this check. No peer review, model compatibility, tokenizer calibration, actual account rate limits or production safety assurance. Estimates exclude human wages. Replaying the arithmetic does not validate the assumed data-generating law.

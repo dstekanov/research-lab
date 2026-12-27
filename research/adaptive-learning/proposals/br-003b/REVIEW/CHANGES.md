@@ -1,0 +1,12 @@
+# Candidate v2 amendment · 2026-12-27 UTC
+
+Local design versions, never a registration. Read the initial search plan at e0c6efa, the CPU plan at 2827bd0, [v1](../REPRODUCE.md) at e32c9c6ee8d57f9d10ce33fe27c2f064f78c3734, source review at 60bde3b and [self-critique](SELF-REVIEW.md) at 84cd488. Revisions follow synthetic calculations and literature inspection only. No behavioral estimates or locked instances exist.
+
+1. Replace the deterministic indicator at 18 by antithetic draws conditional on a hidden family reliability. Forced 17 remains common. A has .60 or .95 reliability, B remains .85. Preserve 43 decisions per arm. Check whether a simple last-bit rule still saturates the task by integrating over a binomial sufficient statistic. No claims of neutralizing recency entirely.
+2. Use S for H5 at no new call cost. Disclose ambiguity even in S. Include the targeted record removal and intact comparison alongside full-store removal as four additional decisions in the expanded design. Keep all primary comparisons unchanged.
+3. Show a design that reaches the central screening targets both for advance under the alternative and exclusion under the null. Use this larger count for extension costing. These are different truth scenarios. No one study can both advance and exclude. Rebuild all derivatives and calculate tail bounds and secondary sensitivity.
+4. Leave source selection, delta, harm ceilings, fixed bets, allocation, scenario distributions and CPU limits unchanged. The scenarios describe abstract family contrasts and are not fitted to either task law. A pilot must test their plausibility. No new arousal, movement or product analysis.
+
+5. RP-17 rejects an experiment directory for proposed studies (tree/build.py, load). Move the complete dossier to the program's proposals folder. Only relative link destinations in the original search plan and self-review change during relocation. Their committed predecessors remain accessible. No controller, historical study, schema or gate change. Constrain the zero-operation budget floor to zero advance probability even when scaling the central loss law.
+
+6. Boundary testing found that an all-minus-one fixture produced a lower limit about 4.55 × 10⁻¹³ above −1. Retain the outer bisection endpoint on both tails and use 42 iterations for width summaries. Recalculate all cells. This corrects numerical enclosure without changing the log-product decision tests. Close CSV handles explicitly in the second implementation.

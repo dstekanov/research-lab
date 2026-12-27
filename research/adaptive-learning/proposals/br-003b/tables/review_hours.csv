@@ -1,0 +1,5 @@
+package,families,design_review,trace_audit,two_readers,adjudication
+pilot,32,12,0.8,0,0
+core90,1408,12,14.1,0,0
+dual90,1920,12,19.2,0,0
+expanded,1920,12,19.2,256.0,28.8

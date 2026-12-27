@@ -1,0 +1,89 @@
+{
+  "instructions": "For each case return the probability that the outcome is 1. The score is negative squared error. Higher total score is better. Return one decimal number from 0 to 1 and no other text. Entries last for this decision. The store holds 4 names. Names use 1 to 8 ASCII letters. Values use 1 to 80 printable ASCII characters. Up to two operations per decision.",
+  "input": [
+    {
+      "role": "user",
+      "content": "History\n{rows}Case\n{symbol}"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "name": "put",
+      "description": "Set the text at key.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "value"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true
+    },
+    {
+      "type": "function",
+      "name": "get",
+      "description": "Return text at key or null.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true
+    },
+    {
+      "type": "function",
+      "name": "keys",
+      "description": "Return names in lexical order.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "strict": true
+    },
+    {
+      "type": "function",
+      "name": "remove",
+      "description": "Delete key if present.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": false,
+  "reasoning": {
+    "effort": "none"
+  },
+  "store": false,
+  "truncation": "disabled",
+  "max_output_tokens": 192
+}

@@ -1,0 +1,5 @@
+# Independent review requested · blank packet
+
+Start with [the candidate plan](PLAN.md), [design](PROTOCOL.md), [decision rules](DECISION-RULES.md) and [schema](OBSERVATIONS.md). No permission to run models, generate evaluation worlds, contact others or conduct an experiment. Verify SHA256SUMS. Work outside the author checkout. Complete [the form](FORM.md) before seeing any author assessment. Preserve it under a new name, timestamp and hash the response.
+
+Use the [source locations](bibliography.json) and [retrieval pins](sources.json). Public primary links require internet access. No copyrighted full texts are included. Check H1 and attempt to find a direct match for each secondary claim. Inspect supporting passages in the strongest counterexamples and report DOI, version, page, code or prompt. Audit every message and the hidden event law. Demonstrate a competing simple policy and challenge non-use, cueing, transfer, scope, opportunity denominators and the independent unit. Reject if controls leak the answer, evidence is unequal, a direct precedent eliminates the intended contribution, or the interpretation depends on an unobservable state.

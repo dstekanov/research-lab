@@ -1,0 +1,5 @@
+# Independent review requested · blank packet
+
+Start with [the candidate plan](PLAN.md), [design](PROTOCOL.md), [decision rules](DECISION-RULES.md) and [schema](OBSERVATIONS.md). No permission to run models, generate evaluation worlds, contact others or conduct an experiment. Verify SHA256SUMS. Work outside the author checkout. Complete [the form](FORM.md) before seeing any author assessment. Preserve it under a new name, timestamp and hash the response.
+
+Read [the statistical assumptions](STATISTICS.md). Derive the signed nulls and bounded inversions independently. Compute joint 80% and 90% grid sizes and mean widths for the three dispersion levels. Find the required precision to exclude useful gain when the mean is zero. Check nominal coverage, dependence, missing bounds, severe-event treatment, the analytic ceiling, and an alternative test. Use synthetic mathematical contrasts only. Reject if a boundary can cause false advance above .025, the unit is wrong, the screen cannot be reproduced or the distribution makes a planning target implausible. Report numeric discrepancies before interpretation.

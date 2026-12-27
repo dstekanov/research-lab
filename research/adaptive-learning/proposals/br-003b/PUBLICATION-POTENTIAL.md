@@ -1,0 +1,10 @@
+# Six questions before considering a paper
+
+1. **What has been found?** Only a design constraint, a prior-work comparison and scenario calculations. A known last-bit rule saturates the original design. The revision introduces measurable information in the prefix. Whether optional notes help is open.
+2. **Why would it matter?** A system owner choosing between replay and a persistent notebook needs to know whether any advantage survives protection of unchanged knowledge, cost and first-action error. A well-bounded negative can save complexity.
+3. **Who has already done what?** [TEPA Fig. 2](https://arxiv.org/pdf/2608.07429v2#page=6) tests memory pollution, [BeliefMem pp. 4–6](https://arxiv.org/pdf/2605.05583v2#page=5) encodes alternatives and [task-specific agent memory Table 3](https://arxiv.org/pdf/2609.29144v2#page=9) isolates retrieval scope. [The comparison](NOVELTY-H4-H6.md) narrows the claim.
+4. **What could be contributed?** A reproducible, information-matched estimate of the deployment effect, a pre-feedback endpoint and multiple harm vetoes under voluntary storage. A transfer or cognitive acquisition claim requires stronger evidence. Comparative advantage over a simpler benchmark is uncertain.
+5. **What could overturn it?** A direct precedent changes the priority case. Leakage, saturated replay, no exposure, imprecise harm bounds or a prompt-only effect would undermine attribution. Preserve a precise negative and report all assigned units. An invalid design cannot be reported as a null.
+6. **What format fits?** At present an internal design note and review packet. A prospectively reviewed protocol could eventually suit a registered report if a venue accepts this scope. After independent replication a methods paper, benchmark note or negative-result report may be defensible. Check venue scope, pre-outcome requirements, licenses, AI disclosure and data-sharing rights at that time. No journal choice, submission or hosting is authorized.
+
+One Codex context prepared the design, source synthesis, statistical code, verification and self-critique. No new model session, external expert endorsement or independent human review.
