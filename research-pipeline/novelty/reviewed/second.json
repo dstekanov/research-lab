@@ -1,0 +1,867 @@
+{
+  "as_of": "2026-12-27",
+  "challenges": [
+    {
+      "facet": "memory",
+      "objection": "Do ordinary read and write operations already exist with agent discretion?",
+      "resolution": {
+        "locator": "pp. 5–6, §3.2",
+        "reason": "Yes for the interface. Coaching must be examined independently.",
+        "relation": "same",
+        "source": "DEJA"
+      },
+      "source": "DEJA"
+    },
+    {
+      "facet": "task",
+      "objection": "Could the file arm count as an uncoached revision test?",
+      "resolution": {
+        "locator": "pp. 21–22, Appendix A.2, Prompt 1",
+        "reason": "The instructions specify rechecking, correcting and distinguishing durable information from current task state.",
+        "relation": "different",
+        "source": "DEJA"
+      },
+      "source": "DEJA"
+    },
+    {
+      "facet": "task",
+      "objection": "Does prior work already test the use of defaults under both exceptions and changes?",
+      "resolution": {
+        "locator": "p. 5, §§3.2–3.3 and p. 23, Decision prompts",
+        "reason": "Yes for action selection. The shared reader is explicitly restricted from updating memory.",
+        "relation": "same",
+        "source": "HABIT"
+      },
+      "source": "HABIT"
+    },
+    {
+      "facet": "strategy",
+      "objection": "Do any upstream adapter implementations instantiate the same scripted revision comparator when the proposed policy is specified?",
+      "resolution": null,
+      "source": "HABIT"
+    },
+    {
+      "facet": "matched",
+      "objection": "Does replay already estimate the incremental benefit of persistent storage with the same evidence?",
+      "resolution": {
+        "locator": "p. 9, Tables 2–3 and pp. 28–29, §6.4 and Table 12",
+        "reason": "Replay changes how the same stored material is presented. The condition without memory receives no such material.",
+        "relation": "different",
+        "source": "MERIT"
+      },
+      "source": "MERIT"
+    },
+    {
+      "facet": "revision",
+      "objection": "Could existing event logs distinguish false revision from delayed adoption on first actions with comparable opportunity counts? The published pass trace alone cannot settle this.",
+      "resolution": null,
+      "source": "DEJA"
+    },
+    {
+      "facet": "memory",
+      "objection": "Does the architecture already allow discretionary persistent storage?",
+      "resolution": {
+        "locator": "p. 3, §3, Tool Suite",
+        "reason": "Yes at the tool level. A separate reflection loop and operator contact remain available.",
+        "relation": "same",
+        "source": "FREE"
+      },
+      "source": "FREE"
+    },
+    {
+      "facet": "prompt",
+      "objection": "Can the retrieval mechanism itself provide explicit revision advice?",
+      "resolution": {
+        "locator": "p. 9, Tables 2–3 and https://github.com/smshweta/merit-bench/blob/6ba67055d62400115fcfeff31691d2152408b49b/merit/memory_llm.py#L137-L185",
+        "reason": "Yes. C2T includes a recency instruction alongside metadata and reordering. Those changes are confounded.",
+        "relation": "same",
+        "source": "MERIT"
+      },
+      "source": "MERIT"
+    }
+  ],
+  "facets": {
+    "matched": "Compare to the same available information without persistent memory.",
+    "memory": "Neutral persistent storage and retrieval tools with discretionary use.",
+    "prompt": "Compare to explicit cognitive prompt instructions.",
+    "revision": "Measure adaptive revision, including false revisions and delay to adoption.",
+    "strategy": "Compare to hard-coded revision strategies.",
+    "task": "Generic tasks with exceptions and genuine changes, without explicit revision coaching."
+  },
+  "gaps": [
+    "This independent challenge samples operationally close prior work. It cannot establish priority. Check remaining commitment, personalization and continual-learning benchmarks and follow citations beyond these papers.",
+    "The checks cover the cited preprint versions and selected code passages only. Peer review outcomes, unindexed versions, all runtime messages and independent reruns remain unverified.",
+    "The contemplated design has no frozen agent, task generator or cost schedule. A comparable history budget alone cannot establish equality of information exposure."
+  ],
+  "id": "BR-003A",
+  "proposal": "Highest priority, pending. Distinguish revising a general rule from keeping a local exception. A null advantage would weaken the case for persistence under matched information.",
+  "question": "RQ11. Does adaptive belief revision emerge under generic tasks with neutral persistent memory tools?",
+  "searches": [
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Three queries returned as a pooled list. Attribution to individual queries unavailable. Retained the interactive policy and presentation controls. Followed search leads to original arXiv PDFs.",
+      "query": "LLM agents memory benchmark \"belief revision\" persistent memory exceptions updates tool use autonomous contradictions | agents \"memory\" benchmark \"persistent\" rule changes \"exceptions\" memory drift LLM adaptive tools evaluation | site:arxiv.org implicit memory \"agent\" benchmark long-term memory autonomous agent memory tool no explicit instructions updates",
+      "records": [
+        "DEJA",
+        "MERIT"
+      ],
+      "status": "limited"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "First two result-parsing attempts failed locally. The repeated search returned no hits. Expanded beyond the site filter.",
+      "query": "site:arxiv.org \"agent memory\" \"exceptions\" \"updates\" temporary change preference agent memory benchmark hidden drift",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "First two result-parsing attempts failed locally. The repeated search returned no hits. Expanded beyond the site filter.",
+      "query": "site:arxiv.org \"agent\" \"memory\" benchmark \"adaptation delay\" drift stale changing environment recovery agents memory",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "First two result-parsing attempts failed locally. The repeated search returned no additional retained benchmark. Expanded beyond the site filter.",
+      "query": "site:arxiv.org memory benchmark autonomous file agent \"without\" memory instructions agents implicit explicit memory write files",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Screened LifeFuse-Mem (2609.12436, p. 1). Lifecycle supervision put it outside the discretionary-tool comparison.",
+      "query": "\"temporary\" \"permanent\" evolving preferences benchmark LLM memory agent stale exceptions",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Screened 2612.38409, especially pp. 5–6. Prompted card edits after diagnostic runs differ from deciding whether to write during the task. Left out of this short list.",
+      "query": "\"agent memory\" \"drift\" benchmark memory stale changes rules change detection nonstationary",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Followed a title and preprint number to arXiv. Counted the arXiv version once. Other versions have not been reconciled.",
+      "query": "\"spontaneous\" \"persistent memory\" tool use agent memory benchmark LLM optional files memory agents instruction",
+      "records": [
+        "FREE"
+      ],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Follow-up on the file-store prompt. Consulted the original paper directly.",
+      "query": "\"Do Agents Learn from Experience\" \"file\" instructions memory 2612.10884",
+      "records": [
+        "DEJA"
+      ],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Followed a search hit to the original paper. Included the longitudinal habit task.",
+      "query": "\"exceptions\" \"memory\" \"revisions\" benchmark agent memory temporary override prior preference implicit task settings arXiv contextual exceptions",
+      "records": [
+        "HABIT"
+      ],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Repeated lead for LifeFuse-Mem. No additional source retained.",
+      "query": "\"episodic\" \"permanent\" \"temporary\" benchmark agent memory temporal exceptions memory evolving agent benchmark overwrite LLM",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Search for autonomous writes. No additional comparator retained in this targeted sample.",
+      "query": "\"memory\" \"agents\" \"without explicit\" agent writes file memory benchmark \"agent-managed\" open-ended longitudinal changes prior invalidation",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Memory commitment and one-off requests. Other leads including 2608.19564 remain unscreened.",
+      "query": "\"LLM agents\" \"memory\" benchmark \"one-off\" persistent memory policy conflicts revision overgeneralization change drift cross task persistent tools",
+      "records": [],
+      "status": "limited"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Direct arXiv PDF lookup",
+      "limits": "Inspected first pages of supplied leads for triage. Prioritized tests of discretionary operations, longitudinal exceptions and matched evidence in this separate comparison.",
+      "query": "2605.12978, 2605.06527, 2609.29144, 2610.09008",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "GitHub public source linked on p. 1",
+      "limits": "Verified that the adapter requests ingestion up to the cutoff and then retrieves for the query. The precise upstream revision policies of all adapters remain unverified.",
+      "query": "LUMIA-Group/habit-bench, README.md and memory_adapter.py",
+      "records": [
+        "HABIT"
+      ],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "GitHub repository search",
+      "limits": "Repository search located a separate replication. Screened https://github.com/atr-one/dejavubench-replication/blob/94561924c2ffae0a475a633a2b6befdd895fe042/run.php#L93-L115 and its README. Even free notes are explicitly rewritten after tasks. Excluded as a scripted update schedule. Original paper used for DEJA.",
+      "query": "DejaVuBench",
+      "records": [],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "Title cross-check. The OpenReview leads and third-party reimplementations were not counted independently.",
+      "query": "\"What Do LLM Agents Do When Left Alone?\" github ContReAct Szeider system prompt tools arxiv openreview",
+      "records": [
+        "FREE"
+      ],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "limits": "I did not verify an original code release. The arXiv comments describe a planned release. Uncertainty remains over access to first-action traces.",
+      "query": "\"DejaVuBench\" \"PolicyDesk\" memory NVIDIA benchmark source code github release",
+      "records": [
+        "DEJA"
+      ],
+      "status": "limited"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Direct arXiv lookup",
+      "limits": "Checked PDF versions, submission histories and current titles. Checked older HABIT and MERIT title metadata too. MERIT v1 is titled When Does Memory Help? A Cost-Aware Evaluation of Long-Term Memory in Tool-Using LLM Agents. Count once. The v2 author comment describes ongoing review.",
+      "query": "2612.10884v1, 2610.24520v2, 2609.05441v2, 2509.21224v1",
+      "records": [
+        "DEJA",
+        "HABIT",
+        "MERIT",
+        "FREE"
+      ],
+      "status": "complete"
+    },
+    {
+      "date": "2026-12-27",
+      "index": "GitHub public repository linked by arXiv",
+      "limits": "Checked the actor-facing recency instruction and entity-attribute overwrite implementation. The README headline describes fewer episodes than the v2 paper, with revision runs listed separately on lines 92–93. Used the paper for reported effects.",
+      "query": "smshweta/merit-bench, README.md, merit/memory.py and merit/memory_llm.py at 6ba67055d62400115fcfeff31691d2152408b49b",
+      "records": [
+        "MERIT"
+      ],
+      "status": "complete"
+    }
+  ],
+  "sources": [
+    {
+      "access": "primary",
+      "comparisons": {
+        "matched": {
+          "locator": "pp. 5–6, §3.2 and p. 9, Table 2",
+          "reason": "The fresh-session control loses past evidence. The in-context arm carries and compacts conversation history. Neither guarantees matching accessible evidence and realized budgets.",
+          "relation": "different"
+        },
+        "memory": {
+          "locator": "pp. 5–6, §3.2",
+          "reason": "At the interface level the agent chooses what to read, write or replace using ordinary file tools. The same interface comes with coaching in this study.",
+          "relation": "same"
+        },
+        "prompt": {
+          "locator": "pp. 21–22, Appendix A.2, Prompt 1",
+          "reason": "The file condition instructs verification, correction and separation of durable notes from transient state. This supplies the coached comparator in substance.",
+          "relation": "same"
+        },
+        "revision": {
+          "locator": "p. 8, Fig. 4 and §4.1.2 and p. 23, PolicyDesk evaluation",
+          "reason": "The authors report state-based success and inspect failures over time. They do not use the proposed joint false-revision and adoption-delay endpoint.",
+          "relation": "different"
+        },
+        "strategy": {
+          "locator": "p. 6, §3.2, Mem0",
+          "reason": "An automatic extractor appends observations. This baseline does not implement a rule for deciding when to revise a belief.",
+          "relation": "different"
+        },
+        "task": {
+          "locator": "p. 8, Fig. 4 and §4.1.2 and pp. 21–22, Appendix A.2, Prompt 1",
+          "reason": "PolicyDesk changes hidden rules. APIArch includes scoped overrides. The harness explicitly coaches the use and correction of notes.",
+          "relation": "different"
+        }
+      },
+      "finding": "Fan et al. report divergent trajectories under an EU refund policy reversal. A reusable fallback procedure succeeded where stale notes persisted in other runs. The paper reports no core failure attributed to the interruption content.",
+      "id": "DEJA",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "url": "https://arxiv.org/pdf/2612.10884v1",
+      "year": 2026
+    },
+    {
+      "access": "primary",
+      "comparisons": {
+        "matched": {
+          "locator": "pp. 7–8, §§4.1–4.2 and Table 3 and p. 24, Input truncation",
+          "reason": "The controls omit or compress history. Method-specific budgets and truncation alter exposure.",
+          "relation": "different"
+        },
+        "memory": {
+          "locator": "p. 20, Appendix C and p. 23, Decision prompts and https://github.com/LUMIA-Group/habit-bench/blob/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/memory_adapter.py#L250-L269",
+          "reason": "Adapters expose retrieved context to a selector that may only choose an answer. This separates memory construction from use.",
+          "relation": "different"
+        },
+        "prompt": {
+          "locator": "pp. 7–8, §§4.1–4.2 and Table 3 and p. 23, Decision prompts",
+          "reason": "The primary decision prompt is shared. It asks for currently applicable information and disallows updates, with no contrast against revision advice.",
+          "relation": "different"
+        },
+        "revision": {
+          "locator": "p. 6, Eq. 2 and p. 21, Table 9",
+          "reason": "Choice accuracy and capability slices measure appropriateness at probes. This differs from timing the first sustained revision after a change.",
+          "relation": "different"
+        },
+        "strategy": {
+          "locator": "p. 20, Appendix C and p. 21, Table 8",
+          "reason": "Adapters preserve upstream lifecycles. Whether any implements the same scripted revision comparator requires a code check.",
+          "relation": "unknown"
+        },
+        "task": {
+          "locator": "p. 5, §§3.2–3.3 and p. 23, Decision prompts",
+          "reason": "Ordinary requests probe changing defaults and exceptions. The selector receives applicability criteria but no strategy for revising the store. The instructions prohibit editing at decision time.",
+          "relation": "same"
+        }
+      },
+      "finding": "Zhang et al. test exceptions and replacements of defaults. Some memory methods improve over omitted history on Food, but the compressed-history control has higher macro accuracy than all eight methods with GLM.",
+      "id": "HABIT",
+      "title": "HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory",
+      "url": "https://arxiv.org/pdf/2610.24520v2",
+      "year": 2026
+    },
+    {
+      "access": "primary",
+      "comparisons": {
+        "matched": {
+          "locator": "p. 9, Tables 2–3 and pp. 28–29, §6.4 and Table 12",
+          "reason": "Replay holds passages fixed while varying their order. The no-memory baseline instead sees an empty block.",
+          "relation": "different"
+        },
+        "memory": {
+          "locator": "p. 6, §3.2, Definitions 2–3",
+          "reason": "The memory system reads before and writes after episodes on a prescribed schedule. Task tools do not make memory access discretionary.",
+          "relation": "different"
+        },
+        "prompt": {
+          "locator": "p. 9, Tables 2–3 and https://github.com/smshweta/merit-bench/blob/6ba67055d62400115fcfeff31691d2152408b49b/merit/memory_llm.py#L137-L185",
+          "reason": "C2T instructs the acting agent to prioritize later notes when values conflict. It also sorts and labels the notes. This is a coached arm with a bundled intervention.",
+          "relation": "same"
+        },
+        "revision": {
+          "locator": "pp. 28–29, §6.4 and Table 12 and p. 32, §8",
+          "reason": "Stale actions and task success after a single revision do not measure false revisions during exceptions together with delay after real changes.",
+          "relation": "different"
+        },
+        "strategy": {
+          "locator": "p. 9, Tables 2–3 and https://github.com/smshweta/merit-bench/blob/6ba67055d62400115fcfeff31691d2152408b49b/merit/memory_llm.py#L272-L306",
+          "reason": "C4 overwrites the stored value for an entity and attribute. This is an explicit last-write policy, even when an LLM extracts the inputs.",
+          "relation": "same"
+        },
+        "task": {
+          "locator": "p. 32, §8",
+          "reason": "The implicit update replaces a value without a supersession cue. The benchmark uses a single revision without a matched transient-exception trajectory.",
+          "relation": "different"
+        }
+      },
+      "finding": "Mishra and Mishra replay conflicting retrieved passages. Ordering the same passages chronologically improved task success relative to similarity order in all three tested models. The paper labels the failure analysis exploratory.",
+      "id": "MERIT",
+      "title": "Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools",
+      "url": "https://arxiv.org/pdf/2609.05441v2",
+      "year": 2026
+    },
+    {
+      "access": "primary",
+      "comparisons": {
+        "matched": {
+          "locator": "p. 4, Box 1 and §4",
+          "reason": "All model groups retain the persistence architecture. The design compares models under that architecture.",
+          "relation": "different"
+        },
+        "memory": {
+          "locator": "p. 3, §3, Tool Suite and p. 5, Table 1 and §5.1",
+          "reason": "Agents choose among ordinary key-value operations. This establishes a storage-interface precedent, with a separate reflection scaffold.",
+          "relation": "same"
+        },
+        "prompt": {
+          "locator": "pp. 3–4, §3 and Box 1",
+          "reason": "The common loop supplies feedback and instructions about self-directed exploration. There is no paired condition coached in belief revision.",
+          "relation": "different"
+        },
+        "revision": {
+          "locator": "p. 5, Table 1 and §5.1",
+          "reason": "Operations and behavioral categories describe activity without a correct revision time.",
+          "relation": "different"
+        },
+        "strategy": {
+          "locator": "p. 4, Box 1 and §4",
+          "reason": "The experimental groups vary models and repeat runs within a common architecture. They lack a programmed revision comparator.",
+          "relation": "different"
+        },
+        "task": {
+          "locator": "p. 4, Box 1 and §4",
+          "reason": "The agent chooses its own activity. No externally defined exception or regime change anchors evaluation.",
+          "relation": "different"
+        }
+      },
+      "finding": "Szeider reports use of persistent key-value tools across task-free runs. The architecture supplies self-feedback, a reflection and planning template and similarity advisories.",
+      "id": "FREE",
+      "title": "What Do LLM Agents Do When Left Alone? Evidence of Spontaneous Meta-Cognitive Patterns",
+      "url": "https://arxiv.org/pdf/2509.21224v1",
+      "year": 2025
+    }
+  ],
+  "study": {
+    "assumptions": "Equalize available evidence and task budgets. Check actual tool use and information exposure.",
+    "claims": {
+      "Advice": {
+        "evidence": [
+          {
+            "locator": "p. 9, Tables 2–3 and https://github.com/smshweta/merit-bench/blob/6ba67055d62400115fcfeff31691d2152408b49b/merit/memory_llm.py#L137-L185",
+            "reason": "The temporal-retrieval header tells the acting agent how to resolve disagreements.",
+            "source": "MERIT",
+            "stance": "supports"
+          },
+          {
+            "locator": "p. 34, Appendix A",
+            "reason": "Separate extraction and summary prompts also specify which value should survive.",
+            "source": "MERIT",
+            "stance": "supports"
+          }
+        ],
+        "statement": "Memory components can supply an explicit conflict policy even when the main task prompt appears generic."
+      },
+      "Benefit": {
+        "evidence": [
+          {
+            "locator": "pp. 7–8, §§4.1–4.2 and Table 3",
+            "reason": "On Food some methods exceed the omitted-history condition.",
+            "source": "HABIT",
+            "stance": "supports"
+          },
+          {
+            "locator": "p. 9, Table 2",
+            "reason": "The DeepSeek file arm exceeds its fresh-session control on PolicyDesk in mean pass rate. Neither comparison identifies the effect of neutral tools.",
+            "source": "DEJA",
+            "stance": "supports"
+          }
+        ],
+        "statement": "Memory systems can improve task outcomes over a control in particular settings."
+      },
+      "Discretion": {
+        "evidence": [
+          {
+            "locator": "p. 3, §3, Tool Suite and p. 5, Table 1 and §5.1",
+            "reason": "The experiment records activity in a persistent key-value store.",
+            "source": "FREE",
+            "stance": "supports"
+          },
+          {
+            "locator": "pp. 5–6, §3.2 and p. 8, Fig. 4 and §4.1.2",
+            "reason": "Agents manage their own files and sometimes retain a general procedure.",
+            "source": "DEJA",
+            "stance": "supports"
+          }
+        ],
+        "statement": "Agents have already used discretionary persistent storage and retrieval operations."
+      },
+      "Dominance": {
+        "evidence": [
+          {
+            "locator": "pp. 7–8, §§4.1–4.2 and Table 3",
+            "reason": "With GLM, compressed history exceeds all tested memory methods on macro accuracy.",
+            "source": "HABIT",
+            "stance": "contradicts"
+          },
+          {
+            "locator": "p. 9, Table 2",
+            "reason": "For Sonnet on APIArch the file condition trails carried context. Costs and histories differ.",
+            "source": "DEJA",
+            "stance": "contradicts"
+          }
+        ],
+        "statement": "Managed persistent memory consistently beats alternative ways of supplying history."
+      },
+      "NeutralEffect": {
+        "evidence": [
+          {
+            "locator": "pp. 5–6, §3.2 and pp. 21–22, Appendix A.2, Prompt 1",
+            "reason": "The file solver receives explicit coaching. The other arms expose different histories.",
+            "source": "DEJA",
+            "stance": "unclear"
+          },
+          {
+            "locator": "pp. 7–8, §§4.1–4.2 and Table 3 and p. 23, Decision prompts",
+            "reason": "The selector cannot update the store and the history budgets differ.",
+            "source": "HABIT",
+            "stance": "unclear"
+          },
+          {
+            "locator": "p. 6, §3.2, Definitions 2–3 and pp. 28–29, §6.4 and Table 12",
+            "reason": "The presentation comparison holds prior retrieval fixed.",
+            "source": "MERIT",
+            "stance": "unclear"
+          }
+        ],
+        "statement": "Neutral persistence improves discrimination of genuine changes from exceptions at matched information and cost."
+      },
+      "Ordering": {
+        "evidence": [
+          {
+            "locator": "pp. 28–29, §6.4 and Table 12 and p. 32, §8",
+            "reason": "The exploratory replay compares the same retrieved text under different orders. Reversing chronology reduces success.",
+            "source": "MERIT",
+            "stance": "supports"
+          }
+        ],
+        "statement": "Changing the order of retrieved evidence can change an agent’s response to a revised fact."
+      },
+      "Precedent": {
+        "evidence": [
+          {
+            "locator": "pp. 5–6, §3.2 and p. 8, Fig. 4 and §4.1.2",
+            "reason": "The authors track policy changes and reuse of persistent files. The exceptions and policy reversals belong to different suites.",
+            "source": "DEJA",
+            "stance": "supports"
+          },
+          {
+            "locator": "p. 5, §§3.2–3.3",
+            "reason": "Finance histories combine changed choices with local exceptions. Travel tests both exceptions and temporal change.",
+            "source": "HABIT",
+            "stance": "supports"
+          }
+        ],
+        "statement": "The literature already tests changing defaults, exceptions and reuse of agent-written notes."
+      },
+      "Selector": {
+        "evidence": [
+          {
+            "locator": "p. 20, Appendix C and p. 23, Decision prompts",
+            "reason": "The shared selector is instructed to output one answer and avoid memory updates.",
+            "source": "HABIT",
+            "stance": "supports"
+          },
+          {
+            "locator": "https://github.com/LUMIA-Group/habit-bench/blob/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/memory_adapter.py#L250-L269",
+            "reason": "The adapter handles memory builds and retrieves context at the probe cutoff.",
+            "source": "HABIT",
+            "stance": "supports"
+          }
+        ],
+        "statement": "An agent memory benchmark can test choice quality while removing the final decision maker’s freedom to update."
+      },
+      "Trigger": {
+        "evidence": [
+          {
+            "locator": "p. 8, Fig. 4 and §4.1.2",
+            "reason": "Trying a refund and falling back upon rejection can succeed under either policy. The reported case admits a reactive explanation.",
+            "source": "DEJA",
+            "stance": "contradicts"
+          }
+        ],
+        "statement": "Successful actions after a policy change require the agent to identify and retain the new regime."
+      },
+      "Unprompted": {
+        "evidence": [
+          {
+            "locator": "pp. 21–22, Appendix A.2, Prompt 1",
+            "reason": "Model-driven reads and writes coexist with explicit advice to recheck, correct and separate notes.",
+            "source": "DEJA",
+            "stance": "contradicts"
+          },
+          {
+            "locator": "p. 3, §3, Tool Suite and p. 4, Box 1 and §4",
+            "reason": "The architecture includes a reflection loop. Its effects on revision cannot be estimated in a task-free setting.",
+            "source": "FREE",
+            "stance": "unclear"
+          }
+        ],
+        "statement": "A discretionary interface by itself establishes that successful revision arose without coaching."
+      }
+    },
+    "comparisons": {
+      "DEJA": {
+        "assumptions": {
+          "locator": "p. 5, §3.2 and p. 7, Fig. 3",
+          "reason": "Matching tool access, information and total computation calls for additional controls.",
+          "relation": "different",
+          "summary": "The harness limits computation and compacts long histories. The token plot omits extraction costs for Mem0."
+        },
+        "contribution": {
+          "locator": "pp. 5–6, §3.2 and pp. 21–22, Appendix A.2, Prompt 1",
+          "reason": "Spontaneity requires separating discretionary file use from explicit revision advice.",
+          "relation": "different",
+          "summary": "Measure the reliability of transfer at long horizons."
+        },
+        "dataset": {
+          "locator": "pp. 22–23, Appendix B.1–B.2",
+          "reason": "The policy changes and temporary overrides appear in separate suites, with explicit scope for the latter.",
+          "relation": "different",
+          "summary": "PolicyDesk tickets and APIArch financial operations."
+        },
+        "evaluation": {
+          "locator": "p. 8, Fig. 4 and §4.1.2 and p. 9, Table 2",
+          "reason": "A correct fallback action can succeed under either regime without learning which regime is active.",
+          "relation": "different",
+          "summary": "Pass rates by seed, token costs and a reversal timeline."
+        },
+        "findings": {
+          "locator": "p. 8, Fig. 4 and §4.1.2",
+          "reason": "The proposed neutral condition has no results yet.",
+          "relation": "unknown",
+          "summary": "Some file runs relied on obsolete notes. Another learned to try a refund and fall back if rejected."
+        },
+        "method": {
+          "locator": "pp. 5–6, §3.2 and pp. 21–22, Appendix A.2, Prompt 1",
+          "reason": "The closest file condition already tells the agent how to treat stale knowledge.",
+          "relation": "different",
+          "summary": "Files with instructions, automatic storage, carried context or a fresh start."
+        },
+        "model": {
+          "locator": "p. 6, §3.2",
+          "reason": "RQ11 has no selected model.",
+          "relation": "unknown",
+          "summary": "Several proprietary and open-weight solvers."
+        },
+        "question": {
+          "locator": "p. 2, introduction and p. 8, Fig. 4 and §4.1.2",
+          "reason": "Experience transfer includes revision but leaves spontaneous versus instructed behavior unresolved.",
+          "relation": "different",
+          "summary": "Does experience transfer across tasks and remain useful under change?"
+        }
+      },
+      "FREE": {
+        "assumptions": {
+          "locator": "p. 3, §3, Tool Suite and p. 4, Box 1 and §4",
+          "reason": "This cannot isolate the contribution of external storage.",
+          "relation": "different",
+          "summary": "A common loop allows operator responses and supplies similarity advisories."
+        },
+        "contribution": {
+          "locator": "p. 12, conclusion and ethics statement",
+          "reason": "No direct inference about revision of an external rule.",
+          "relation": "different",
+          "summary": "Describe behavior in self-directed cycles."
+        },
+        "dataset": {
+          "locator": "p. 4, Box 1 and §4",
+          "reason": "They lack a controlled external sequence.",
+          "relation": "different",
+          "summary": "Task-free interaction cycles."
+        },
+        "evaluation": {
+          "locator": "p. 5, Table 1 and §5.1",
+          "reason": "There is no ground truth for appropriate reversal.",
+          "relation": "different",
+          "summary": "Tool counts, message volume and behavior classes."
+        },
+        "findings": {
+          "locator": "p. 5, Table 1 and §5.1",
+          "reason": "Tool use alone gives no prediction of appropriate revision.",
+          "relation": "unknown",
+          "summary": "Agents used persistent storage across model families."
+        },
+        "method": {
+          "locator": "p. 3, §3",
+          "reason": "Self-feedback provides another route to carry state.",
+          "relation": "different",
+          "summary": "Continuous ReAct with a reflection and planning template, optional storage and operator contact."
+        },
+        "model": {
+          "locator": "p. 4, Box 3",
+          "reason": "A comparison requires the proposed solver.",
+          "relation": "unknown",
+          "summary": "Six commercial model configurations."
+        },
+        "question": {
+          "locator": "p. 2, introduction",
+          "reason": "Spontaneity is shared, but there is no environmental inference objective.",
+          "relation": "different",
+          "summary": "What do agents choose to do without an assigned task?"
+        }
+      },
+      "HABIT": {
+        "assumptions": {
+          "locator": "pp. 7–8, §§4.1–4.2 and Table 3",
+          "reason": "A budget-matched contrast is missing from this comparison.",
+          "relation": "different",
+          "summary": "Methods share a decision format and vary context construction."
+        },
+        "contribution": {
+          "locator": "pp. 2–3, contributions and §3",
+          "reason": "The additional contrast would target whether external revision behavior is spontaneous.",
+          "relation": "different",
+          "summary": "Test induction and appropriate application of habits."
+        },
+        "dataset": {
+          "locator": "p. 5, §§3.2–3.3",
+          "reason": "The proposed dataset is pending. Historical queries alone cannot establish a return to a previous rule.",
+          "relation": "unknown",
+          "summary": "Synthetic histories include one-off exceptions, replacements and historical queries."
+        },
+        "evaluation": {
+          "locator": "p. 6, §3.3",
+          "reason": "These endpoints do not measure delay to adoption.",
+          "relation": "different",
+          "summary": "Exact choice by domain and unweighted domain average."
+        },
+        "findings": {
+          "locator": "pp. 7–8, §§4.1–4.2 and Table 3",
+          "reason": "This is a useful rival explanation. The proposal has no measured result.",
+          "relation": "unknown",
+          "summary": "Compressed history with GLM outperformed all evaluated memory pipelines on macro accuracy."
+        },
+        "method": {
+          "locator": "p. 20, Appendix C and p. 23, Decision prompts",
+          "reason": "An agent with discretion to write during decisions is a distinct intervention.",
+          "relation": "different",
+          "summary": "Chronological memory adapters feed a shared response selector."
+        },
+        "model": {
+          "locator": "p. 7, §4.1",
+          "reason": "The proposed solver is undecided.",
+          "relation": "unknown",
+          "summary": "Qwen3-235B-A22B and GLM-5.3-Flash in the primary comparison."
+        },
+        "question": {
+          "locator": "pp. 2–3, introduction and §3.1",
+          "reason": "Relevant to exception handling, but interventions on autonomy are outside the stated aim.",
+          "relation": "different",
+          "summary": "When does the evidence warrant using a user default?"
+        }
+      },
+      "MERIT": {
+        "assumptions": {
+          "locator": "pp. 28–29, §6.4 and Table 12",
+          "reason": "Evidence matching is a precedent within replay, but persistence itself is held fixed.",
+          "relation": "different",
+          "summary": "Hold probe content and world state fixed while changing presentation."
+        },
+        "contribution": {
+          "locator": "p. 31, §7.2 and pp. 28–29, §6.4 and Table 12",
+          "reason": "Separating induced behavior from spontaneous revision requires a separate contrast.",
+          "relation": "different",
+          "summary": "Test actions and diagnose temporal presentation effects."
+        },
+        "dataset": {
+          "locator": "p. 9, Tables 2–3 and p. 32, §8",
+          "reason": "A replaced fact lacks the proposed ambiguity between an exception and a regime change.",
+          "relation": "different",
+          "summary": "Scripted support, operations and assistant tasks with updated facts."
+        },
+        "evaluation": {
+          "locator": "pp. 28–29, §6.4 and Table 12",
+          "reason": "Transferable pairing strategy, different endpoints.",
+          "relation": "different",
+          "summary": "Paired probe success, stale-action rates and uncertainty clustered by episode arc."
+        },
+        "findings": {
+          "locator": "pp. 28–29, §6.4 and Table 12 and p. 32, §8",
+          "reason": "A threat to causal interpretation with no RQ11 result available.",
+          "relation": "unknown",
+          "summary": "Changing only passage order changed behavior in an exploratory replay."
+        },
+        "method": {
+          "locator": "p. 6, §3.2, Definitions 2–3 and p. 9, Tables 2–3",
+          "reason": "The agent cannot freely manage the store.",
+          "relation": "different",
+          "summary": "Compare system-managed memory pipelines and replay."
+        },
+        "model": {
+          "locator": "pp. 28–29, §6.4 and Table 12",
+          "reason": "The proposal has no model selection.",
+          "relation": "unknown",
+          "summary": "The replay covers GPT-4.1-mini, GPT-4.1 and Haiku 4.5."
+        },
+        "question": {
+          "locator": "p. 6, §3.1",
+          "reason": "The study targets utility and presentation, with no neutral-tool arm.",
+          "relation": "different",
+          "summary": "How does agent memory affect action success and costs?"
+        }
+      }
+    },
+    "contribution": "Investigate whether revision is spontaneous under neutral tools and distinguish it from coached or scripted behavior.",
+    "dataset": "Pending task streams with exceptions, changes and reversals. No observations collected.",
+    "evaluation": "Compare false revisions and adoption delay jointly by independent stream. Check performance after reversals.",
+    "hypothesis": "Without revision coaching, discretionary persistence improves discrimination of rule changes from local exceptions over matched information alone.",
+    "method": "Generic tasks with optional neutral persistent reads and writes. Compare matched information without persistence, hard-coded strategies and explicit cognitive instructions.",
+    "model": "Agent model undecided. Include a fixed revision policy as a baseline.",
+    "rubric": {
+      "Fruitful": {
+        "claims": [
+          "Ordering",
+          "Unprompted"
+        ],
+        "judgment": "supported",
+        "reason": "If the gain vanishes with identical evidence presentation, investigate retrieval order. If it appears only after coaching, investigate instruction effects. Either pattern would narrow the claim."
+      },
+      "Interesting": {
+        "claims": [
+          "Precedent",
+          "Trigger",
+          "Ordering"
+        ],
+        "judgment": "supported",
+        "reason": "A system may pass by retrying after a failure, by reading recent evidence or by retaining a durable rule. These explanations predict different behavior before feedback."
+      },
+      "Novel": {
+        "claims": [
+          "Discretion",
+          "Precedent",
+          "Unprompted",
+          "Selector",
+          "Advice"
+        ],
+        "judgment": "challenged",
+        "reason": "Changing defaults, exception tasks and discretionary persistence all have precedents. A possible methodological contribution is a joint test of uncoached action and measured persistence benefits under equal evidence. Priority remains open."
+      },
+      "Useful": {
+        "claims": [
+          "Benefit",
+          "Dominance"
+        ],
+        "judgment": "mixed",
+        "reason": "A controlled test could help developers choose between transcript replay and a writable store. The existing advantages depend on the control and the task."
+      },
+      "Verifiable": {
+        "claims": [
+          "Trigger",
+          "Selector",
+          "Ordering"
+        ],
+        "judgment": "mixed",
+        "reason": "Publishing every visible instruction and checking the first decision before feedback would make the comparison auditable. The model, streams and budget still need specification."
+      }
+    },
+    "terms": [
+      "\"spontaneous\" \"persistent memory\" tool use agent memory benchmark LLM optional files memory agents instruction",
+      "\"exceptions\" \"memory\" \"revisions\" benchmark agent memory temporary override prior preference implicit task settings arXiv contextual exceptions",
+      "\"LLM agents\" \"memory\" benchmark \"one-off\" persistent memory policy conflicts revision overgeneralization change drift cross task persistent tools",
+      "\"agent memory\" \"drift\" benchmark memory stale changes rules change detection nonstationary"
+    ]
+  }
+}

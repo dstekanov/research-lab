@@ -1,0 +1,204 @@
+{
+  "id": "BR-002",
+  "as_of": "2026-12-27",
+  "question": "How much does excluding post-oddball updates change the changepoint minus oddball interaction?",
+  "proposal": "Exploratory reanalysis of the original sample. Compare the paired change with the post-BR-001 margin and a count-matched deletion reference.",
+  "facets": {
+    "restore": "Restore post-oddball updates and check robustness of the original finding.",
+    "paired": "Quantify the within-person interaction change with design and fitter fixed.",
+    "placebo": "Compare against 100 seeded equal-count random exclusions within person and block."
+  },
+  "sources": [
+    {
+      "id": "NBF2019",
+      "title": "Statistical context dictates the relationship between feedback-related EEG signals and learning",
+      "url": "https://elifesciences.org/articles/46975",
+      "year": 2019,
+      "access": "primary",
+      "finding": "The authors report preserved primary conclusions when post-oddball observations are retained.",
+      "comparisons": {
+        "restore": {
+          "relation": "same",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "The inclusion check is explicit."
+        },
+        "paired": {
+          "relation": "different",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "The identified passage gives a qualitative statement. Figure 2 and its supplement show interaction and context estimates, without a within-person restoration interval."
+        },
+        "placebo": {
+          "relation": "different",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "The published contrast uses the original mask. The comparison here adds the BR-002 participant-by-block deletion distribution."
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-27",
+      "index": "Publisher XML v2 and pinned analysis script",
+      "query": "post-oddball, oddball, exclusion and Figure 2",
+      "records": [
+        "NBF2019"
+      ],
+      "status": "complete",
+      "limits": "Limited to the source study and its analysis. Cannot rule out other reanalyses or unpublished checks."
+    }
+  ],
+  "gaps": [],
+  "challenges": [
+    {
+      "source": "NBF2019",
+      "facet": "paired",
+      "objection": "Does the supplement already quantify the shift?",
+      "resolution": {
+        "source": "NBF2019",
+        "relation": "different",
+        "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+        "reason": "The identified passage gives a qualitative statement. Figure 2 and its supplement show interaction and context estimates, without a within-person restoration interval."
+      }
+    }
+  ],
+  "study": {
+    "hypothesis": "Exclusion inflates the interaction by at least 0.07 coefficient units.",
+    "method": "Restore only post-oddball updates. Hold block boundaries, centering, hazard and fitter fixed.",
+    "dataset": "Original behavioral sample used by BR-001. Exploratory reuse only.",
+    "model": "Signed circular regression with retrospective hazard.",
+    "assumptions": "Matched random exclusions help distinguish recovery from sample size effects.",
+    "evaluation": "Paired original minus restored contrast with 95% t interval and 100 seeded within-block placebo masks. An upper bound below +0.07 falsifies material inflation.",
+    "contribution": "Quantify sensitivity and determine whether both masks should be reported.",
+    "terms": [
+      "post oddball exclusion",
+      "surprise changepoint sensitivity",
+      "Nassar Bruckner Frank",
+      "oddball trial inclusion"
+    ],
+    "comparisons": {
+      "NBF2019": {
+        "question": {
+          "summary": "Interaction by context",
+          "relation": "different",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "BR-002 targets the magnitude of selection sensitivity."
+        },
+        "method": {
+          "summary": "Signed updates",
+          "relation": "same",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "Same outcome and predictors."
+        },
+        "dataset": {
+          "summary": "Same behavioral data",
+          "relation": "same",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "Same data reuse."
+        },
+        "model": {
+          "summary": "Circular regression",
+          "relation": "same",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "Same target model, Python implementation."
+        },
+        "assumptions": {
+          "summary": "Retrospective predictors",
+          "relation": "same",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "Same retrospective interpretation."
+        },
+        "evaluation": {
+          "summary": "One-sample coefficients",
+          "relation": "different",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "Add paired uncertainty and deletion masks."
+        },
+        "findings": {
+          "summary": "Qualitative retention",
+          "relation": "unknown",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "The paper does not determine the paired interval."
+        },
+        "contribution": {
+          "summary": "Behavioral and neural accounts",
+          "relation": "different",
+          "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+          "reason": "A sensitivity estimate adds a reporting decision."
+        }
+      }
+    },
+    "claims": {
+      "inflation": {
+        "statement": "Exclusion inflates the interaction by at least 0.07 coefficient units.",
+        "evidence": []
+      },
+      "precedent": {
+        "statement": "A qualitative check of retention is new.",
+        "evidence": [
+          {
+            "source": "NBF2019",
+            "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+            "reason": "The authors report preserved primary conclusions when post-oddball observations are retained.",
+            "stance": "contradicts"
+          }
+        ]
+      },
+      "quantification": {
+        "statement": "The paired quantity extends what is reported in Figure 2.",
+        "evidence": [
+          {
+            "source": "NBF2019",
+            "locator": "eLife 46975 v2, behavioral analysis methods and Figure 2F with supplement 1",
+            "reason": "The identified passage gives a qualitative statement. Figure 2 and its supplement show interaction and context estimates, without a within-person restoration interval.",
+            "stance": "supports"
+          }
+        ]
+      }
+    },
+    "rubric": {
+      "Interesting": {
+        "judgment": "supported",
+        "reason": "The publication addresses the sensitivity explicitly.",
+        "claims": [
+          "precedent"
+        ]
+      },
+      "Novel": {
+        "judgment": "mixed",
+        "reason": "Only the paired magnitude and deletion reference differ within this comparison.",
+        "claims": [
+          "precedent",
+          "quantification"
+        ]
+      },
+      "Fruitful": {
+        "judgment": "supported",
+        "reason": "A stable effect could retire a preprocessing concern.",
+        "claims": [
+          "quantification"
+        ]
+      },
+      "Useful": {
+        "judgment": "supported",
+        "reason": "An appreciable shift changes what analysts should report.",
+        "claims": [
+          "quantification"
+        ]
+      },
+      "Verifiable": {
+        "judgment": "supported",
+        "reason": "A saved endpoint permits a same-data baseline check.",
+        "claims": [
+          "quantification"
+        ]
+      },
+      "Comparative advantage": {
+        "judgment": "mixed",
+        "reason": "A verified port makes refitting cheap. The original team already checked direction.",
+        "claims": [
+          "precedent"
+        ]
+      }
+    }
+  }
+}

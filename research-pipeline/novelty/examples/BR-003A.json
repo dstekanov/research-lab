@@ -1,0 +1,71 @@
+{
+  "id": "BR-003A",
+  "as_of": "2026-12-27",
+  "question": "RQ11. Does adaptive belief revision emerge under generic tasks with neutral persistent memory tools?",
+  "proposal": "Highest priority, pending. Distinguish revising a general rule from keeping a local exception. A null advantage would weaken the case for persistence under matched information.",
+  "facets": {
+    "task": "Generic tasks with exceptions and genuine changes, without explicit revision coaching.",
+    "memory": "Neutral persistent storage and retrieval tools with discretionary use.",
+    "matched": "Compare to the same available information without persistent memory.",
+    "strategy": "Compare to hard-coded revision strategies.",
+    "prompt": "Compare to explicit cognitive prompt instructions.",
+    "revision": "Measure adaptive revision, including false revisions and delay to adoption."
+  },
+  "sources": [
+    {
+      "id": "STALE",
+      "title": "STALE",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.06527",
+      "access": "lead",
+      "finding": "BR-001/SCOUT.md mentions implicit memory conflicts. Check task instructions and matched controls.",
+      "comparisons": {}
+    },
+    {
+      "id": "Interference",
+      "title": "Task-Specific Agent Memory for Continual Learning",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.29144",
+      "access": "lead",
+      "finding": "BR-001/SCOUT.md mentions cross-task interference. Reconcile the different title in topic.md and check methods.",
+      "comparisons": {}
+    }
+  ],
+  "searches": [],
+  "gaps": [
+    "Pending scout review across cognitive science, agent evaluation and software testing. Check competing and contradictory empirical results."
+  ],
+  "challenges": [
+    {
+      "source": "STALE",
+      "facet": "matched",
+      "objection": "Does the comparison preserve the same information under a different memory interface?",
+      "resolution": null
+    }
+  ],
+  "study": {
+    "hypothesis": "Without revision coaching, discretionary persistence improves discrimination of rule changes from local exceptions over matched information alone.",
+    "method": "Generic tasks with optional neutral persistent reads and writes. Compare matched information without persistence, hard-coded strategies and explicit cognitive instructions.",
+    "dataset": "Pending task streams with exceptions, changes and reversals. No observations collected.",
+    "model": "Agent model undecided. Include a fixed revision policy as a baseline.",
+    "assumptions": "Equalize available evidence and task budgets. Check actual tool use and information exposure.",
+    "evaluation": "Compare false revisions and adoption delay jointly by independent stream. Check performance after reversals.",
+    "contribution": "Investigate whether revision is spontaneous under neutral tools and distinguish it from coached or scripted behavior.",
+    "terms": [
+      "belief revision agent memory",
+      "implicit memory conflicts",
+      "cross-task interference",
+      "change point learning exceptions",
+      "stateful software testing regression",
+      "memory ablation matched context"
+    ],
+    "comparisons": {},
+    "claims": {
+      "emergence": {
+        "statement": "Without revision coaching, discretionary persistence improves discrimination of rule changes from local exceptions over matched information alone.",
+        "evidence": []
+      }
+    },
+    "rubric": {}
+  }
+}
