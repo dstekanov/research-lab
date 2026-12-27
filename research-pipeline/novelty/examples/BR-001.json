@@ -1,0 +1,142 @@
+{
+  "id": "BR-001",
+  "as_of": "2026-12-27",
+  "question": "How does statistical context change the influence of surprise on signed updates?",
+  "proposal": "Same-data computational reproduction. Retain the unresolved t statistic discrepancy.",
+  "study": {
+    "hypothesis": "The changepoint minus oddball interaction is positive.",
+    "method": "Reproduce the signed update regression and compare published targets.",
+    "dataset": "Original behavioral sample from the published study.",
+    "model": "Circular regression with centered binary context and surprise by error by context.",
+    "assumptions": "Retrospective hazard and post-oddball exclusions limit online interpretation.",
+    "evaluation": "Compare the group interaction and one-sample test with Figure 2F.",
+    "contribution": "Check computational fidelity on the same observations.",
+    "terms": [
+      "surprise changepoint oddball",
+      "Nassar Bruckner Frank"
+    ],
+    "comparisons": {
+      "NBF2019": {
+        "question": {
+          "summary": "Context dependence of surprise",
+          "locator": "Figure 2C-F",
+          "reason": "Same interaction target.",
+          "relation": "same"
+        },
+        "method": {
+          "summary": "Signed circular updates",
+          "locator": "Figure 2E and BR-001/SCOUT.md, lines 226-263 of pinned script",
+          "reason": "Same circular response.",
+          "relation": "same"
+        },
+        "dataset": {
+          "summary": "Original behavioral sample",
+          "locator": "Participants and Task via BR-001/SCOUT.md",
+          "reason": "Reuses original observations.",
+          "relation": "same"
+        },
+        "model": {
+          "summary": "Centered binary context interaction",
+          "locator": "BR-001/SCOUT.md, pinned script lines 288-295",
+          "reason": "Targets the executable design despite prose coding discrepancy.",
+          "relation": "same"
+        },
+        "assumptions": {
+          "summary": "Retrospective hazard and exclusions",
+          "locator": "BR-001/SCOUT.md, pinned script lines 239 and 317-334",
+          "reason": "Preserves retrospective selection.",
+          "relation": "same"
+        },
+        "evaluation": {
+          "summary": "Group interaction test",
+          "locator": "eLife 46975 Figure 2F, as checked in BR-001/SCOUT.md and SCIENCE.md",
+          "reason": "Same endpoint regardless of numerical disagreement.",
+          "relation": "same"
+        },
+        "findings": {
+          "summary": "Positive interaction",
+          "locator": "eLife 46975 Figure 2F, as checked in BR-001/SCOUT.md and SCIENCE.md",
+          "reason": "Direction agrees. BR-001/SCIENCE.md reports unresolved t statistic mismatch.",
+          "relation": "same"
+        },
+        "contribution": {
+          "summary": "Original empirical estimate",
+          "locator": "eLife 46975 Figure 2F, as checked in BR-001/SCOUT.md and SCIENCE.md",
+          "reason": "Rechecking computational fidelity serves a different purpose.",
+          "relation": "different"
+        }
+      }
+    },
+    "claims": {
+      "direction": {
+        "statement": "The changepoint minus oddball interaction is positive.",
+        "evidence": [
+          {
+            "source": "NBF2019",
+            "locator": "eLife 46975 Figure 2F, as checked in BR-001/SCOUT.md and SCIENCE.md",
+            "stance": "supports",
+            "reason": "Published positive interaction is the reproduction target."
+          }
+        ]
+      }
+    },
+    "rubric": {
+      "Novel": {
+        "judgment": "challenged",
+        "claims": [
+          "direction"
+        ],
+        "reason": "Figure 2F already reports the directional test. Numerical checking remains useful."
+      }
+    }
+  },
+  "facets": {
+    "dataset": "Original behavioral sample from the published study.",
+    "model": "Circular regression with centered binary context and surprise by error by context.",
+    "evaluation": "Compare the group interaction and one-sample test with Figure 2F."
+  },
+  "sources": [
+    {
+      "id": "NBF2019",
+      "year": 2019,
+      "title": "Nassar, Bruckner and Frank, eLife 46975",
+      "url": "https://elifesciences.org/articles/46975#fig2",
+      "dois": [
+        "10.7554/eLife.46975"
+      ],
+      "access": "primary",
+      "finding": "Prior primary review recorded in BR-001/SCOUT.md. Published positive contrast. Reproduction recovered direction with unresolved numerical disagreement.",
+      "comparisons": {
+        "dataset": {
+          "locator": "Participants and Task via BR-001/SCOUT.md",
+          "reason": "Reuses original observations.",
+          "relation": "same"
+        },
+        "model": {
+          "locator": "BR-001/SCOUT.md, pinned script lines 288-295",
+          "reason": "Targets the executable design despite prose coding discrepancy.",
+          "relation": "same"
+        },
+        "evaluation": {
+          "locator": "eLife 46975 Figure 2F, as checked in BR-001/SCOUT.md and SCIENCE.md",
+          "reason": "Same endpoint regardless of numerical disagreement.",
+          "relation": "same"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-25",
+      "index": "BR-001/SCOUT.md, Research relevance and search limits",
+      "query": "10.7554/eLife.46975",
+      "status": "complete",
+      "limits": "Known target lookup only. Replays prior primary review without a new literature search.",
+      "records": [
+        "NBF2019"
+      ]
+    }
+  ],
+  "challenges": [],
+  "gaps": []
+}

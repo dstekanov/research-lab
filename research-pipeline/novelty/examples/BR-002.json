@@ -1,0 +1,82 @@
+{
+  "id": "BR-002",
+  "as_of": "2026-12-27",
+  "question": "How much does excluding post-oddball updates change the changepoint minus oddball interaction?",
+  "proposal": "BR-001/IDEAS.md branch 1. Exploratory same-data sensitivity proposal only. Compare original minus restored fits against +0.07 with a paired 95% interval. Similar placebo shifts weaken a recovery-specific interpretation.",
+  "facets": {
+    "restore": "Restore post-oddball updates and check robustness of the original finding.",
+    "paired": "Quantify the within-person interaction change with design and fitter fixed.",
+    "placebo": "Compare against 100 seeded equal-count random exclusions within person and block."
+  },
+  "sources": [
+    {
+      "id": "NBF2019",
+      "title": "Nassar, Bruckner and Frank, eLife 46975",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6716947/",
+      "year": 2019,
+      "access": "indirect",
+      "finding": "BR-001/IDEAS.md, Prior-work qualification, reports that the original methods describe unchanged principal findings after inclusion. The basic robustness question already has precedent.",
+      "comparisons": {
+        "restore": {
+          "relation": "same",
+          "locator": "Behavioral methods, post-oddball inclusion, via BR-001/IDEAS.md",
+          "reason": "The qualitative inclusion check overlaps the proposal."
+        },
+        "paired": {
+          "relation": "unknown",
+          "locator": "BR-001/STRATEGY.md, recommendation 1",
+          "reason": "The summary gives no paired change. Check paper and supplements."
+        },
+        "placebo": {
+          "relation": "unknown",
+          "locator": "BR-001/IDEAS.md, Prior-work qualification",
+          "reason": "The proposal adds a random exclusion control. Its absence from prior work remains unverified."
+        }
+      }
+    }
+  ],
+  "searches": [],
+  "gaps": [
+    "Check the original passage and supplements directly and search for prior quantitative reanalyses."
+  ],
+  "challenges": [
+    {
+      "source": "NBF2019",
+      "facet": "paired",
+      "objection": "Does the supplement already quantify the shift?",
+      "resolution": null
+    }
+  ],
+  "study": {
+    "hypothesis": "Exclusion inflates the interaction by at least 0.07 coefficient units.",
+    "method": "Restore only post-oddball updates. Hold block boundaries, centering, hazard and fitter fixed.",
+    "dataset": "Original behavioral sample used by BR-001. Exploratory reuse only.",
+    "model": "Signed circular regression with retrospective hazard.",
+    "assumptions": "Matched random exclusions help distinguish recovery from sample size effects.",
+    "evaluation": "Paired original minus restored contrast with 95% t interval and 100 seeded within-block placebo masks. An upper bound below +0.07 falsifies material inflation.",
+    "contribution": "Quantify sensitivity and determine whether both masks should be reported.",
+    "terms": [
+      "post oddball exclusion",
+      "surprise changepoint sensitivity",
+      "Nassar Bruckner Frank",
+      "oddball trial inclusion"
+    ],
+    "comparisons": {
+      "NBF2019": {
+        "findings": {
+          "summary": "Principal findings reportedly persist with inclusion.",
+          "locator": "PMC6716947 behavioral methods via BR-001/IDEAS.md, Prior-work qualification",
+          "relation": "unknown",
+          "reason": "Qualitative robustness does not bound the paired shift."
+        }
+      }
+    },
+    "claims": {
+      "inflation": {
+        "statement": "Exclusion inflates the interaction by at least 0.07 coefficient units.",
+        "evidence": []
+      }
+    },
+    "rubric": {}
+  }
+}
