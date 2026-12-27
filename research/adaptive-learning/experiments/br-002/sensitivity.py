@@ -28,8 +28,12 @@ for filename, sha in PINS.items():
         raise ValueError(f"Changed BR-001 dependency: {filename}")
 
 sys.path.insert(0, str(PARENT))
-import analyze as parent  # noqa: E402
-from sources import ARCHIVE_SHA, ROOT, ZIP, require  # noqa: E402
+try:
+    import analyze as parent
+    from sources import ARCHIVE_SHA, ROOT, ZIP, require
+finally:
+    # Do not shadow this experiment's render.py and verify.py in callers.
+    sys.path.pop(0)
 
 ARCHIVE = ROOT / "setup-local" / ZIP
 SEED = 20261227
