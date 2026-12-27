@@ -1,6 +1,9 @@
 {
   "programs": [
-    {"id": "adaptive-learning", "title": "Adaptive learning"}
+    {
+      "id": "adaptive-learning",
+      "title": "Adaptive learning"
+    }
   ],
   "threads": [
     {
@@ -16,10 +19,21 @@
       "review": "CONCERN",
       "decision": "BRANCHED",
       "summary": "Surprise increased the weight of errors when the target could jump and reduced it when outliers were isolated. Two calculations agree, but the interaction t statistic missed the published value by more than the frozen tolerance.",
-      "open": ["Why does the interaction statistic differ from the published value?", "Does surprise primarily affect whether people move?"],
+      "open": [
+        "Why does the interaction statistic differ from the published value?",
+        "Does surprise primarily affect whether people move?"
+      ],
       "next": "Keep the discrepancy open until the original estimates or a comparable MATLAB run are available.",
       "depends": [],
-      "evidence": ["README.md", "PLAN.md", "results.json", "AUDIT.md", "REFEREE.md", "STRATEGY.md", "report.html"],
+      "evidence": [
+        "README.md",
+        "PLAN.md",
+        "results.json",
+        "AUDIT.md",
+        "REFEREE.md",
+        "STRATEGY.md",
+        "report.html"
+      ],
       "sources": {
         "Behavioral dataset": "https://doi.org/10.5061/dryad.570pf8n",
         "Original article": "https://elifesciences.org/articles/46975",
@@ -33,16 +47,33 @@
       "title": "Post-oddball exclusions",
       "question": "Does excluding updates after oddballs alter the estimated interaction between surprise and context?",
       "kind": "Sensitivity analysis",
-      "stage": "Scout",
-      "workflow": "IN PROGRESS",
-      "outcome": "PENDING",
-      "review": "PENDING",
-      "decision": "AUTHORIZED",
-      "summary": "An exploratory comparison in the original sample will restore excluded updates and compare the change with matched random exclusions.",
-      "open": ["How sensitive is the estimate to excluding updates after oddballs?"],
-      "next": "Check the baseline before comparing exclusions.",
+      "stage": "Strategy",
+      "workflow": "COMPLETE",
+      "outcome": "INCONCLUSIVE",
+      "review": "READY",
+      "decision": "AWAITING OWNER",
+      "summary": "Exclusion raised the estimated interaction by 8.04% relative to restoration. The paired interval crosses the exploratory +0.07 margin. Both context directions held.",
+      "open": [
+        "Is the shift practically important on an independently justified scale?",
+        "Do corrective movements contribute to the higher loss after an oddball?"
+      ],
+      "next": "Report both masks. Defer any new analysis of recovery unless it would change a modeling decision.",
       "depends": [],
-      "evidence": [],
+      "evidence": [
+        "README.md",
+        "PLAN.md",
+        "RESULTS.md",
+        "results.json",
+        "audit.json",
+        "AUDIT.md",
+        "INDEPENDENT.md",
+        "ASSESSMENT.md",
+        "REFEREE.md",
+        "IDEAS.md",
+        "STRATEGY.md",
+        "REPRODUCE.md",
+        "report.html"
+      ],
       "sources": {
         "Behavioral dataset": "https://doi.org/10.5061/dryad.570pf8n",
         "Original article": "https://elifesciences.org/articles/46975"
@@ -55,17 +86,41 @@
       "title": "Autonomous belief revision",
       "question": "Can an agent revise beliefs through experience with persistent memory without a programmed strategy or cognitive instructions?",
       "kind": "Literature review",
-      "stage": "Plan",
-      "workflow": "IN PROGRESS",
-      "outcome": "PENDING",
-      "review": "PENDING",
-      "decision": "AUTHORIZED",
-      "summary": "RQ11 prioritizes neutral memory tools and generic objectives. The review separates this condition from prescribed strategies, explicit prompts and matched access without persistence.",
-      "open": ["Does existing evidence distinguish a learned revision strategy from the expression of a pretrained capability?"],
-      "next": "Challenge the novelty of RQ11 using the closest available experiments.",
+      "stage": "Strategy",
+      "workflow": "COMPLETE",
+      "outcome": "OPEN QUESTION",
+      "review": "READY",
+      "decision": "AWAITING OWNER",
+      "summary": "RQ11 has priority. Previous agents already handled changes and exceptions. Evidence for selective revision with neutral tools and matched history remains incomplete.",
+      "open": [
+        "Would an agent given only the task use a writable notebook to distinguish a transient anomaly from a lasting change?",
+        "Can experience-dependent transfer be separated from expression of a pretrained policy?"
+      ],
+      "next": "Consider one hidden-context forecast comparison. Its design needs separate approval and a cost ceiling.",
       "depends": [],
-      "evidence": [],
-      "sources": {}
+      "evidence": [
+        "README.md",
+        "PLAN.md",
+        "SEARCH-PROTOCOL.md",
+        "SEARCH-LOG.md",
+        "EVIDENCE-MATRIX.json",
+        "EVIDENCE-MATRIX.csv",
+        "LITERATURE-REVIEW.md",
+        "RESEARCH-GAPS.md",
+        "NOVELTY.md",
+        "AUDIT.md",
+        "ASSESSMENT.md",
+        "REFEREE.md",
+        "HYPOTHESES.md",
+        "STRATEGY.md",
+        "PROPOSED-BENCHMARK.md",
+        "report.html"
+      ],
+      "sources": {
+        "ScrambleToolBench": "https://arxiv.org/abs/2608.02358v1",
+        "DejaVuBench": "https://arxiv.org/abs/2612.10884v1",
+        "HABIT-Bench": "https://arxiv.org/abs/2610.24520v2"
+      }
     },
     {
       "id": "BR-003B",
@@ -79,17 +134,38 @@
       "outcome": "UNTESTED",
       "review": "PENDING",
       "decision": "AWAITING OWNER",
-      "summary": "A candidate comparison of neutral memory tools and matched information access. No execution has been authorized.",
-      "open": ["What advantage, if any, remains after matching the information budget?"],
+      "summary": "Compare optional persistent notes with the same ordered observations in a stateless condition. Score the first forecast before feedback. BR-001 supplies the instructed human reference.",
+      "open": [
+        "What advantage, if any, remains after matching the information budget?"
+      ],
       "next": "Await the owner's decision before planning any model run.",
-      "depends": [],
-      "evidence": [],
+      "depends": [
+        "BR-001"
+      ],
+      "evidence": [
+        "PROPOSED-BENCHMARK.md"
+      ],
       "sources": {}
     }
   ],
   "engineering": [
-    {"id": "RP-15", "title": "Dataset source discovery", "status": "IN PROGRESS", "path": "research-pipeline/README.md"},
-    {"id": "RP-16", "title": "Novelty assessment", "status": "IN PROGRESS", "path": "research-pipeline/README.md"},
-    {"id": "RP-17", "title": "Interactive research tree", "status": "IN PROGRESS", "path": "research-pipeline/README.md"}
+    {
+      "id": "RP-15",
+      "title": "Dataset source discovery",
+      "status": "COMPLETE",
+      "path": "research-pipeline/discovery/README.md"
+    },
+    {
+      "id": "RP-16",
+      "title": "Novelty assessment",
+      "status": "COMPLETE",
+      "path": "research-pipeline/novelty/README.md"
+    },
+    {
+      "id": "RP-17",
+      "title": "Interactive research tree",
+      "status": "COMPLETE",
+      "path": "research-pipeline/tree/README.md"
+    }
   ]
 }
