@@ -1,0 +1,228 @@
+{
+  "search": {
+    "schema": 1,
+    "mode": "search",
+    "doi": "10.5061/dryad.570pf8n",
+    "filename": "cannonBehavData_forDryad.zip",
+    "expected_bytes": 1337958,
+    "expected_sha256": "62ab36d9dc0c223be0d7cfaf852c0559f77b172f9f8d7636cc022745f53187e6",
+    "expected_md5": "235fad11706c1b93c7a12b55fcde5757",
+    "local": "match",
+    "attempts": [
+      {
+        "step": "dryad",
+        "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.570pf8n",
+        "utc": "2026-12-27T20:07:19.884394+00:00",
+        "source": "live",
+        "retries": [],
+        "http": 200,
+        "cached": true,
+        "response_sha256": "97fb0a10583f2c5b799f7b46e4fe8e0ebf7cebb6f343d397a355ab4a1fa9c156",
+        "status": "ok"
+      },
+      {
+        "step": "files",
+        "url": "https://datadryad.org/api/v2/versions/43267/files?per_page=100",
+        "utc": "2026-12-27T20:07:20.319498+00:00",
+        "source": "live",
+        "retries": [],
+        "http": 200,
+        "cached": true,
+        "response_sha256": "2aa7b9375ddc88c1d5fe608240775e6b4a8ad554d86d53edaa46f7c17e353891",
+        "status": "ok"
+      },
+      {
+        "step": "search0",
+        "url": "https://zenodo.org/api/records?q=doi%3A%2210.5061%2Fdryad.570pf8n%22&size=5",
+        "utc": "2026-12-27T20:07:20.868583+00:00",
+        "source": "live",
+        "retries": [],
+        "http": 200,
+        "cached": true,
+        "response_sha256": "38266f016c42171ea23346f0b8d1f70d040fe3a3babe287eab1aa2649773cfa2",
+        "total": 1,
+        "truncated": false,
+        "status": "ok"
+      }
+    ],
+    "candidates": [
+      {
+        "provider": "dryad",
+        "version": 2,
+        "listing": 43267,
+        "doi_match": true,
+        "cc0": true,
+        "file": "md5_match",
+        "attempts": [
+          0,
+          1
+        ],
+        "license": "CC0-1.0",
+        "access": "historical_login",
+        "pins_agree": true,
+        "status": "verified_file"
+      },
+      {
+        "provider": "zenodo",
+        "record": 5034463,
+        "version": null,
+        "revision": 3,
+        "record_match": true,
+        "doi_match": true,
+        "cc0": true,
+        "public": true,
+        "file": "md5_match",
+        "attempts": [
+          2
+        ],
+        "license": "CC0-1.0",
+        "access": "open",
+        "pins_agree": true,
+        "status": "verified_file"
+      }
+    ],
+    "source": "live"
+  },
+  "known": {
+    "schema": 1,
+    "mode": "known",
+    "doi": "10.5061/dryad.570pf8n",
+    "filename": "cannonBehavData_forDryad.zip",
+    "expected_bytes": 1337958,
+    "expected_sha256": "62ab36d9dc0c223be0d7cfaf852c0559f77b172f9f8d7636cc022745f53187e6",
+    "expected_md5": "235fad11706c1b93c7a12b55fcde5757",
+    "local": "match",
+    "attempts": [
+      {
+        "step": "zenodo",
+        "url": "https://zenodo.org/api/records/5034463",
+        "utc": "2026-12-27T20:07:23.626545+00:00",
+        "source": "live",
+        "retries": [],
+        "http": 200,
+        "cached": true,
+        "response_sha256": "e179261d8de76ca87e252af9662c6583cca6aa4e87aa993dae7cede70817205b",
+        "status": "ok"
+      }
+    ],
+    "candidates": [
+      {
+        "provider": "zenodo",
+        "record": 5034463,
+        "version": null,
+        "revision": 3,
+        "record_match": true,
+        "doi_match": true,
+        "cc0": true,
+        "public": true,
+        "file": "md5_match",
+        "attempts": [
+          0
+        ],
+        "license": "CC0-1.0",
+        "access": "open",
+        "pins_agree": true,
+        "status": "verified_file"
+      }
+    ],
+    "source": "live"
+  },
+  "additional_catalogs": [
+    {
+      "step": "dryad_search",
+      "url": "https://datadryad.org/api/v2/search?q=10.5061%2Fdryad.570pf8n&per_page=5",
+      "utc": "2026-12-27T20:04:43.119319+00:00",
+      "http": 200,
+      "response_sha256": "b5ca0e7cf938bc09656470eda0124470a4f18f0f32784c562f8a780c2c3688dd",
+      "count": 1,
+      "total": 1,
+      "truncated": false,
+      "status": "ok"
+    },
+    {
+      "step": "files",
+      "url": "https://datadryad.org/api/v2/versions/43267/files?per_page=100",
+      "utc": "2026-12-27T20:04:43.561439+00:00",
+      "http": 200,
+      "response_sha256": "2aa7b9375ddc88c1d5fe608240775e6b4a8ad554d86d53edaa46f7c17e353891",
+      "status": "ok"
+    },
+    {
+      "step": "zenodo_search",
+      "url": "https://zenodo.org/api/records?q=doi%3A%2210.5061%2Fdryad.570pf8n%22&size=5",
+      "utc": "2026-12-27T20:04:44.098406+00:00",
+      "http": 200,
+      "response_sha256": "38266f016c42171ea23346f0b8d1f70d040fe3a3babe287eab1aa2649773cfa2",
+      "count": 1,
+      "total": 1,
+      "truncated": false,
+      "status": "ok"
+    },
+    {
+      "step": "datacite",
+      "url": "https://api.datacite.org/dois?query=%2210.5061%2Fdryad.570pf8n%22&page%5Bsize%5D=5",
+      "utc": "2026-12-27T20:04:44.794911+00:00",
+      "http": 200,
+      "response_sha256": "30ad77022b823a99a41d99c61e9eb7b41a6ef5d3cb74022003264b2bedaaaf1f",
+      "count": 1,
+      "total": 1,
+      "truncated": false,
+      "status": "ok"
+    },
+    {
+      "step": "crossref",
+      "url": "https://api.crossref.org/works?query=10.5061%2Fdryad.570pf8n&rows=5",
+      "utc": "2026-12-27T20:04:48.190703+00:00",
+      "http": 200,
+      "response_sha256": "7ac90a13fdc0462fcea6014fd0dd91ae6e177f7ffba66f817abd732b037a2d2c",
+      "count": 5,
+      "total": 6648984,
+      "truncated": true,
+      "status": "ok"
+    },
+    {
+      "step": "figshare",
+      "url": "https://api.figshare.com/v2/articles?doi=10.5061%2Fdryad.570pf8n&page_size=5",
+      "utc": "2026-12-27T20:04:49.758025+00:00",
+      "http": 200,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "total": null,
+      "truncated": false,
+      "status": "ok"
+    },
+    {
+      "step": "figshare",
+      "url": "https://api.figshare.com/v2/articles?resource_doi=10.5061%2Fdryad.570pf8n&page_size=5",
+      "utc": "2026-12-27T20:04:50.374630+00:00",
+      "http": 200,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "total": null,
+      "truncated": false,
+      "status": "ok"
+    },
+    {
+      "step": "github",
+      "url": "https://api.github.com/search/repositories?q=%2210.5061%2Fdryad.570pf8n%22+in%3Aname%2Cdescription%2Creadme&per_page=5",
+      "utc": "2026-12-27T20:04:50.950542+00:00",
+      "http": 200,
+      "response_sha256": "4e3df44129ef2a3acfa00d802121f40ab10432484d6e3707cb6f5ad2f93e4d10",
+      "count": 1,
+      "total": 1,
+      "truncated": false,
+      "status": "ok"
+    },
+    {
+      "step": "osf",
+      "url": "https://api.osf.io/v2/nodes/?filter%5Btitle%5D=Statistical+context+dictates+the+relationship+between+feedback-related+EEG+signals+and+learning&page%5Bsize%5D=5",
+      "utc": "2026-12-27T20:05:17.082094+00:00",
+      "http": 200,
+      "response_sha256": "7f87c19ec5c684b61fb7c08583a2702af2746cb725ebd7c61b5996fb88e337fc",
+      "count": 0,
+      "total": null,
+      "truncated": false,
+      "status": "ok"
+    }
+  ]
+}
