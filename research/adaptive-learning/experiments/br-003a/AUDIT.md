@@ -21,3 +21,22 @@ The coordinator prioritized threats to novelty. The [matrix](EVIDENCE-MATRIX.jso
 ## Consequences
 
 No material extraction discrepancy survived this sample. The assessment can proceed. Status applies to the review's evidence trail only. No comprehensive validation of peer-review history, raw experimental outputs, hidden prompts, provider training or benchmark contamination was possible. No conclusion of first discovery follows from failing to find an exact prior test.
+
+## Independent trace
+
+The [PDF checks](source-audit.json) give the exact independent comparison set, pages and cautions. The [scientific assessment](ASSESSMENT.md) used a separate context without the methods audit. The [novelty challenge](../../../../research-pipeline/novelty/reviewed/review.md) came from a fresh search. To check the mapping and independently retabulate the RQ11 subset, run in this directory with Python 3.11.
+
+```sh
+python3 - <<'PY'
+import collections, csv, json
+rows = list(csv.DictReader(open("EVIDENCE-MATRIX.csv", encoding="utf-8")))
+assert rows == [{k: str(v) for k, v in x.items()} for x in json.load(open("EVIDENCE-MATRIX.json"))]
+checks = json.load(open("source-audit.json"))["sources"]
+index = {x["id"]: x["sha256"] for x in rows}
+assert len(set(x["id"] for x in checks)) == len(checks)
+assert all(index[x["id"]] == x["sha256"] for x in checks)
+print(len(checks), collections.Counter(x["verification"] for x in rows if "RQ11" in x["rq"].split()))
+PY
+```
+
+The coordinator also compared normalized titles with article pages, first PDF pages, full-text XML or the matching DOI row in Europe PMC. All 72 matched. The check removes spacing, punctuation and case distinctions. It does not independently validate every claim or authorship field.

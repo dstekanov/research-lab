@@ -1,0 +1,146 @@
+{
+  "date_utc": "2026-12-27",
+  "basis": "Independent PDF reads by the coordinator. Pages count from the first PDF page. Each finding is a design check, not an independent reproduction.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2605.12978",
+      "sha256": "625564a6dcf7fa672cfaca5e004e7a19caeaf43a5a02a2b66ac12cb142867770",
+      "pdf_pages": "5,9,12,71",
+      "check": "Forced versus optional consolidation and a separate episodic ablation. An explicit action menu and distinct stores shape what can emerge.",
+      "id": "S01"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2605.06527",
+      "sha256": "388f71f1eb952e7d7e7b19c2f25bfc744c47efa8ee00a548093b949432495109",
+      "pdf_pages": "6–7,27,36",
+      "check": "Separate generic long-context probes from CUPMem write-side adjudication. The prototype is a distinct Table 2 row beyond the abstract's base-model comparison.",
+      "id": "S02"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.29144",
+      "sha256": "181680ab32e2698ea4bc9b9a5df0ac883274b07c004e98dfc6a7484264374e5b",
+      "pdf_pages": "7,10",
+      "check": "Scope changes routing. The benchmark evaluates known family labels and also a learned router.",
+      "id": "S03"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.09008",
+      "sha256": "e7c1d791803c92507039cba8994d335109abc29ac1be3c9bfc52d4d84891eee0",
+      "pdf_pages": "4",
+      "check": "A learned threshold licenses scoped premises. Scope of discourse and duration of a change are distinct targets.",
+      "id": "S04"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.16988",
+      "sha256": "4941cec462779054d6af29039007ddf0515fd9db5497d043a13e10f66baacf72",
+      "pdf_pages": "7–8,13",
+      "check": "The training distribution includes regime changes. The single-break theory and reported adaptation cannot isolate spontaneous external memory management.",
+      "id": "S08"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.25950",
+      "sha256": "2a994f1433f843bced87b2d9c96a4a9ea7bb7a1e61dbaf4d0a24ba8fd3378a26",
+      "pdf_pages": "37–40",
+      "check": "Figure 16 discloses possible change, timing constraints and rule families, plus probe guidance. Hiding the actual event leaves strong hints.",
+      "id": "S09"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.05441",
+      "sha256": "1b014472dcb2704ff5977985bb965aff6ae1fff2bb67be47c388391615c2ade2",
+      "pdf_pages": "28–30,34",
+      "check": "Reordering retrieved chunks tests position. Appendix A gives latest-value instructions for C3, C4 and C2C.",
+      "id": "S10"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2509.21224",
+      "sha256": "4c918894280208227fb4e9e4467f504056720b840fe0afde0a5ca840e5641441",
+      "pdf_pages": "3–4",
+      "check": "Box 1 frames continuous exploration and provides a feedback cycle even without an external assignment.",
+      "id": "S24"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.12412",
+      "sha256": "78e62a4b25f0f1a677f72ef4a197f863fcb0a4b783d239edc0ebc0b015cf80c8",
+      "pdf_pages": "10–13",
+      "check": "The recheck ablation changes store exposure and coordination. Neither reading a shared result nor revisiting a key proves revision.",
+      "id": "S25"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.04003",
+      "sha256": "12fd35dffe14cb65032e1e193c9fd7a649bd2a5648fcd2d47b6d5bf8fa5a9457",
+      "pdf_pages": "6–7,32",
+      "check": "Control pairs match prompt, tools and limits but remove earlier state. A correction can supply the new target. Table 13 does not establish equal historical evidence.",
+      "id": "S26"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.34400",
+      "sha256": "695ef9d11d48fa22f06eb64a4d6ae3b4e6f4b2ddc777502211c6c3dbe1ce3464",
+      "pdf_pages": "20,25–26",
+      "check": "Table 6 separates session persistence from explicit post-turn updating. A retry can use targeted feedback or existing workspace artifacts.",
+      "id": "S27"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.16519",
+      "sha256": "1486319dbd8c543a4b058dec1a937598e93c3f5cf6b8f2534cda32c2aa07e168",
+      "pdf_pages": "4,22–24",
+      "check": "Self and Oracle share a required change-report field. In the latter, true reports replace earlier labels in replay.",
+      "id": "S28"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.04182",
+      "sha256": "5f5cac7f5b7f9d56e574fccadbeaae67cbca06131690ca9c3e7e7c9cb4028ee9",
+      "pdf_pages": "3–4",
+      "check": "The system warns of possible reversals and stochastic outcomes. The user supplies the running history.",
+      "id": "S29"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.02265",
+      "sha256": "769928465a204bed0129b73315b47819812db64cbba2f29ce3acbc70be1d9554",
+      "pdf_pages": "1–2",
+      "check": "An explicit timescale ledger and gate separate transient and durable updates.",
+      "id": "S30"
+    },
+    {
+      "url": "https://aclanthology.org/2026.nora-1.2.pdf",
+      "sha256": "70c1f3c4bb811448067befd6419c8b8f200915b94b6d8a2786124dba3e807622",
+      "pdf_pages": "4,6–8",
+      "check": "The action menu makes verification and clarification salient. Prompt differences confound comparison of labels and tools.",
+      "id": "S31"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.23848",
+      "sha256": "4b747a20e5c9b4509486215748c2236cc58b1f1be0688ebe3077d56d1a7da047",
+      "pdf_pages": "8–9",
+      "check": "Predicting belief state is directly requested. Top-five retrieval changes the information available.",
+      "id": "S32"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.26637",
+      "sha256": "4186ea9a8ca5b5534e644a2a8c36e5594226df440b167093ea406e0e9a9bf42c",
+      "pdf_pages": "25–27,32",
+      "check": "Generic file operations sit inside a dedicated organization and search protocol. Inspect both roles.",
+      "id": "S33"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.02358",
+      "sha256": "2b05a576d23a083ea3a4be2f8ce58926c5b35e1d83dc042275b3e7dbb7b9455b",
+      "pdf_pages": "5–7,13–14,19",
+      "check": "Timeout feedback differs from remapping. Optional edits go into prescribed databases injected each step. This intervention includes both storage and delivery.",
+      "id": "S64"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.10884",
+      "sha256": "bfca4c3e87cab563724364a4307244a35cdb51a207fba72d0183ede48310fee3",
+      "pdf_pages": "5,21–23",
+      "check": "Policy changes and scoped exceptions challenge broad novelty. The memory instructions prescribe checking notes, correcting them and separating lasting information from temporary state.",
+      "id": "S71"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.24520",
+      "sha256": "e1f0f9fba6f0c2b7a088fa769fb01c4b28410301c7ece26689eea01771d87815",
+      "pdf_pages": "5–8",
+      "check": "Four-choice habit probes and alternate memory representations already address weak and conflicting evidence. History compression and retrieval alter exposure.",
+      "id": "S72"
+    }
+  ]
+}
