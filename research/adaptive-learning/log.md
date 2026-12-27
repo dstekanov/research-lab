@@ -38,3 +38,5 @@
 - 2026-12-27T20:20:09Z · Release verification · The [clean checkout](../../research-pipeline/VERIFICATION.md) passed the local suites and the unchanged live retry after a DataCite timeout. Both new threads remain at the owner decision. See the [session](sessions/2026-12-27.md) and [technical overview](../../docs/report.html).
 
 - 2026-12-27T22:43:39Z · BR-003B · Local proposal preparation only. [Candidate v2](proposals/br-003b/README.md) and [session](sessions/2026-12-27.md). PROPOSED / UNTESTED / AWAITING OWNER. Independent reviews PENDING. No queue event or execution.
+
+- 2026-12-27T22:46:41Z · Local proposal verification · BR-003B replay at b5f9899 passed offline with 103 tests passed and three live checks skipped. [Details](sessions/2026-12-27.md). No queue change. Independent reviews pending.
