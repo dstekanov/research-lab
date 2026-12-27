@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BR-003A · Can an agent learn when to change its mind?</title>
+<style>
+:root{--ink:#162e3d;--green:#096255;--pale:#e7f4ef;--clay:#9a431d;--line:#cbd5d4;--paper:#fbfaf6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.58 system-ui,sans-serif}
+main,header,footer{width:min(1120px,90vw);margin:auto}
+header,nav,.mast,.counts,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:18px}
+header{padding:24px 0;border-bottom:1px solid var(--ink);justify-content:space-between}
+a{color:var(--green);text-underline-offset:4px}
+nav a{font-size:.89rem}
+:focus-visible{outline:3px solid #ac5415;outline-offset:4px}
+h1,h2,h3{font:normal 2.9rem/1.06 Georgia,serif;letter-spacing:-.035em;margin:0 0 .55em}
+h1{font-size:clamp(2.7rem,5vw,4.35rem)}
+h2{font-size:clamp(2rem,4vw,3.1rem)}
+h3{font-size:1.7rem}
+p{margin:.45em 0 1em;max-width:77ch}
+.mast{justify-content:space-between;margin:54px 0 38px}
+.mast article{flex:1 1 440px}
+.label,dt,summary span,header strong{font:700 .77rem/1.45 ui-monospace,monospace;letter-spacing:.055em;text-transform:uppercase;color:var(--green)}
+.mast .label,section>.label{margin-bottom:1em}
+figure{margin:0;flex:1 1 410px;max-width:100%;background:#edf2ef;padding:20px 22px 22px;border-top:3px solid var(--green)}
+svg{width:100%;display:block}
+figcaption,footer,small{font-size:.9rem}
+.counts{justify-content:space-between;padding:18px 0;border-top:1px solid var(--line);font-size:.97rem}
+.counts b{font:normal 2.1rem Georgia,serif;color:var(--green);margin-right:.18em;vertical-align:middle}
+section{padding:44px 0;border-top:1px solid var(--ink)}
+.papers,.arms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px}
+.papers article{border-top:1px solid var(--line);padding-top:18px;margin-top:16px}
+.papers p,.arms p{font-size:1rem}
+.arms{gap:10px;margin:24px 0}
+.arms p{padding:18px 21px;background:#f0f1ee;margin:0}
+.arms b{display:block;padding-bottom:5px}
+.arms p.primary{background:var(--green);color:white}
+aside{padding:4px 0 4px 20px;border-left:4px solid var(--clay);max-width:74ch}
+.tools{margin:28px 0 12px;gap:12px}
+label{font-size:.85rem;font-weight:600;flex:1 1 195px;min-width:0}
+input,select,button{font:inherit;color:inherit;border:1px solid #859493;background:white;border-radius:4px;padding:11px;margin-top:5px}
+input,select{width:100%;display:block}
+button{align-self:flex-end;cursor:pointer;font-size:.85rem}
+details{border-top:1px solid var(--line);padding:17px 0;overflow-wrap:anywhere;scroll-margin-top:12px}
+details[open]{background:white;padding:17px}
+summary{cursor:pointer;font-weight:600}
+summary::marker{color:var(--green)}
+summary span{display:inline-block;min-width:20em;margin-right:10px}
+dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;align-items:baseline;font-size:.97rem}
+dd{margin:0}
+footer{border-top:1px solid var(--ink);padding:24px 0 54px}
+@media(max-width:700px){
+ .mast{margin:30px 0}figure{padding:12px}section{padding:32px 0}
+ .papers,.arms,.counts{grid-template-columns:1fr}.counts{display:grid;gap:0}
+ summary span{min-width:0;display:block;margin-bottom:5px}
+ dl{display:block}dt{margin-top:12px}
+}
+@media print{.tools,nav,button{display:none}details[open],article,figure{break-inside:avoid}body{font-size:11pt}}
+</style>
+</head>
+<body>
+<header><strong>Research Lab · Adaptive learning</strong>
+<nav aria-label="Report"><a href="#challenge">Prior work</a><a href="#design">Design</a><a href="#evidence">Evidence</a></nav></header>
+<main>
+<div class="mast">
+<article>
+<div class="label">BR-003A / RQ11 · Structured review</div>
+<h1>Can an agent learn when to change its mind?</h1>
+<p>Agents already choose what to save, revisit old records and work under changing rules. The open question is whether control of persistent notes helps when the task gives no revision advice and a stateless solver sees the same evidence.</p>
+</article>
+<figure>
+<svg viewBox="0 0 440 240" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">Two possible futures after one surprising event</title>
+<desc id="diagram-desc">The sequence branches after a shared unusual observation. One branch returns to its former pattern. The other continues in the new direction.</desc>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#162e3d">
+<text x="8" y="24">Same evidence</text>
+<text x="281" y="24" fill="#096255">Lasting change</text>
+<text x="274" y="223">Isolated event</text>
+<path d="M18 170 H112 L170 65" fill="none" stroke="#162e3d" stroke-width="3"/>
+<path d="M170 65 H410" fill="none" stroke="#096255" stroke-width="3"/>
+<path d="M170 65 L270 170 H410" fill="none" stroke="#162e3d" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M170 82 V197" fill="none" stroke="#9a431d" stroke-dasharray="3 4"/>
+<g fill="#096255"><circle cx="270" cy="65" r="7"/><circle cx="340" cy="65" r="7"/><circle cx="410" cy="65" r="7"/></g>
+<circle cx="170" cy="65" r="11" fill="#9a431d"/>
+<text x="145" y="223" fill="#9a431d">Surprise</text>
+<circle cx="18" cy="170" r="7"/><circle cx="65" cy="170" r="7"/><circle cx="112" cy="170" r="7"/>
+<circle cx="270" cy="170" r="7"/><circle cx="340" cy="170" r="7"/><circle cx="410" cy="170" r="7"/>
+</g>
+</svg>
+<figcaption><b>Proposed comparison.</b> At the first surprise, both futures are possible. Score decisions when new evidence can distinguish them. This illustration contains no observed data.</figcaption>
+</figure>
+</div>
+<div class="counts" aria-label="Coverage">
+<span><b>{{included}}</b> works retained</span><span><b>{{deep}}</b> detailed inspections</span>
+<span><b>{{abstract}}</b> abstract-level records</span><span><b>{{priority}}</b> tagged for RQ11</span>
+</div>
+<section id="challenge">
+<div class="label">01 / Challenge to novelty</div>
+<h2>Much of the experiment already exists.</h2>
+<p>The strongest claim left is a possible improvement in experimental controls. A correct final action can conceal a retry, and a useful note can reflect a strategy supplied by the researchers.</p>
+<div class="papers">
+<article><h3>Failure or permanent change?</h3>
+<p><a href="#S64">S64 · ScrambleToolBench</a> combines transient faults and changing mappings. Timeouts have a recognizable message, and structured hypotheses return automatically at every step.</p></article>
+<article><h3>Discretionary file use</h3>
+<p><a href="#S71">S71 · DejaVuBench</a> lets agents choose when to edit files, but also teaches rechecking, correction and separation of temporary information. A fallback procedure can work across rule changes.</p></article>
+<article><h3>Weak evidence and scope</h3>
+<p><a href="#S72">S72 · HABIT-Bench</a> combines changes and local exceptions. The no-history comparison removes evidence. <a href="#S30">S30 · CAPTURE</a> uses a trained gate across multiple kinds of change.</p></article>
+<article><h3>What counts as spontaneous?</h3>
+<p><a href="#S24">S24 · ContReAct</a> reports voluntary activity under an exploration prompt. <a href="#S10">S10 · MERIT</a> shows how reordering the same evidence can change action. Inspect the entire input.</p></article>
+</div>
+</section>
+<section id="design">
+<div class="label">02 / Candidate only · BR-003B</div>
+<h2>One test, four conditions</h2>
+<p>Give the same ordered observations and equal resource limits. Score the first forecast before any retry. Keep all assigned streams, including those where the agent never uses a tool.</p>
+<div class="arms">
+<p><b>A · Programmed</b>A predetermined rule chooses which state to retain.</p>
+<p><b>B · Prompted</b>Explicit advice guides the use and correction of notes.</p>
+<p class="primary"><b>C · Primary interest</b>Only a generic objective and neutral descriptions of optional persistent tools.</p>
+<p><b>D · Matched comparison</b>The same raw evidence and a scratch store that starts empty at each decision.</p>
+</div>
+<p>Compare forecast loss after the histories diverge. Check false changes, local exceptions and return to a previous rule. Keep an instructed reference separate from hidden contexts.</p>
+<aside><strong>Decision for the owner.</strong> Consider one controlled study. Stop expansion if replay proves meaningfully competitive, if stable knowledge suffers, or if gains require advice or extra evidence. Even a positive comparison could reflect a previously learned skill.</aside>
+</section>
+<section id="evidence">
+<div class="label">03 / Evidence matrix</div>
+<h2>Inspect the studies</h2>
+<p>Priority counterexamples appear first. A question tag indicates relevance, including contrary evidence. Expand a record to see controls, limitations and the supporting passage.</p>
+<div class="tools">
+<label>Find a study<input id="query" type="search" placeholder="Author, title or claim"></label>
+<label>Research question<select id="rq"><option value="">All questions</option>{{filters}}</select></label>
+<label>Reading depth<select id="depth"><option value="">Both levels</option><option value="methods and results">Detailed inspection</option><option value="abstract">Abstract only</option></select></label>
+<button type="button" id="reset">Clear filters</button>
+</div>
+<p id="status" role="status">{{included}} works shown</p>
+{{entries}}
+</section>
+</main>
+<footer>
+<b>27 December 2026 UTC · Reviewed technical record</b>
+<p>Codex-assisted purposive search of public research. Some venue, training and prompt details remain unknown. Selective independent checks share the same platform. No new model experiment was conducted. This review does not establish first discovery or authorize execution.</p>
+<a href="https://github.com/dstekanov/research-lab/tree/main/research/adaptive-learning/experiments/br-003a">Protocol, search log, audit and proposed benchmark</a>
+</footer>
+<script>
+const rows = [...document.querySelectorAll("details")];
+const [query,rq,depth] = ["query","rq","depth"].map(id=>document.getElementById(id));
+function filter(){
+ const needle=query.value.toLowerCase().trim();
+ for(const r of rows){
+  r.hidden= !(r.textContent.toLowerCase().includes(needle) &&
+   (!rq.value || r.dataset.rq.split(" ").includes(rq.value)) &&
+   (!depth.value || r.dataset.depth===depth.value));
+ }
+ const n=rows.filter(r=>!r.hidden).length;
+ document.getElementById("status").textContent=n ? n+" of "+rows.length+" works shown" : "No matches. Try a different query or clear filters.";
+}
+function reset(){for(const el of [query,rq,depth]) el.value="";filter()}
+function reveal(){
+ const r=document.getElementById(location.hash.slice(1));
+ if(r && r.tagName==="DETAILS"){reset();r.open=true;r.querySelector("summary").focus();r.scrollIntoView()}
+}
+for(const el of [query,rq,depth]) el.addEventListener("input",filter);
+document.getElementById("reset").addEventListener("click",reset);
+window.addEventListener("hashchange",reveal);
+filter();reveal();
+</script>
+</body>
+</html>
