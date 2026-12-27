@@ -1,0 +1,799 @@
+{
+  "S01": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2605.12978",
+      "sha256": "625564a6dcf7fa672cfaca5e004e7a19caeaf43a5a02a2b66ac12cb142867770"
+    },
+    "support": [
+      {
+        "url": "https://neurips.cc/virtual/2026/poster/148715",
+        "sha256": "22416dc10284403339a5dfebc5defe3400d6f5c2ba25e83c50ed9d6ea0f038e0"
+      },
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Useful%20Memories%20Become%20Faulty&limit=5",
+        "sha256": "ea0eea221d7ede959ac520c75b48588f4bb4200de23ede29ee8a27ee8549790f"
+      },
+      {
+        "url": "https://arxiv.org/abs/2605.12978",
+        "sha256": "59638c7e9f07e4a64eb76344ab35a1ea534a9537433df2bf28a4e6def77204a0"
+      }
+    ]
+  },
+  "S02": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2605.06527",
+      "sha256": "388f71f1eb952e7d7e7b19c2f25bfc744c47efa8ee00a548093b949432495109"
+    },
+    "support": [
+      {
+        "url": "https://raw.githubusercontent.com/icedreamc/STALE/main/README.md",
+        "sha256": "b8d519251030dca410b262eb9ba969ad92a2a029a1984df2470fa2bd984bbcce"
+      },
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Can%20LLM%20Agents%20Know%20When%20Their%20Memories&limit=10",
+        "sha256": "bda102cfd390ab3d7d108f1f5b758b7e4caa485f3fef28fdae8bc5188b9c7261"
+      },
+      {
+        "url": "https://arxiv.org/abs/2605.06527",
+        "sha256": "70a0b50d1a8deea2156b3d731430ae01e52ec12a238188b74c300cbff5166667"
+      }
+    ]
+  },
+  "S03": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2609.29144",
+      "sha256": "181680ab32e2698ea4bc9b9a5df0ac883274b07c004e98dfc6a7484264374e5b"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Task-Specific%20Agent%20Memory%20For%20Continual%20Learning&limit=5",
+        "sha256": "abd3e8e171390c1159cc950345d956e9c7f3bfee25627dd9e6a4392ab5efe8f6"
+      },
+      {
+        "url": "https://arxiv.org/abs/2609.29144",
+        "sha256": "e302e2564298471bca5ab335d129399f8d5d61056fc245094dc5056e60db3ed7"
+      }
+    ]
+  },
+  "S04": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2610.09008",
+      "sha256": "e7c1d791803c92507039cba8994d335109abc29ac1be3c9bfc52d4d84891eee0"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Scope-Aware%20Commit%20Rules&limit=10",
+        "sha256": "930ca8e6122535f596da9e7cbd33945bb047e880e532440dd2ab58bad6f5effa"
+      },
+      {
+        "url": "https://arxiv.org/abs/2610.09008",
+        "sha256": "63059449978ad19634597ac84a42b662411153d4c080ccb08f16be283f72da45"
+      }
+    ]
+  },
+  "S05": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13447824/fullTextXML",
+      "sha256": "c73a8580891b724a78eae73836cee93a94b57e160f61035ca8058316555cc3d3"
+    },
+    "support": [
+      {
+        "url": "https://api.crossref.org/works/10.1038/s41467-026-74357-6",
+        "sha256": "54c5d4d4a8e7f52688adc0e65f16655025d00b67499af575e264f9600ea04e86"
+      },
+      {
+        "url": "https://ellie-as.github.io/",
+        "sha256": "31e104db768e94f3f19591918fe01a3c2240bd94a98295419f3f977f586c1799"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-74357-6&format=json&resultType=core&pageSize=4",
+        "sha256": "b89a80f8c74e20f8f2bddcb2261a2533058dea9c3a45311aa14ddd9ce29201a9"
+      }
+    ]
+  },
+  "S06": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41933851%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=4",
+      "sha256": "7adaba9cc423db1e0f5debc38c74fe529c32fdcc6ae2eb2d18b51affd9fad0e3"
+    },
+    "support": [
+      {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.neuroimage.2026.121898",
+        "sha256": "171cc6005561c1bf3e91b77bd6bffdbd1394be19add228b5ddef67dbf4c0f750"
+      }
+    ]
+  },
+  "S07": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13590411/fullTextXML",
+      "sha256": "47eb46a602dffeef9354b5160bd88bd060945e395e4cc2122ea6f85d27295013"
+    },
+    "support": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/42557479/references?format=json&pageSize=120",
+        "sha256": "465886d1b85278db9e1bf13d0efe4d1a28e8c1825bfb8e0359f246874b98b43e"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42557479%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=4",
+        "sha256": "6c1c38a7ee16ced83e468e89c370c7853b554e4e991b7b63d00e1f29668be3e7"
+      }
+    ]
+  },
+  "S08": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2604.16988",
+      "sha256": "4941cec462779054d6af29039007ddf0515fd9db5497d043a13e10f66baacf72"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2604.16988",
+        "sha256": "a57a565b2e2c01340337325a5fe55d05eddb09b6b62613ba27551c9d440aa081"
+      }
+    ]
+  },
+  "S09": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2610.25950",
+      "sha256": "2a994f1433f843bced87b2d9c96a4a9ea7bb7a1e61dbaf4d0a24ba8fd3378a26"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=AdaExploreBench%3A%20Benchmarking%20LLM%20Agents%20for%20Proactive%20Explorati&limit=5",
+        "sha256": "371f77ea2d2bdc26e8e5b31940d53b2b9541011bfaa94a0841b244cf626d1bcb"
+      },
+      {
+        "url": "https://arxiv.org/abs/2610.25950",
+        "sha256": "6fb217d366a47fe8cd4a133f1f3d076df754387ecbe33bfd6e9b01746eaa4f7b"
+      }
+    ]
+  },
+  "S10": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2609.05441",
+      "sha256": "1b014472dcb2704ff5977985bb965aff6ae1fff2bb67be47c388391615c2ade2"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2609.05441",
+        "sha256": "365477958e8e32eaf7ff85709f07e3db11a5629acece62365fcb0423522a4d87"
+      }
+    ]
+  },
+  "S11": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6716947/fullTextXML",
+      "sha256": "9ca896e64fb1384923ac8ca960326e4d465627e8702b16d1d9fe6180894c33b4"
+    },
+    "support": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/31433294/citations?format=json&pageSize=120",
+        "sha256": "c7594c391a95beb39b05fc1a3e4a858d7be0db1f1064ded8ffbef1ce634f401a"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.7554/eLife.46975&format=json&resultType=core&pageSize=4",
+        "sha256": "5bc6a4bfc7582399764be0f3ee743cf57d6c6f756ddf28ef0fad6722b4ed609b"
+      }
+    ]
+  },
+  "S12": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/0710.3742",
+      "sha256": "b88ebb53033d361fe4b1feeca819a1b39a17dfb29f694d6ac2b71ed6a9fcde6f"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/0710.3742",
+        "sha256": "584a3efaa8cab91e6dc27bc3a60f3c407372b2270949ec8560bcf271d06c6698"
+      }
+    ]
+  },
+  "S13": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Nassar%20M%22%20AND%20TITLE_ABS%3A%22change-point%22%20AND%20TITLE_ABS%3A%22learning%22&format=json&resultType=core&pageSize=4",
+      "sha256": "97fe336070ec1c9db2b7614a4d0ed14737766254203773af2e605446e59fda63"
+    },
+    "support": []
+  },
+  "S14": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Nassar%20M%22%20AND%20TITLE_ABS%3A%22change-point%22%20AND%20TITLE_ABS%3A%22learning%22&format=json&resultType=core&pageSize=4",
+      "sha256": "97fe336070ec1c9db2b7614a4d0ed14737766254203773af2e605446e59fda63"
+    },
+    "support": []
+  },
+  "S15": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Behrens%20T%22%20AND%20TITLE_ABS%3A%22volatility%22%20AND%20FIRST_PDATE%3A%5B2006-01-01%20TO%202010-12-31%5D&format=json&resultType=core&pageSize=4",
+      "sha256": "d1dab211444317d7355299937dc8acc032c7e933a10e714d4a743e3466d5ec0e"
+    },
+    "support": []
+  },
+  "S16": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Schapiro%20A%22%20AND%20TITLE_ABS%3A%22complementary%20learning%20systems%22&format=json&resultType=core&pageSize=4",
+      "sha256": "b7a27ec48fd826afe66ca944b4038d1628eaf1fe6f5d43557a1416cb0e24c166"
+    },
+    "support": []
+  },
+  "S17": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22catastrophic%20forgetting%22%20AND%20AUTH%3A%22Kirkpatrick%20J%22&format=json&resultType=core&pageSize=4",
+      "sha256": "8aef04c9e942c94800712f21967b89e59af7a94b4d3b786e676ada3e9017b4ea"
+    },
+    "support": []
+  },
+  "S18": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22reconsolidation%22%20AND%20AUTH%3A%22Nader%20K%22%20AND%20FIRST_PDATE%3A%5B2000-01-01%20TO%202001-12-31%5D&format=json&resultType=core&pageSize=4",
+      "sha256": "cf1dfab73192f867e5775875763b6acdafca22b02d2900e207e967271fd492cf"
+    },
+    "support": []
+  },
+  "S19": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22contextual%20inference%22%20AND%20AUTH%3A%22Heald%20J%22&format=json&resultType=core&pageSize=4",
+      "sha256": "66001efa602cdf3c4f82e88a4e6ec77cde7328f26e1f6111efb8fbf43feb12b4"
+    },
+    "support": []
+  },
+  "S20": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5391211/fullTextXML",
+      "sha256": "51f98f64bd82d5e75ff4e6a5cf93c2c65cb908128981890b13a8d52b41660099"
+    },
+    "support": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22latent%20cause%22%20AND%20AUTH%3A%22Gershman%20S%22%20AND%20FIRST_PDATE%3A%5B2008-01-01%20TO%202018-12-31%5D&format=json&resultType=core&pageSize=4",
+        "sha256": "f13aca8909b6b62e1a324ec57cdd7909ce8cf9ee436fadad7b03c96bcc23d674"
+      }
+    ]
+  },
+  "S21": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Gershman%20S%22%20AND%20TITLE_ABS%3A%22latent%20cause%22%20AND%20TITLE_ABS%3A%22updating%22&format=json&resultType=core&pageSize=4",
+      "sha256": "6eb4491cfda1865cb25c8a4943531eb538e23f5d1246e7dd054b035a307487a7"
+    },
+    "support": []
+  },
+  "S22": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Spens%20E%22%20AND%20AUTH%3A%22Burgess%20N%22&format=json&resultType=core&pageSize=4",
+      "sha256": "c2d920b813a69f44e2259437838e62343c597a7be341b15d5c115f90b260208f"
+    },
+    "support": []
+  },
+  "S23": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Adaptive%20learning%20is%20structure%20learning%20in%20time%22&format=json&resultType=core&pageSize=4",
+      "sha256": "cc52fe1d02de9166df470543bab143f27b679424e1105b9d9f25290de927c9fc"
+    },
+    "support": []
+  },
+  "S24": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2509.21224",
+      "sha256": "4c918894280208227fb4e9e4467f504056720b840fe0afde0a5ca840e5641441"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=What%20Do%20LLM%20Agents%20Do%20When%20Left%20Alone%3F%20Evidence%20of%20Spontaneous%20M&limit=5",
+        "sha256": "2ef4e75030fd8b7040ceecfeb579256fa03b2119042427feffb88fe21d0e8a6e"
+      },
+      {
+        "url": "https://arxiv.org/abs/2509.21224",
+        "sha256": "f56faa253815c272fdda4317600c1b76d914981d72869eb9557e6df99035c528"
+      }
+    ]
+  },
+  "S25": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2611.12412",
+      "sha256": "78e62a4b25f0f1a677f72ef4a197f863fcb0a4b783d239edc0ebc0b015cf80c8"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2611.12412",
+        "sha256": "617b504de629a1b33ec9320d0e6e6aecfd3e6d57a0cb2bb0edd437f4b69afe6d"
+      }
+    ]
+  },
+  "S26": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2608.04003",
+      "sha256": "12fd35dffe14cb65032e1e193c9fd7a649bd2a5648fcd2d47b6d5bf8fa5a9457"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=PAST-Bench%3A%20Benchmarking%20the%20Foundations%20of%20Recursive%20Self-Impro&limit=5",
+        "sha256": "fbc687cebf7da25d00b1ff79af7aa1d07b0a2c712aea60a92066e670e9218ffe"
+      },
+      {
+        "url": "https://arxiv.org/abs/2608.04003",
+        "sha256": "87c3dc4f0aadddc73802198512ec113ac5f30722817e433e94ca6ea29db370dc"
+      }
+    ]
+  },
+  "S27": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2611.34400",
+      "sha256": "695ef9d11d48fa22f06eb64a4d6ae3b4e6f4b2ddc777502211c6c3dbe1ce3464"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2611.34400",
+        "sha256": "3997b2ea207b993881aca47e9f2bb8957c9db5bc15918ce9142dbaa83ab1c200"
+      }
+    ]
+  },
+  "S28": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2612.16519",
+      "sha256": "1486319dbd8c543a4b058dec1a937598e93c3f5cf6b8f2534cda32c2aa07e168"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Dissecting%20In-Context%20Continual%20Learning%20Under%20Passive%20and%20Activ&limit=5",
+        "sha256": "72a1fee9b097fc9cb8da967a2f96188303f207f93c62dfb38753989b02484a15"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.16519",
+        "sha256": "2d7bfbe1be928d874033d53e12a9e0a32f4e3cdfa47d7b2d6f4ec25aa24fb0fa"
+      }
+    ]
+  },
+  "S29": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2604.04182",
+      "sha256": "5f5cac7f5b7f9d56e574fccadbeaae67cbca06131690ca9c3e7e7c9cb4028ee9"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2604.04182",
+        "sha256": "eb387631ebf235e9785c4bbf743b242649025b002a5a0bd3a9a3a3ca618a6624"
+      }
+    ]
+  },
+  "S30": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2609.02265",
+      "sha256": "769928465a204bed0129b73315b47819812db64cbba2f29ce3acbc70be1d9554"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2609.02265",
+        "sha256": "fbd207c627860124ed530357d15a1a656bf1f1127e00c4f87e6bef70df34d239"
+      }
+    ]
+  },
+  "S31": {
+    "primary": {
+      "url": "https://aclanthology.org/2026.nora-1.2.pdf",
+      "sha256": "70c1f3c4bb811448067befd6419c8b8f200915b94b6d8a2786124dba3e807622"
+    },
+    "support": [
+      {
+        "url": "https://aclanthology.org/2026.nora-1.2/",
+        "sha256": "63805752cf7e32211149e0497ff437e4df98acbc1286b2e1f6cb21ae184fba1a"
+      }
+    ]
+  },
+  "S32": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2603.23848",
+      "sha256": "4b747a20e5c9b4509486215748c2236cc58b1f1be0688ebe3077d56d1a7da047"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2603.23848",
+        "sha256": "d217a347935d81bd8a6a9037b04709c935b9026e91738a7456c5ef8fb067964e"
+      }
+    ]
+  },
+  "S33": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2607.26637",
+      "sha256": "4186ea9a8ca5b5534e644a2a8c36e5594226df440b167093ea406e0e9a9bf42c"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2607.26637",
+        "sha256": "8923eeed4ddefbd263253a14817aed900cf5a0a8f33360ffe800889e33f6bd67"
+      }
+    ]
+  },
+  "S34": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2604.20039",
+      "sha256": "3ea4bfcee6ac1409232645e47fc5797cda13754a605caf7553b77e77511220c6"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2604.20039",
+        "sha256": "240a1e622cfbba3f11c4929b574ce8b27bacf3afbf6bc1fb62d047c3e2065a07"
+      }
+    ]
+  },
+  "S35": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2604.17283",
+      "sha256": "cb0011d801a8a1ec16da721e816e2e47b41ba8164e0abea52c48d0c6eb033f80"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=HorizonBench%3A%20Long-Horizon%20Personalization%20with%20Evolving%20Prefere&limit=5",
+        "sha256": "83fc1577dfb126965ee10c084d554ec038fea9d309b571498d073952db899439"
+      },
+      {
+        "url": "https://arxiv.org/abs/2604.17283",
+        "sha256": "534d00e77c4a0adb1369ba5336b29947767fc96d2059fca174be3756d30be9fd"
+      }
+    ]
+  },
+  "S36": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2610.25119",
+      "sha256": "a72aae0c3c02b5d648fb61afc732e0e618c796e2a049924e261c7fbe3bb7f227"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2610.25119",
+        "sha256": "3ac9a0fe783dcb2ac583e0e56def8036b93af90f51487648f61a4a27456459db"
+      }
+    ]
+  },
+  "S37": {
+    "primary": {
+      "url": "https://arxiv.org/abs/1707.07821",
+      "sha256": "a665144ccfa4e5830a5de273b2b86d6c63c6c2de46654b1bb20a78dbb47b3126"
+    },
+    "support": []
+  },
+  "S38": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2207.05742",
+      "sha256": "b01e1e1b46507319fa43782051211f0e0b6aa2cb6062ff379795ba2faaeeecc0"
+    },
+    "support": [
+      {
+        "url": "https://proceedings.mlr.press/v199/steinparz22a.html",
+        "sha256": "945ab496bea62b88a47a614bcf5935ee4e551feb206f262ffc1e4e653e00dec2"
+      }
+    ]
+  },
+  "S39": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2108.06325",
+      "sha256": "bde666ac43666c64bca9fa3e7b9da18ab1093d2dc60a926587eade94c918c3a6"
+    },
+    "support": []
+  },
+  "S40": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2610.29357",
+      "sha256": "2cb694e9ef96a2935f22808cf9f79a2965dfc8ccfb25c8a96c87eb0aedae0c15"
+    },
+    "support": []
+  },
+  "S41": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2601.19935",
+      "sha256": "c3901845afa60e74853d6e93686062da6a349cd828eb504d13fec287bdb46b91"
+    },
+    "support": [
+      {
+        "url": "https://aclanthology.org/2026.acl-long.370/",
+        "sha256": "efc12f4fefb5a122563a4a7587d72a98951f2ec2b9a85b6471b9b58c2762fcb4"
+      },
+      {
+        "url": "https://arxiv.org/abs/2601.19935",
+        "sha256": "e0766e41d1c244b981547483c167e825d1025680b28f4638c9804478de3682d3"
+      }
+    ]
+  },
+  "S42": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2310.17623",
+      "sha256": "865a689b43f6cc0fa79e7ad97db958189cc0ca1c55089b114d9d1dfb0ccfdfc9"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Proving%20Test%20Set%20Contamination%20in%20Black%20Box%20Language%20Models&limit=5",
+        "sha256": "ca47a89c275d0d4075d2ff34e31d3b31c1a96c42431f16c64eb840848fa7bf0d"
+      }
+    ]
+  },
+  "S43": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2304.15004",
+      "sha256": "cbe103e1352bd823269d767c8f257efb42d19f38c9f17c7c1cd843f0700f1e5f"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Are%20Emergent%20Abilities%20of%20Large%20Language%20Models%20a%20Mirage%3F&limit=5",
+        "sha256": "8c6b3e1be08d0d4d3d99446cc00446b88fb2efc66baf436b5a032be915dc947e"
+      }
+    ]
+  },
+  "S44": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2511.20857",
+      "sha256": "9e661320868992fdc071b37fce13e188bc8970bc9e439b2ab5c3722dbd4d4d27"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Evo-Memory%3A%20Benchmarking%20LLM%20Agent%20Test-time%20Learning%20with%20Self-&limit=5",
+        "sha256": "5124b7b4ae49527cc9493dd2908f8d99c2bd91501fe42645f76f4a767efb8d11"
+      }
+    ]
+  },
+  "S45": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2410.10813",
+      "sha256": "ca85151e7848aea0a7e54d52cfe4375ad6c00e48afe1935f5d24732136454f90"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=LongMemEval%3A%20Benchmarking%20Chat%20Assistants%20on%20Long-Term%20Interacti&limit=5",
+        "sha256": "ec13b3b0790c8df7415db2f5d18cb487bc53bf44ecd24b5ec5fa8c44d7a17e9a"
+      }
+    ]
+  },
+  "S46": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2310.08560",
+      "sha256": "fa7328c6c6b801fa1b9b6a5dd76fb1d2a8afddfc6e33bb2dd58978462bc6906f"
+    },
+    "support": []
+  },
+  "S47": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2303.11366",
+      "sha256": "3e603a9b007a656c3a0f28f1b618cf972c186d7ac7d2e0c5be3dcb11c565bf1a"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Reflexion%3A%20Language%20Agents%20with%20Verbal%20Reinforcement%20Learning&limit=5",
+        "sha256": "68e4197213500f8a9862e357641a84de512d21ce5769a3e2d1c062ad9e4ffc56"
+      }
+    ]
+  },
+  "S48": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2302.04761",
+      "sha256": "8145d37d33f6eaf0e29aff744f106da1abeee6e1a4b3aac166fad85d7bb092c3"
+    },
+    "support": [
+      {
+        "url": "https://proceedings.neurips.cc/paper/2023/hash/d842425e4bf79ba039352da0f658a906-Abstract-Conference.html",
+        "sha256": "32742c8ca926dcf4cc84420dce3b790352bd6c6a03dc8bf53a7cb3b77d95fd56"
+      },
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Toolformer%3A%20Language%20Models%20Can%20Teach%20Themselves%20to%20Use%20Tools&limit=5",
+        "sha256": "0f74dfca97f54af76f88d2c7c055d61fc6f40a0b67307224f91f579ba8301383"
+      }
+    ]
+  },
+  "S49": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2303.17651",
+      "sha256": "af2af6bfb638fd8dc612bc8078ed23978b3dbc61224cf1eaa69e6522a27e4eeb"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Self-Refine%3A%20Iterative%20Refinement%20with%20Self-Feedback&limit=5",
+        "sha256": "32d3f88fd7f6a5225104ca9f852a2bbed44643c5c4cca83ed53b1bcee85c32dc"
+      }
+    ]
+  },
+  "S50": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2304.03442",
+      "sha256": "c8d75b6bc96f872232c11b99ef01c5301afafe62066b204e5bc9b1db6db31a2f"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Generative%20Agents%3A%20Interactive%20Simulacra%20of%20Human%20Behavior&limit=5",
+        "sha256": "1b0cb76213d430178f50754f5eb4301ec0c36ffaa58bf5a069320894267ba044"
+      }
+    ]
+  },
+  "S51": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2502.12110",
+      "sha256": "50dc7e37e201f44798c0c14fc2ed80172645364c085398d1ed382662d5ae07ac"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=A-MEM%3A%20Agentic%20Memory%20for%20LLM%20Agents&limit=5",
+        "sha256": "b9e500e049edfa1727e7354b6fafd09372c49d80e0662fbf96d1443223b43758"
+      }
+    ]
+  },
+  "S52": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2207.05221",
+      "sha256": "7a21cae047283b9a91526640980a9a6d151c0c4d5dad80edc546432d395b498b"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Language%20Models%20%28Mostly%29%20Know%20What%20They%20Know&limit=5",
+        "sha256": "3c340b578ad161ac670d788003b30e89611aa9f7de8c4ccd01d47dd2d8685b8f"
+      }
+    ]
+  },
+  "S53": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2305.16291",
+      "sha256": "92e5b80920776ab028c6e7f5e00d8c41e16631665bc22b56739118cbf43d71ea"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Voyager%3A%20An%20Open-Ended%20Embodied%20Agent%20with%20Large%20Language%20Models&limit=5",
+        "sha256": "a4e884ac3f4ebdb01c9d7700ab6caf98e39de645429632ce71dfb006e3758da2"
+      }
+    ]
+  },
+  "S54": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2310.01798",
+      "sha256": "b9a6cee520360f2c1b86754737bf469c7d9110545b158f1c59a3197a731e78fa"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=Large%20Language%20Models%20Cannot%20Self-Correct%20Reasoning%20Yet&limit=5",
+        "sha256": "906997c690e02f01742e009516e58915b1eecd414719625475c547985d0ade16"
+      }
+    ]
+  },
+  "S55": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2406.19764",
+      "sha256": "3cb5a4d8b149d944bcd54e7382fbb76c95f3eeb63c3e239d7c5277b35f9faa5e"
+    },
+    "support": []
+  },
+  "S56": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2505.22648",
+      "sha256": "a86af639338fad61bf13b823dc181a1bcbe3ddab9271c4284e9ab141f8d792be"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=WebDancer%3A%20Towards%20Autonomous%20Information%20Seeking%20Agency&limit=5",
+        "sha256": "c3ec8f598822b8005e506b563166eebc5865a997b793f6b553bd11f8ea1cf2c9"
+      }
+    ]
+  },
+  "S57": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2610.40227",
+      "sha256": "67fb43d9e06ddd200763571de3c4283ed0c6df4ee29662dbbcd59c66a66c9bff"
+    },
+    "support": []
+  },
+  "S58": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2208.11349",
+      "sha256": "f01c64554063832970d7b76a7dd9488bac8c92dd995c40269559833e78066a97"
+    },
+    "support": []
+  },
+  "S59": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2409.01524",
+      "sha256": "6ced0cea7a0b4c51e5b5bcca38987542c71e61279f3c2e95773780409996e878"
+    },
+    "support": []
+  },
+  "S60": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2606.08656",
+      "sha256": "5da35b77861c8eb2624f2d3e48041db5bb7d0719b8f6139e631ee662f0c69c0f"
+    },
+    "support": [
+      {
+        "url": "https://api2.openreview.net/notes/search?term=From%20Player%20to%20Master%3A%20Enhancing%20Test-Time%20Learning%20of%20LLM%20Agent&limit=5",
+        "sha256": "a4312b0b1e679dc8f785300fa6b7cab4a2a54b5efa45b4068b9411b916d46324"
+      }
+    ]
+  },
+  "S61": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2612.10724",
+      "sha256": "ae9e9bed31e99b745917475c7fc7a9e5a26782b9a4e07ef62ae90a6fb59ac57d"
+    },
+    "support": []
+  },
+  "S62": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2501.12948",
+      "sha256": "6dda5a280d3ea97c487505c8869d23a3831ad661e0be81cf74b862569bc66b84"
+    },
+    "support": []
+  },
+  "S63": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2406.01297",
+      "sha256": "36216cdad46a3863ebcbc0fca84f2e3fdd15672bf9efc7cf1e1c3ef924258a8d"
+    },
+    "support": []
+  },
+  "S64": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2608.02358",
+      "sha256": "2b05a576d23a083ea3a4be2f8ce58926c5b35e1d83dc042275b3e7dbb7b9455b"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2608.02358",
+        "sha256": "c503080e702769fa70042f86a12c03749a932458dd63b865bfa927e85587fd9f"
+      }
+    ]
+  },
+  "S65": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2503.10248",
+      "sha256": "1e17c2bc47a86f7409df0ad4154317349f8a72cb42a826cf8f2417b98ecda561"
+    },
+    "support": []
+  },
+  "S66": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2611.14326",
+      "sha256": "0def5cf3f1c49bf235775466f8c6872e4c8ef8cfd24afac2478406bc4fb6c5cb"
+    },
+    "support": []
+  },
+  "S67": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2611.25214",
+      "sha256": "adedeb5aef4d04a2cefe19fba8a1f651810f9cea2c8b65e858bdbaf229ec98b9"
+    },
+    "support": []
+  },
+  "S68": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2611.03743",
+      "sha256": "048dbd9f27a62c276c54e0c297f02e8f14e7e27bd356b439504bafbde359745e"
+    },
+    "support": []
+  },
+  "S69": {
+    "primary": {
+      "url": "https://arxiv.org/abs/2611.05731",
+      "sha256": "a356e98070a81983f624ae093f03428ec450158e33b0a17325fb1c60a1ac912d"
+    },
+    "support": []
+  },
+  "S70": {
+    "primary": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Schapiro%20A%22%20AND%20TITLE_ABS%3A%22complementary%20learning%20systems%22&format=json&resultType=core&pageSize=4",
+      "sha256": "b7a27ec48fd826afe66ca944b4038d1628eaf1fe6f5d43557a1416cb0e24c166"
+    },
+    "support": []
+  },
+  "S71": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2612.10884",
+      "sha256": "bfca4c3e87cab563724364a4307244a35cdb51a207fba72d0183ede48310fee3"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2612.10884",
+        "sha256": "0cc750e648d9047ed7df81bd273124310a29bb3f066665ffd9c6a0fe6a7c4b18"
+      }
+    ]
+  },
+  "S72": {
+    "primary": {
+      "url": "https://arxiv.org/pdf/2610.24520",
+      "sha256": "e1f0f9fba6f0c2b7a088fa769fb01c4b28410301c7ece26689eea01771d87815"
+    },
+    "support": [
+      {
+        "url": "https://arxiv.org/abs/2610.24520",
+        "sha256": "44a38f6c880992685761105e2ad8491a620ce27d351f20f04d293e0d7c8c7f41"
+      }
+    ]
+  }
+}

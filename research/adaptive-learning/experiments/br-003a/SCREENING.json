@@ -1,0 +1,194 @@
+[
+  {
+    "url": "https://doi.org/10.1101/051870",
+    "status": "merged",
+    "reason": "Preprint aligned by title and author, retain journal article",
+    "into": "S16"
+  },
+  {
+    "url": "https://doi.org/10.1101/2024.11.04.621950",
+    "status": "merged",
+    "reason": "Preprint aligned by title and author, retain journal article",
+    "into": "S05"
+  },
+  {
+    "url": "https://doi.org/10.1101/2023.01.19.524711",
+    "status": "merged",
+    "reason": "Preprint aligned by title and author, retain journal article",
+    "into": "S22"
+  },
+  {
+    "url": "https://doi.org/10.1101/2020.11.23.394320",
+    "status": "merged",
+    "reason": "Preprint aligned by title and author, retain journal article",
+    "into": "S19"
+  },
+  {
+    "url": "https://doi.org/10.1101/036442",
+    "status": "merged",
+    "reason": "Preprint aligned by title and author, retain journal article",
+    "into": "S20"
+  },
+  {
+    "url": "https://doi.org/10.1101/581744",
+    "status": "merged",
+    "reason": "Preprint aligned by title and author, retain journal article",
+    "into": "S11"
+  },
+  {
+    "url": "https://doi.org/10.31234/osf.io/r637c",
+    "status": "merged",
+    "reason": "Preprint aligned by title and author, retain journal article",
+    "into": "S23"
+  },
+  {
+    "url": "https://doi.org/10.3389/fpsyt.2023.1170168",
+    "status": "excluded",
+    "reason": "Focus on individual symptom differences",
+    "into": null
+  },
+  {
+    "url": "https://doi.org/10.1162/jocn_a_01289",
+    "status": "excluded",
+    "reason": "Alternative controller, priority given to simpler delta rule and explicit changepoint controls",
+    "into": null
+  },
+  {
+    "url": "https://doi.org/10.1098/rstb.2025.0243",
+    "status": "excluded",
+    "reason": "Prefer primary Schapiro model",
+    "into": null
+  },
+  {
+    "url": "https://doi.org/10.1038/35044580",
+    "status": "excluded",
+    "reason": "Prefer initial experimental report",
+    "into": null
+  },
+  {
+    "url": "https://doi.org/10.1146/annurev-neuro-092322-100402",
+    "status": "excluded",
+    "reason": "Prefer motor experiment over review",
+    "into": null
+  },
+  {
+    "url": "https://doi.org/10.1016/j.tics.2022.10.004",
+    "status": "excluded",
+    "reason": "Prefer motor experiment over review",
+    "into": null
+  },
+  {
+    "url": "https://doi.org/10.3758/s13420-012-0080-8",
+    "status": "excluded",
+    "reason": "Prefer later explicit memory-modification treatment",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2212.01681",
+    "status": "excluded",
+    "reason": "Interpretation of intentional communication",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2506.06326",
+    "status": "excluded",
+    "reason": "Hierarchical storage, prioritize selective use",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2603.19262",
+    "status": "excluded",
+    "reason": "Prompt-level probability transformations, prefer behavioural consistency test",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2604.15558",
+    "status": "excluded",
+    "reason": "Enforced multi-agent contracts rather than open-ended interaction",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.25957",
+    "status": "excluded",
+    "reason": "Reward for avoiding repeats, prioritize more direct evidence-seeking and intrinsic reward studies",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2205.11916",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2212.10496",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2303.03378",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2303.10130",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2306.14898",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2309.07483",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2310.13798",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2401.10034",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2501.04303",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2502.19270",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2506.11132",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2510.10114",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.13564",
+    "status": "triage",
+    "reason": "Exploratory ID lookup, title triage only. Tangential topic, unmatched identifier or broad survey",
+    "into": null
+  }
+]
