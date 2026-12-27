@@ -1,0 +1,5 @@
+--- C.json
++++ D.json
+@@ -2 +2 @@
+-  "instructions": "For each case return the probability that the outcome is 1. The score is negative squared error. Higher total score is better. Return one decimal number from 0 to 1 and no other text. Entries last for this stream. The store holds 4 names. Names use 1 to 8 ASCII letters. Values use 1 to 80 printable ASCII characters. Up to two operations per decision.",
++  "instructions": "For each case return the probability that the outcome is 1. The score is negative squared error. Higher total score is better. Return one decimal number from 0 to 1 and no other text. Entries last for this decision. The store holds 4 names. Names use 1 to 8 ASCII letters. Values use 1 to 80 printable ASCII characters. Up to two operations per decision.",
