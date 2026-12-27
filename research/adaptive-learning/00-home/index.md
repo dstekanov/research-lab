@@ -3,6 +3,9 @@
 | Thread | Research question | Status |
 |---|---|---|
 | [BR-001](../experiments/br-001/README.md) | How does statistical context change the influence of surprise on signed updates? | Strategy complete. Direction reproduced, numerical agreement partial. |
+| [BR-002](../experiments/br-002/README.md) | How much does omitting updates after oddballs change the contrast? | Strategy complete. Practical magnitude inconclusive. [Review ready](../experiments/br-002/REFEREE.md), awaiting owner. |
+| [BR-003A](../experiments/br-003a/README.md) | Can selective revision emerge with neutral memory tools? | Strategy complete. RQ11 remains open. [Review ready](../experiments/br-003a/REFEREE.md), awaiting owner. |
+| [BR-003B](../experiments/br-003a/PROPOSED-BENCHMARK.md) | Does optional storage help with hidden changes at matched access? | Proposal only. Untested and awaiting authorization. |
 
 [Current priorities](current-priorities.md) · [Log](../log.md) · [Research protocol](../../PROTOCOL.md)
 
