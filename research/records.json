@@ -1,0 +1,95 @@
+{
+  "programs": [
+    {"id": "adaptive-learning", "title": "Adaptive learning"}
+  ],
+  "threads": [
+    {
+      "id": "BR-001",
+      "program": "adaptive-learning",
+      "parent": null,
+      "title": "Learning from surprise",
+      "question": "How does context change the influence of surprise on the next prediction?",
+      "kind": "Reproduction",
+      "stage": "Strategy",
+      "workflow": "COMPLETE",
+      "outcome": "PARTIAL REPRODUCTION",
+      "review": "CONCERN",
+      "decision": "BRANCHED",
+      "summary": "Surprise increased the weight of errors when the target could jump and reduced it when outliers were isolated. Two calculations agree, but the interaction t statistic missed the published value by more than the frozen tolerance.",
+      "open": ["Why does the interaction statistic differ from the published value?", "Does surprise primarily affect whether people move?"],
+      "next": "Keep the discrepancy open until the original estimates or a comparable MATLAB run are available.",
+      "depends": [],
+      "evidence": ["README.md", "PLAN.md", "results.json", "AUDIT.md", "REFEREE.md", "STRATEGY.md", "report.html"],
+      "sources": {
+        "Behavioral dataset": "https://doi.org/10.5061/dryad.570pf8n",
+        "Original article": "https://elifesciences.org/articles/46975",
+        "MATLAB analysis": "https://github.com/learning-memory-and-decision-lab/NassarBrucknerFrank_eLife_2019/tree/ed500ff28129c7d9a021fe167782bc07ebf7c23d"
+      }
+    },
+    {
+      "id": "BR-002",
+      "program": "adaptive-learning",
+      "parent": "BR-001",
+      "title": "Post-oddball exclusions",
+      "question": "Does excluding updates after oddballs alter the estimated interaction between surprise and context?",
+      "kind": "Sensitivity analysis",
+      "stage": "Scout",
+      "workflow": "IN PROGRESS",
+      "outcome": "PENDING",
+      "review": "PENDING",
+      "decision": "AUTHORIZED",
+      "summary": "An exploratory comparison in the original sample will restore excluded updates and compare the change with matched random exclusions.",
+      "open": ["How sensitive is the estimate to excluding updates after oddballs?"],
+      "next": "Check the baseline before comparing exclusions.",
+      "depends": [],
+      "evidence": [],
+      "sources": {
+        "Behavioral dataset": "https://doi.org/10.5061/dryad.570pf8n",
+        "Original article": "https://elifesciences.org/articles/46975"
+      }
+    },
+    {
+      "id": "BR-003A",
+      "program": "adaptive-learning",
+      "parent": "BR-001",
+      "title": "Autonomous belief revision",
+      "question": "Can an agent revise beliefs through experience with persistent memory without a programmed strategy or cognitive instructions?",
+      "kind": "Literature review",
+      "stage": "Plan",
+      "workflow": "IN PROGRESS",
+      "outcome": "PENDING",
+      "review": "PENDING",
+      "decision": "AUTHORIZED",
+      "summary": "RQ11 prioritizes neutral memory tools and generic objectives. The review separates this condition from prescribed strategies, explicit prompts and matched access without persistence.",
+      "open": ["Does existing evidence distinguish a learned revision strategy from the expression of a pretrained capability?"],
+      "next": "Challenge the novelty of RQ11 using the closest available experiments.",
+      "depends": [],
+      "evidence": [],
+      "sources": {}
+    },
+    {
+      "id": "BR-003B",
+      "program": "adaptive-learning",
+      "parent": "BR-003A",
+      "title": "Memory under hidden change",
+      "question": "Does access to persistent memory help agents separate transient surprises from lasting changes?",
+      "kind": "Benchmark",
+      "stage": "Proposal",
+      "workflow": "PROPOSED",
+      "outcome": "UNTESTED",
+      "review": "PENDING",
+      "decision": "AWAITING OWNER",
+      "summary": "A candidate comparison of neutral memory tools and matched information access. No execution has been authorized.",
+      "open": ["What advantage, if any, remains after matching the information budget?"],
+      "next": "Await the owner's decision before planning any model run.",
+      "depends": [],
+      "evidence": [],
+      "sources": {}
+    }
+  ],
+  "engineering": [
+    {"id": "RP-15", "title": "Dataset source discovery", "status": "IN PROGRESS", "path": "research-pipeline/README.md"},
+    {"id": "RP-16", "title": "Novelty assessment", "status": "IN PROGRESS", "path": "research-pipeline/README.md"},
+    {"id": "RP-17", "title": "Interactive research tree", "status": "IN PROGRESS", "path": "research-pipeline/README.md"}
+  ]
+}
