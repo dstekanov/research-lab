@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What changes when we restore excluded updates? · BR-002</title>
+<style>
+:root{--ink:#162f2a;--green:#0b6559;--rust:#a44020;--rule:#bfcec6;--quiet:#405952;--pale:#e4f1eb}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f3;color:var(--ink);font:17px/1.58 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{margin:auto;width:min(1100px,91%)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:28px 0 16px;border-bottom:2px solid var(--ink)}
+header,.tag{font:700 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}
+.tag{color:var(--green);margin:0 0 14px}.warm{color:var(--rust)}
+h1,h2,h3{line-height:1.09;margin:0 0 .45em}h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,72px);max-width:22ch}
+h2{font-size:clamp(30px,3vw,40px)}h3{font-size:19px;line-height:1.35;margin-top:18px}
+p{margin:0 0 1em;max-width:74ch}
+a{color:var(--green);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--rust)}
+section{padding:clamp(25px,4vw,48px) 0;border-bottom:1px solid var(--rule)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,54px);align-items:center}
+.grid>*{min-width:0}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.48;max-width:72ch}
+.key{color:#fff;background:#113f37;padding:24px clamp(18px,3vw,32px);border-radius:5px}
+.key .tag{color:#bbdfd0;margin-bottom:4px}
+.key strong{font:500 clamp(42px,4.8vw,62px)/1.2 Georgia,serif}
+.key p{margin-bottom:5px}.key p:last-child{margin:12px 0 0;padding-top:12px;border-top:1px solid #719589}
+figure{margin:0;padding:18px;border:1px solid #d1ddd5;border-radius:5px;background:#fff}
+svg{display:block;height:auto;width:100%}
+figcaption,.note,footer,small{color:var(--quiet);font-size:14px;line-height:1.55}
+figcaption{margin:8px 7px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:14px 0}
+th,td{padding:11px 8px;border-bottom:1px solid var(--rule);text-align:right}
+tr>:first-child{text-align:left}td{font-weight:650}th{text-align:left}thead th{text-align:right;background:var(--pale)}
+small{display:block;font-size:13px;font-weight:450}
+.keyline{color:var(--rust);font-weight:700}
+aside{border-left:3px solid var(--rust);padding:12px 18px;background:#f8ede3}
+footer{padding:28px 0 48px}
+footer p{max-width:96ch}
+code{font:14px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+@media(max-width:850px){
+.grid{grid-template-columns:1fr;gap:16px}.grid>figure{max-width:600px;margin:auto;width:100%}body{font-size:16px}
+figure{padding:10px 5px}th,td{padding:9px 3px}table{font-size:14px}small{font-size:12px}
+header{font-size:11px}.key{padding:18px}
+}
+@media print{
+body{font-size:10pt;background:white}main,header,footer{width:100%}h1{font-size:34pt}h2{font-size:23pt}.lead{font-size:13pt}
+.key{color:var(--ink);background:#fff;border:1px solid var(--rule)}.key .tag{color:var(--green)}
+.key strong{font-size:30pt}section{padding:14px 0}.grid{grid-template-columns:1fr 1fr;gap:16px}
+figure,table,aside,.key{break-inside:avoid}h2,h3{break-after:avoid}
+figcaption,footer,table,.note{font-size:9pt}small{font-size:8pt}
+}
+</style>
+</head>
+<body>
+<header><span>Research Lab &nbsp; / &nbsp; BR-002</span><span>Exploratory analysis · 27 Dec 2026</span></header>
+<main>
+<section>
+<p class="tag warm">Adaptive learning · After BR-001</p>
+<h1>What changes when we restore excluded updates?</h1>
+<p class="lead">The contrast between contexts gets smaller, and its direction holds. Excluding 1,319 updates after unusual shots raised the estimate by <strong>8.04%</strong> relative to including them. Whether that shift matters in practice remains uncertain.</p>
+<div class="grid">
+<div class="key">
+<p class="tag">Original minus restored</p>
+<strong>+0.0532</strong>
+<p>95% paired interval &nbsp; 0.0323 to 0.0741</p>
+<p>The interval clears zero and extends just past +0.07. It leaves room for both a small shift and a materially larger estimate.</p>
+</div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 186" role="img" aria-labelledby="shift-t shift-d" font-family="system-ui,sans-serif">
+<title id="shift-t">Paired estimate relative to the exploratory margin</title><desc id="shift-d">The confidence interval clears zero and extends just beyond the upper margin.</desc>
+<rect x="94.99999999999997" y="46" width="350.0" height="97" fill="#e4f1eb"/>
+<text x="270.00" y="27" fill="#0b6559" font-size="17" font-weight="650" text-anchor="middle">Exploratory range</text>
+<line x1="20.00" y1="143" x2="520.00" y2="143" stroke="#415b56" stroke-width="1" stroke-dasharray="none"/>
+<line x1="270.00" y1="46" x2="270.00" y2="143" stroke="#415b56" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="95.00" y1="46" x2="95.00" y2="143" stroke="#a44020" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="95.00" y="169" fill="#a44020" font-size="17" font-weight="450" text-anchor="middle">−0.07</text>
+<line x1="445.00" y1="46" x2="445.00" y2="143" stroke="#a44020" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="445.00" y="169" fill="#a44020" font-size="17" font-weight="450" text-anchor="middle">+0.07</text>
+<text x="270.00" y="169" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0</text>
+<text x="393.01" y="79" fill="#162f2a" font-size="20" font-weight="650" text-anchor="middle">+0.0532</text>
+<line x1="350.77" y1="104" x2="455.25" y2="104" stroke="#162f2a" stroke-width="4" stroke-dasharray="none"/>
+<line x1="350.77" y1="96" x2="350.77" y2="112" stroke="#162f2a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="455.25" y1="96" x2="455.25" y2="112" stroke="#162f2a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="403.01" cy="104" r="8" fill="#162f2a" stroke="white" stroke-width="2"/>
+</svg>
+<figcaption>The point shows the mean difference across 39 people. The line shows its 95% interval. The shaded range uses a margin proposed after BR&#8209;001.</figcaption></figure>
+</div>
+</section>
+<section>
+<p class="tag">01 &nbsp; / &nbsp; Same people, different selections</p>
+<div class="grid">
+<div>
+<h2>Which updates count?</h2>
+<p>People moved a shield to catch a cannonball. The cannon could abruptly change aim in one context. In the other, aim drifted and occasional shots landed at random. These random shots were called oddballs.</p>
+<p>After an oddball, moving back could reflect memory of an earlier position. The authors excluded the update in response to the <em>next</em> observation. We restored just those updates.</p>
+</div>
+<div>
+<h3>From trials to usable updates</h3>
+<table aria-label="Participant and observation flow">
+<tbody>
+<tr><th scope="row">Participants in every comparison</th><td>39</td></tr>
+<tr><th scope="row">Original observations</th><td>18,720</td></tr>
+<tr><th scope="row">Block endings with no next update</th><td>−312</td></tr>
+<tr><th scope="row">Other invalid rows</th><td>0</td></tr>
+<tr><th scope="row">B · All eligible updates</th><td>18,408</td></tr>
+<tr><th scope="row">Post-oddball exclusions</th><td>−1,319</td></tr>
+<tr><th scope="row">A · Original selection</th><td>17,089</td></tr>
+</tbody>
+</table>
+<p class="note">Both selections retain 9,204 changepoint updates. A retains 7,885 oddball updates, B retains 9,204. C uses A’s counts with random exclusions.</p>
+</div></div>
+</section>
+<section>
+<p class="tag">02 &nbsp; / &nbsp; Direct estimates</p>
+<div class="grid">
+<div>
+<h2>Both patterns survive</h2>
+<p>As surprise rose, people gave prediction errors more weight in changepoint blocks and less weight in oddball blocks. Restoring the updates mainly weakened the negative oddball slope.</p>
+<table aria-label="Arm means and participant-level 95 percent intervals"><thead><tr><th scope="col">Estimate</th><th scope="col">A · Original</th><th scope="col">B · Restored</th></tr></thead>
+<tbody><tr><th scope="row">Interaction</th><td>0.7148<small>0.5698 to 0.8597</small></td><td>0.6616<small>0.5170 to 0.8061</small></td></tr><tr><th scope="row">Change&shy;point</th><td>0.3845<small>0.2844 to 0.4845</small></td><td>0.3822<small>0.2841 to 0.4803</small></td></tr><tr><th scope="row">Oddball</th><td>−0.3303<small>−0.4314 to −0.2292</small></td><td>−0.2794<small>−0.3783 to −0.1804</small></td></tr></tbody></table>
+<p class="note">The interaction is the contrast between surprise slopes. The interval on the paired difference accounts for repeated observations of the same people. Overlap of these separate intervals cannot answer the paired question.</p>
+</div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 350" role="img" aria-labelledby="arms-t arms-d" font-family="system-ui,sans-serif">
+<title id="arms-t">Interaction and context estimates</title><desc id="arms-d">Both interaction estimates are positive. The oddball slope moves toward zero when restored rows are included.</desc>
+<line x1="51.00" y1="10" x2="51.00" y2="310" stroke="#d7e3df" stroke-width="1.5" stroke-dasharray="none"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="51.00" y="335" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">−0.5</text>
+<line x1="208.33" y1="10" x2="208.33" y2="310" stroke="#415b56" stroke-width="1.5" stroke-dasharray="none"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="208.33" y="335" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0</text>
+<line x1="365.67" y1="10" x2="365.67" y2="310" stroke="#d7e3df" stroke-width="1.5" stroke-dasharray="none"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="365.67" y="335" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0.5</text>
+<line x1="523.00" y1="10" x2="523.00" y2="310" stroke="#d7e3df" stroke-width="1.5" stroke-dasharray="none"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="523.00" y="335" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">1</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="61.00" y="29" fill="#162f2a" font-size="17" font-weight="650" text-anchor="start">Interaction</text>
+<line x1="387.64" y1="51" x2="478.85" y2="51" stroke="#0b6559" stroke-width="4" stroke-dasharray="none"/>
+<line x1="387.64" y1="43" x2="387.64" y2="59" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<line x1="478.85" y1="43" x2="478.85" y2="59" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="433.25" cy="51" r="8" fill="#0b6559" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="57" fill="#0b6559" font-size="18" font-weight="650" text-anchor="start">A</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="373.64" y="57" fill="#0b6559" font-size="17" font-weight="650" text-anchor="end">0.7148</text>
+<line x1="371.01" y1="82" x2="461.99" y2="82" stroke="#a44020" stroke-width="4" stroke-dasharray="none"/>
+<line x1="371.01" y1="74" x2="371.01" y2="90" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<line x1="461.99" y1="74" x2="461.99" y2="90" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="416.50" cy="82" r="8" fill="#a44020" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="88" fill="#a44020" font-size="18" font-weight="650" text-anchor="start">B</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="357.01" y="88" fill="#a44020" font-size="17" font-weight="650" text-anchor="end">0.6616</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="61.00" y="132" fill="#162f2a" font-size="17" font-weight="650" text-anchor="start">Changepoint</text>
+<line x1="297.83" y1="154" x2="360.79" y2="154" stroke="#0b6559" stroke-width="4" stroke-dasharray="none"/>
+<line x1="297.83" y1="146" x2="297.83" y2="162" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<line x1="360.79" y1="146" x2="360.79" y2="162" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="329.31" cy="154" r="8" fill="#0b6559" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="160" fill="#0b6559" font-size="18" font-weight="650" text-anchor="start">A</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="374.79" y="160" fill="#0b6559" font-size="17" font-weight="650" text-anchor="start">0.3845</text>
+<line x1="297.73" y1="185" x2="359.47" y2="185" stroke="#a44020" stroke-width="4" stroke-dasharray="none"/>
+<line x1="297.73" y1="177" x2="297.73" y2="193" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<line x1="359.47" y1="177" x2="359.47" y2="193" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="328.60" cy="185" r="8" fill="#a44020" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="191" fill="#a44020" font-size="18" font-weight="650" text-anchor="start">B</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="373.47" y="191" fill="#a44020" font-size="17" font-weight="650" text-anchor="start">0.3822</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="61.00" y="235" fill="#162f2a" font-size="17" font-weight="650" text-anchor="start">Oddball</text>
+<line x1="72.60" y1="257" x2="136.20" y2="257" stroke="#0b6559" stroke-width="4" stroke-dasharray="none"/>
+<line x1="72.60" y1="249" x2="72.60" y2="265" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<line x1="136.20" y1="249" x2="136.20" y2="265" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="104.40" cy="257" r="8" fill="#0b6559" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="263" fill="#0b6559" font-size="18" font-weight="650" text-anchor="start">A</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="150.20" y="263" fill="#0b6559" font-size="17" font-weight="650" text-anchor="start">−0.3303</text>
+<line x1="89.30" y1="288" x2="151.56" y2="288" stroke="#a44020" stroke-width="4" stroke-dasharray="none"/>
+<line x1="89.30" y1="280" x2="89.30" y2="296" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<line x1="151.56" y1="280" x2="151.56" y2="296" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="120.43" cy="288" r="8" fill="#a44020" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="294" fill="#a44020" font-size="18" font-weight="650" text-anchor="start">B</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="165.56" y="294" fill="#a44020" font-size="17" font-weight="650" text-anchor="start">−0.2794</text>
+</svg>
+<figcaption>Regression coefficient units. Lines show participant-level 95% t intervals. The same 39 people contribute to every point.</figcaption>
+</figure>
+</div>
+<h3>How consistent was the shift?</h3>
+<p>Exclusion raised the interaction for 31 participants and lowered it for 8. The interaction kept its sign in 39 people. Omitting one person at a time yielded mean differences from 0.04761 to 0.05710, a maximum absolute change of 0.00559.</p>
+<p class="note">Median 0.04299 &nbsp; · &nbsp; SD 0.06446 &nbsp; · &nbsp; SE 0.01032 &nbsp; · &nbsp; Paired t(38) = 5.154 &nbsp; · &nbsp; Two-sided p = 8.19e-06 &nbsp; · &nbsp; d<sub>z</sub> = 0.825</p>
+<aside><strong>Practical verdict · Inconclusive.</strong> The 95% interval had to lie entirely above +0.07 for material inflation, below −0.07 for material attenuation, or inside both limits for practical stability. This exploratory rule has no independent validation. We performed no formal equivalence test.</aside>
+</section>
+<section>
+<p class="tag">03 &nbsp; / &nbsp; Matched random deletions</p>
+<div class="grid">
+<div>
+<h2>Could the sample size alone account for it?</h2>
+<p>We removed the same number of eligible oddball updates at random within each person and block, starting from B each time. <span class="keyline">None of 100 masks</span> produced an absolute shift as large as the original selection.</p>
+<p>For this simulation, the 95% exact binomial interval runs from zero to 3.62%. A larger set of draws might still yield such a shift.</p>
+<p class="note">Mean C − B 0.00039, SD 0.00760, Monte Carlo SE 0.00076. The central 95% of simulated shifts spans −0.01316 to 0.01540 by linear quantiles.</p>
+</div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 263" role="img" aria-labelledby="masks-t masks-d" font-family="system-ui,sans-serif">
+<title id="masks-t">Matched random deletions compared with the observed shift</title><desc id="masks-d">The observed A minus B shift exceeds the magnitude of all 100 random shifts.</desc>
+<line x1="22.00" y1="218" x2="516.00" y2="218" stroke="#415b56" stroke-width="1" stroke-dasharray="none"/>
+<line x1="165.75" y1="64" x2="165.75" y2="218" stroke="#96aca4" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="165.75" y="30" fill="#0b6559" font-size="17" font-weight="650" text-anchor="middle">Matched deletions</text>
+<text x="471.68" y="30" fill="#a44020" font-size="17" font-weight="650" text-anchor="middle">Observed</text>
+<text x="471.68" y="54" fill="#a44020" font-size="17" font-weight="650" text-anchor="middle">+0.0532</text>
+<line x1="471.68" y1="65" x2="471.68" y2="218" stroke="#a44020" stroke-width="2.8" stroke-dasharray="none"/>
+<circle cx="471.68" cy="218" r="6" fill="#a44020"/>
+<text x="50.75" y="246" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">−0.02</text>
+<text x="165.75" y="246" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0</text>
+<text x="280.75" y="246" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0.02</text>
+<text x="395.75" y="246" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0.04</text>
+<text x="510.75" y="246" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0.06</text>
+<circle cx="50.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="73.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="85.25" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="96.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="96.75" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="96.75" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="108.25" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="119.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="119.75" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="119.75" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="119.75" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="119.75" cy="167" r="4.6" fill="#0b6559"/>
+<circle cx="119.75" cy="156" r="4.6" fill="#0b6559"/>
+<circle cx="119.75" cy="145" r="4.6" fill="#0b6559"/>
+<circle cx="131.25" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="131.25" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="131.25" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="131.25" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="131.25" cy="167" r="4.6" fill="#0b6559"/>
+<circle cx="131.25" cy="156" r="4.6" fill="#0b6559"/>
+<circle cx="131.25" cy="145" r="4.6" fill="#0b6559"/>
+<circle cx="131.25" cy="134" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="167" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="156" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="145" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="134" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="123" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="112" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="101" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="90" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="79" r="4.6" fill="#0b6559"/>
+<circle cx="142.75" cy="68" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="167" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="156" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="145" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="134" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="123" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="112" r="4.6" fill="#0b6559"/>
+<circle cx="154.25" cy="101" r="4.6" fill="#0b6559"/>
+<circle cx="165.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="165.75" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="165.75" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="165.75" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="167" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="156" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="145" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="134" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="123" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="112" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="101" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="90" r="4.6" fill="#0b6559"/>
+<circle cx="177.25" cy="79" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="167" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="156" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="145" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="134" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="123" r="4.6" fill="#0b6559"/>
+<circle cx="188.75" cy="112" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="167" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="156" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="145" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="134" r="4.6" fill="#0b6559"/>
+<circle cx="200.25" cy="123" r="4.6" fill="#0b6559"/>
+<circle cx="211.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="211.75" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="211.75" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="211.75" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="223.25" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="223.25" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="223.25" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="234.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="234.75" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="234.75" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="246.25" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="246.25" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="246.25" cy="189" r="4.6" fill="#0b6559"/>
+<circle cx="246.25" cy="178" r="4.6" fill="#0b6559"/>
+<circle cx="257.75" cy="211" r="4.6" fill="#0b6559"/>
+<circle cx="257.75" cy="200" r="4.6" fill="#0b6559"/>
+<circle cx="292.25" cy="211" r="4.6" fill="#0b6559"/>
+</svg>
+<figcaption>Each green dot is one mask’s mean C − B grouped in bins of width 0.002. The orange line marks A − B. These repetitions reuse the sample and do not add independent participants.</figcaption></figure>
+</div>
+</section>
+<section>
+<p class="tag">04 &nbsp; / &nbsp; Interpretation and limits</p>
+<h2>Report both estimates</h2>
+<p>The <a href="https://elifesciences.org/articles/46975">original article</a> reports that inclusion preserved the main findings. The <a href="https://github.com/learning-memory-and-decision-lab/NassarBrucknerFrank_eLife_2019/blob/ed500ff28129c7d9a021fe167782bc07ebf7c23d/nassarBrucknerFrank2019_analysis.m#L311-L322">authors’ analysis notes</a> describe larger residual variance after oddballs. Both observations are compatible with this result.</p>
+<div class="grid">
+<div>
+<h3>Where the model fits less well</h3>
+<p>With the restored model, mean circular loss was 0.08617 on restored rows versus 0.04923 on the other oddball rows. Overall loss was 0.03932 in A and 0.04295 in B. This measure, 1 − cos(residual), also responds to systematic bias.</p>
+<p>Every fit converged. In each set of 39 fits two concentration estimates reached 100. No regression coefficient hit a bound.</p>
+</div>
+<div>
+<h3>What this study cannot explain</h3>
+<p>Random deletion matches block counts but leaves timing and surprise uncontrolled. The comparison cannot separate memory, correction and learning mechanisms.</p>
+<p>These exploratory estimates reuse the original sample and full-session event rates. The discrepancy between the paper’s t = 9.9 and the BR-001 Python result of 9.98459 remains open.</p>
+</div></div>
+</section>
+</main>
+<footer>
+<p><strong>Methods.</strong> We rebuilt the original primary estimate before fitting the other selections. Full histories, centering, circular regression, bounds and optimizer settings were fixed. The only primary inference was a two-sided paired test at 5%. Context slopes and simulation summaries are descriptive.</p>
+<p>Codex contributed the implementation and report. A separate Codex context recalculated the primary contrast from the same behavioral archive. This study adds no new participants. The reviewed records describe the limits of that check.</p>
+<p><a href="https://github.com/dstekanov/research-lab/blob/main/research/adaptive-learning/experiments/br-002/PLAN.md">Frozen plan</a> &nbsp; · &nbsp; <a href="https://github.com/dstekanov/research-lab/blob/main/research/adaptive-learning/experiments/br-002/results.json">Aggregate data</a> &nbsp; · &nbsp; <a href="https://github.com/dstekanov/research-lab/blob/main/research/adaptive-learning/experiments/br-002/RESULTS.md">Analysis record</a> &nbsp; · &nbsp; <a href="https://github.com/dstekanov/research-lab/blob/main/research/adaptive-learning/experiments/br-002/AUDIT.md">Audit</a> &nbsp; · &nbsp; <a href="https://github.com/dstekanov/research-lab/blob/main/research/adaptive-learning/experiments/br-002/REFEREE.md">Rulings</a> &nbsp; · &nbsp; <a href="https://github.com/dstekanov/research-lab/blob/main/research/adaptive-learning/experiments/br-002/REPRODUCE.md">Reproduction steps</a></p>
+<p>From the experiment directory with the pinned archive and Python environment, run <code>python verify.py</code> and <code>python render.py</code>. All figures are embedded and require no internet connection.</p>
+</footer>
+</body></html>

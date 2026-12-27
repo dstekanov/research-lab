@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 350" role="img" aria-labelledby="arms-t arms-d" font-family="system-ui,sans-serif">
+<title id="arms-t">Interaction and context estimates</title><desc id="arms-d">Both interaction estimates are positive. The oddball slope moves toward zero when restored rows are included.</desc>
+<line x1="51.00" y1="10" x2="51.00" y2="310" stroke="#d7e3df" stroke-width="1.5" stroke-dasharray="none"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="51.00" y="335" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">−0.5</text>
+<line x1="208.33" y1="10" x2="208.33" y2="310" stroke="#415b56" stroke-width="1.5" stroke-dasharray="none"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="208.33" y="335" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0</text>
+<line x1="365.67" y1="10" x2="365.67" y2="310" stroke="#d7e3df" stroke-width="1.5" stroke-dasharray="none"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="365.67" y="335" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">0.5</text>
+<line x1="523.00" y1="10" x2="523.00" y2="310" stroke="#d7e3df" stroke-width="1.5" stroke-dasharray="none"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="523.00" y="335" fill="#415b56" font-size="17" font-weight="450" text-anchor="middle">1</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="61.00" y="29" fill="#162f2a" font-size="17" font-weight="650" text-anchor="start">Interaction</text>
+<line x1="387.64" y1="51" x2="478.85" y2="51" stroke="#0b6559" stroke-width="4" stroke-dasharray="none"/>
+<line x1="387.64" y1="43" x2="387.64" y2="59" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<line x1="478.85" y1="43" x2="478.85" y2="59" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="433.25" cy="51" r="8" fill="#0b6559" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="57" fill="#0b6559" font-size="18" font-weight="650" text-anchor="start">A</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="373.64" y="57" fill="#0b6559" font-size="17" font-weight="650" text-anchor="end">0.7148</text>
+<line x1="371.01" y1="82" x2="461.99" y2="82" stroke="#a44020" stroke-width="4" stroke-dasharray="none"/>
+<line x1="371.01" y1="74" x2="371.01" y2="90" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<line x1="461.99" y1="74" x2="461.99" y2="90" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="416.50" cy="82" r="8" fill="#a44020" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="88" fill="#a44020" font-size="18" font-weight="650" text-anchor="start">B</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="357.01" y="88" fill="#a44020" font-size="17" font-weight="650" text-anchor="end">0.6616</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="61.00" y="132" fill="#162f2a" font-size="17" font-weight="650" text-anchor="start">Changepoint</text>
+<line x1="297.83" y1="154" x2="360.79" y2="154" stroke="#0b6559" stroke-width="4" stroke-dasharray="none"/>
+<line x1="297.83" y1="146" x2="297.83" y2="162" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<line x1="360.79" y1="146" x2="360.79" y2="162" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="329.31" cy="154" r="8" fill="#0b6559" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="160" fill="#0b6559" font-size="18" font-weight="650" text-anchor="start">A</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="374.79" y="160" fill="#0b6559" font-size="17" font-weight="650" text-anchor="start">0.3845</text>
+<line x1="297.73" y1="185" x2="359.47" y2="185" stroke="#a44020" stroke-width="4" stroke-dasharray="none"/>
+<line x1="297.73" y1="177" x2="297.73" y2="193" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<line x1="359.47" y1="177" x2="359.47" y2="193" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="328.60" cy="185" r="8" fill="#a44020" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="191" fill="#a44020" font-size="18" font-weight="650" text-anchor="start">B</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="373.47" y="191" fill="#a44020" font-size="17" font-weight="650" text-anchor="start">0.3822</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="61.00" y="235" fill="#162f2a" font-size="17" font-weight="650" text-anchor="start">Oddball</text>
+<line x1="72.60" y1="257" x2="136.20" y2="257" stroke="#0b6559" stroke-width="4" stroke-dasharray="none"/>
+<line x1="72.60" y1="249" x2="72.60" y2="265" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<line x1="136.20" y1="249" x2="136.20" y2="265" stroke="#0b6559" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="104.40" cy="257" r="8" fill="#0b6559" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="263" fill="#0b6559" font-size="18" font-weight="650" text-anchor="start">A</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="150.20" y="263" fill="#0b6559" font-size="17" font-weight="650" text-anchor="start">−0.3303</text>
+<line x1="89.30" y1="288" x2="151.56" y2="288" stroke="#a44020" stroke-width="4" stroke-dasharray="none"/>
+<line x1="89.30" y1="280" x2="89.30" y2="296" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<line x1="151.56" y1="280" x2="151.56" y2="296" stroke="#a44020" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="120.43" cy="288" r="8" fill="#a44020" stroke="white" stroke-width="2"/>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="13.00" y="294" fill="#a44020" font-size="18" font-weight="650" text-anchor="start">B</text>
+<text paint-order="stroke" stroke="white" stroke-width="5" x="165.56" y="294" fill="#a44020" font-size="17" font-weight="650" text-anchor="start">−0.2794</text>
+</svg>
