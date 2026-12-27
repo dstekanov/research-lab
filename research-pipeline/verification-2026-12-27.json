@@ -1,0 +1,109 @@
+{
+  "date_utc": "2026-12-27",
+  "checkout": "75462cc95dd923f07805cf51026fa32c91dd5dea",
+  "source": "full local git clone --no-local",
+  "python": "3.11.9",
+  "numpy": "1.26.4",
+  "scipy": "1.14.0",
+  "passed_by_invocation": {
+    "queue": {
+      "test_discovery": 23,
+      "test_lab": 5,
+      "test_novelty": 25,
+      "test_regressions": 9,
+      "tree": 17
+    },
+    "live-retry": {
+      "test_discovery": 3,
+      "novelty": 2
+    },
+    "br-001-tests": {
+      "test_analysis": 10
+    },
+    "br-002-tests": {
+      "test_package": 5,
+      "test_sensitivity": 8
+    },
+    "br-003a-tests": {
+      "test_review": 5
+    }
+  },
+  "unique_passed": 112,
+  "default_skipped_then_run": 3,
+  "not_run_among_listed_cases": 0,
+  "first_live_failure": {
+    "test": "test_discovery.Live.test_adapters",
+    "provider": "datacite",
+    "cause": "timeout",
+    "retry": "all five opt-in tests passed unchanged"
+  },
+  "hashes_checked": {
+    "br-001": 24,
+    "br-002": 26,
+    "br-003a": 25
+  },
+  "br002_recomputed_json_equal": {
+    "executor": true,
+    "independent": true
+  },
+  "review": {
+    "included": 72,
+    "verification": {
+      "methods and results": 28,
+      "abstract": 44
+    },
+    "by_question": {
+      "RQ1": 11,
+      "RQ2": 14,
+      "RQ3": 18,
+      "RQ4": 29,
+      "RQ5": 41,
+      "RQ6": 36,
+      "RQ7": 22,
+      "RQ8": 23,
+      "RQ9": 25,
+      "RQ10": 9,
+      "RQ11": 58
+    },
+    "other_records": {
+      "merged": 7,
+      "excluded": 12,
+      "triage": 13
+    }
+  },
+  "novelty": {
+    "BR-001": "REPLICATION_ONLY",
+    "BR-002": "CANDIDATE_DELTA",
+    "BR-003A": "BLOCKED"
+  },
+  "browser": {
+    "engine": "Chrome 160.0.8195.45",
+    "playwright": "1.49.1",
+    "tree_offline": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        320,
+        700
+      ]
+    ]
+  },
+  "release_check": {
+    "tracked_files": 144,
+    "internal_links": 299,
+    "digests": 75,
+    "commits": 48,
+    "unique_blobs": 174
+  },
+  "tracked_changes_after_rerender": 0
+}

@@ -34,3 +34,5 @@
 - 2026-12-27T20:12:17.452690Z · BR-003A · 0007 referee · READY → ideas · event SHA-256 `9a3564981b8c5e6a8e762781ae346de5f07234df2ae2fa5aabd16e83000e4870`
 - 2026-12-27T20:14:13.146341Z · BR-003A · 0008 ideas · READY → strategy · event SHA-256 `fa4147c4b578e2691402373d0f1e391b9fbe52a079b79dc255b22e481dd89f8f`
 - 2026-12-27T20:14:13.351712Z · BR-003A · 0009 strategy · READY → decide · event SHA-256 `f3309fd6a9ab97056c308ae2db58620979a1ff0654b17b216aa2e20f0f90152d`
+
+- 2026-12-27T20:20:09Z · Release verification · The [clean checkout](../../research-pipeline/VERIFICATION.md) passed the local suites and the unchanged live retry after a DataCite timeout. Both new threads remain at the owner decision. See the [session](sessions/2026-12-27.md) and [technical overview](../../docs/report.html).
