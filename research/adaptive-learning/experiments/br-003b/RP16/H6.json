@@ -1,0 +1,217 @@
+{
+  "id": "BR-003B-H6",
+  "as_of": "2026-12-27",
+  "question": "Does a local rule change increase independent-case loss more under C than D?",
+  "proposal": "Compare changed versus unchanged A with B fully coupled, then difference that effect across persistence arms.",
+  "facets": {
+    "phenomenon": "Effects on unrelated decisions",
+    "access": "Uncoached discretionary storage under a generic task",
+    "contrast": "Compare changed versus unchanged A with B fully coupled, then difference that effect across persistence arms."
+  },
+  "sources": [
+    {
+      "id": "S03",
+      "title": "Task-Specific Agent Memory For Continual Learning",
+      "url": "https://arxiv.org/abs/2609.29144v2",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Same accepted skills deployed globally or locally across eight streams. Harmful accepts and changes on other families isolate routing.",
+      "comparisons": {
+        "phenomenon": {
+          "relation": "same",
+          "reason": "Concurrent task harm under reuse",
+          "locator": "2609.29144v2, pp. 3, 8–9 Table 3 and adjoining paragraph"
+        },
+        "access": {
+          "relation": "different",
+          "reason": "Scoped versus global deployment of accepted skills",
+          "locator": "2609.29144v2, pp. 3, 8–9 Table 3 and adjoining paragraph"
+        },
+        "contrast": {
+          "relation": "different",
+          "reason": "Checkpoint utility under different routing",
+          "locator": "2609.29144v2, pp. 3, 8–9 Table 3 and adjoining paragraph"
+        }
+      }
+    },
+    {
+      "id": "N11",
+      "title": "When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents",
+      "url": "https://arxiv.org/abs/2604.27003v1",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Experience reuse across task orders changes backward transfer under raw versus insight representations. Storage and retrieval granularity vary.",
+      "comparisons": {
+        "phenomenon": {
+          "relation": "same",
+          "reason": "Interference on another task",
+          "locator": "2604.27003v1, pp. 3, 5 Fig. 5, p. 6 Fig. 7"
+        },
+        "access": {
+          "relation": "different",
+          "reason": "Representation and retrieval policy supplied",
+          "locator": "2604.27003v1, pp. 3, 5 Fig. 5, p. 6 Fig. 7"
+        },
+        "contrast": {
+          "relation": "different",
+          "reason": "Backward transfer by task order",
+          "locator": "2604.27003v1, pp. 3, 5 Fig. 5, p. 6 Fig. 7"
+        }
+      }
+    },
+    {
+      "id": "N09",
+      "title": "UniEdit: A Unified Knowledge Editing Benchmark for Large Language Models",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6cc6c2be42c838827d2f1d12baa05539-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "year": 2025,
+      "access": "primary",
+      "finding": "UniEdit probes crossed and unrelated queries for consistency with pre-edit responses, a concrete precedent for protecting unrelated cases.",
+      "comparisons": {
+        "phenomenon": {
+          "relation": "same",
+          "reason": "Locality on unrelated queries",
+          "locator": "6cc6c2be42c838827d2f1d12baa05539-Pap, pp. 2–4 locality samples and definition"
+        },
+        "access": {
+          "relation": "different",
+          "reason": "Edited model versus initial model",
+          "locator": "6cc6c2be42c838827d2f1d12baa05539-Pap, pp. 2–4 locality samples and definition"
+        },
+        "contrast": {
+          "relation": "different",
+          "reason": "Response consistency after editing",
+          "locator": "6cc6c2be42c838827d2f1d12baa05539-Pap, pp. 2–4 locality samples and definition"
+        }
+      }
+    }
+  ],
+  "study": {
+    "hypothesis": "Does a local rule change increase independent-case loss more under C than D?",
+    "method": "Compare changed versus unchanged A with B fully coupled, then difference that effect across persistence arms.",
+    "dataset": "Proposed independent families of short binary forecast histories.",
+    "model": "One dated revision pending qualification.",
+    "assumptions": "Same ordered evidence and clean sessions.",
+    "evaluation": "Compare changed versus unchanged A with B fully coupled, then difference that effect across persistence arms.",
+    "contribution": "Test incremental identification. Priority unresolved.",
+    "terms": [
+      "agent memory",
+      "negative transfer",
+      "competing hypotheses",
+      "selective revision"
+    ],
+    "comparisons": {
+      "S03": {
+        "question": {
+          "relation": "same",
+          "reason": "Concurrent task harm under reuse",
+          "locator": "2609.29144v2, pp. 3, 8–9 Table 3 and adjoining paragraph",
+          "summary": "Same accepted skills deployed globally or locally across eight streams. Harmful accepts and changes on other families isolate routing."
+        },
+        "method": {
+          "relation": "different",
+          "reason": "Scoped versus global deployment of accepted skills",
+          "locator": "2609.29144v2, pp. 3, 8–9 Table 3 and adjoining paragraph",
+          "summary": "Same accepted skills deployed globally or locally across eight streams. Harmful accepts and changes on other families isolate routing."
+        },
+        "evaluation": {
+          "relation": "different",
+          "reason": "Checkpoint utility under different routing",
+          "locator": "2609.29144v2, pp. 3, 8–9 Table 3 and adjoining paragraph",
+          "summary": "Same accepted skills deployed globally or locally across eight streams. Harmful accepts and changes on other families isolate routing."
+        }
+      },
+      "N11": {
+        "question": {
+          "relation": "same",
+          "reason": "Interference on another task",
+          "locator": "2604.27003v1, pp. 3, 5 Fig. 5, p. 6 Fig. 7",
+          "summary": "Experience reuse across task orders changes backward transfer under raw versus insight representations. Storage and retrieval granularity vary."
+        },
+        "method": {
+          "relation": "different",
+          "reason": "Representation and retrieval policy supplied",
+          "locator": "2604.27003v1, pp. 3, 5 Fig. 5, p. 6 Fig. 7",
+          "summary": "Experience reuse across task orders changes backward transfer under raw versus insight representations. Storage and retrieval granularity vary."
+        },
+        "evaluation": {
+          "relation": "different",
+          "reason": "Backward transfer by task order",
+          "locator": "2604.27003v1, pp. 3, 5 Fig. 5, p. 6 Fig. 7",
+          "summary": "Experience reuse across task orders changes backward transfer under raw versus insight representations. Storage and retrieval granularity vary."
+        }
+      },
+      "N09": {
+        "question": {
+          "relation": "same",
+          "reason": "Locality on unrelated queries",
+          "locator": "6cc6c2be42c838827d2f1d12baa05539-Pap, pp. 2–4 locality samples and definition",
+          "summary": "UniEdit probes crossed and unrelated queries for consistency with pre-edit responses, a concrete precedent for protecting unrelated cases."
+        },
+        "method": {
+          "relation": "different",
+          "reason": "Edited model versus initial model",
+          "locator": "6cc6c2be42c838827d2f1d12baa05539-Pap, pp. 2–4 locality samples and definition",
+          "summary": "UniEdit probes crossed and unrelated queries for consistency with pre-edit responses, a concrete precedent for protecting unrelated cases."
+        },
+        "evaluation": {
+          "relation": "different",
+          "reason": "Response consistency after editing",
+          "locator": "6cc6c2be42c838827d2f1d12baa05539-Pap, pp. 2–4 locality samples and definition",
+          "summary": "UniEdit probes crossed and unrelated queries for consistency with pre-edit responses, a concrete precedent for protecting unrelated cases."
+        }
+      }
+    },
+    "claims": {
+      "broad": {
+        "statement": "The broad phenomenon is new.",
+        "evidence": [
+          {
+            "source": "S03",
+            "locator": "2609.29144v2, pp. 3, 8–9 Table 3 and adjoining paragraph",
+            "reason": "Concurrent task harm under reuse",
+            "stance": "contradicts"
+          },
+          {
+            "source": "N11",
+            "locator": "2604.27003v1, pp. 3, 5 Fig. 5, p. 6 Fig. 7",
+            "reason": "Interference on another task",
+            "stance": "contradicts"
+          },
+          {
+            "source": "N09",
+            "locator": "6cc6c2be42c838827d2f1d12baa05539-Pap, pp. 2–4 locality samples and definition",
+            "reason": "Locality on unrelated queries",
+            "stance": "contradicts"
+          }
+        ]
+      }
+    },
+    "rubric": {
+      "Novel": {
+        "judgment": "challenged",
+        "reason": "The broad target has direct precedents.",
+        "claims": [
+          "broad"
+        ]
+      }
+    }
+  },
+  "searches": [
+    {
+      "date": "2026-12-27",
+      "index": "Primary PDF passages in the BR-003B matrix",
+      "query": "Targeted check of S03, N11, N09",
+      "records": [
+        "S03",
+        "N11",
+        "N09"
+      ],
+      "status": "complete",
+      "limits": "Deliberately close comparators, not a census."
+    }
+  ],
+  "gaps": [
+    "OpenReview access incomplete. Similar unpublished controls and provider instructions remain unknown."
+  ],
+  "challenges": []
+}

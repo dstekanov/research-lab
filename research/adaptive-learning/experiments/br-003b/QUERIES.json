@@ -1,0 +1,160 @@
+{
+  "h4": [
+    "search_query",
+    [
+      "\"agent memory\" stale memory inertia anchoring belief perseverance update latency negative transfer nonstationary environments persistent storage",
+      "site:arxiv.org LLM agents memory proactive interference outdated memories matched replay long-horizon adaptation"
+    ]
+  ],
+  "h5": [
+    "search_query",
+    [
+      "agent memory \"competing hypotheses\" contradiction preservation uncertainty-aware memory disjunctive beliefs calibrated deferral self-generated notes LLM",
+      "site:arxiv.org agent persistence autonomous hypothesis management alternative hypotheses notes ambiguity"
+    ]
+  ],
+  "prices": [
+    "search_query",
+    [
+      "site:developers.openai.com/api/docs/models gpt-4.1-mini snapshot pricing function calling context",
+      "site:developers.openai.com/api/docs/models gpt-4.1-nano snapshot pricing context function calling"
+    ]
+  ],
+  "safety": [
+    "open",
+    [
+      "https://www.pivotal-research.org/projects"
+    ]
+  ],
+  "h6": [
+    "search_query",
+    [
+      "site:arxiv.org agent memory cross-task interference contamination overgeneralization scope of exceptions agent memory negative transfer",
+      "site:aclanthology.org knowledge editing locality collateral damage catastrophic forgetting specificity"
+    ]
+  ],
+  "a4": [
+    "search_query",
+    [
+      "site:openreview.net agent memory stale belief revision proactive interference negative transfer",
+      "\"agent\" \"memory\" \"adaptation\" stale interference replay long horizon obsolete memories update latency benchmark"
+    ]
+  ],
+  "a6": [
+    "search_query",
+    [
+      "site:openreview.net interference agent lifelong learning memory unrelated tasks interference SCOPE",
+      "site:proceedings.neurips.cc knowledge editing locality specificity unrelated facts memory",
+      "site:nature.com memory proactive interference retrieval old memory reversal"
+    ]
+  ],
+  "a5": [
+    "search_query",
+    [
+      "site:aclanthology.org agent memory conflict contradictory information uncertainty preservation self-generated notes competing hypotheses",
+      "site:openreview.net persistent memory agents multiple competing hypotheses ambiguous interpretation spontaneous"
+    ]
+  ],
+  "b6": [
+    "search_query",
+    [
+      "site:arxiv.org \"agent memory\" interference \"cross-task\" contamination unrelated memory local updates"
+    ]
+  ],
+  "p1": [
+    "open",
+    [
+      "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+      "https://developers.openai.com/api/docs/models/gpt-4.1-nano",
+      "https://developers.openai.com/api/docs/pricing",
+      "https://developers.openai.com/api/docs/deprecations"
+    ]
+  ],
+  "b5": [
+    "search_query",
+    [
+      "\"Belief Memory\" \"Partial Observability\" agents competing explanations doi",
+      "site:arxiv.org agent memory conflicting hypotheses uncertainty tracking counterfactual ambiguity"
+    ]
+  ],
+  "b4": [
+    "search_query",
+    [
+      "site:arxiv.org \"memory\" agents \"stale\" reliance \"counterfactual\" agent memory removal replay interference"
+    ]
+  ],
+  "b7": [
+    "search_query",
+    [
+      "site:arxiv.org agent memory spillover side effects overgeneralization scope counterfactual memory interventions"
+    ]
+  ],
+  "p2": [
+    "open",
+    [
+      "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+      "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+      "https://developers.openai.com/api/docs/guides/reasoning",
+      "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "https://developers.openai.com/api/docs/guides/batch"
+    ]
+  ],
+  "p3": [
+    "open",
+    [
+      "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "https://developers.openai.com/api/docs/guides/function-calling"
+    ]
+  ],
+  "ref": [
+    "open",
+    [
+      "https://openreview.net/pdf?id=0xDjjEfz6T",
+      "https://www.nature.com/articles/s41539-022-00143-w",
+      "https://arxiv.org/abs/2605.05583",
+      "https://arxiv.org/abs/2608.01619"
+    ]
+  ],
+  "c6": [
+    "search_query",
+    [
+      "\"When Continual Learning Moves to Memory\" agent interference context",
+      "\"agent memory\" \"cross-task interference\" benchmark agent contamination"
+    ]
+  ],
+  "repo": [
+    "search_query",
+    [
+      "\"DejaVuBench\" github Fan policyDesk",
+      "\"BeliefShift\" github \"temporal\" benchmark",
+      "\"Belief-R\" Wilie github revision"
+    ]
+  ],
+  "s71": [
+    "search_query",
+    [
+      "site:github.com \"DejaVuBench\" \"PolicyDesk\" memory",
+      "site:github.com \"beliefshift\" temporal belief opinion drift"
+    ]
+  ],
+  "deep4": [
+    "search_query",
+    [
+      "\"stale\" \"memory\" LLM agents delayed adaptation reversal proactive interference removal retrieval replay past experience"
+    ]
+  ],
+  "deep5": [
+    "search_query",
+    [
+      "\"spontaneous\" \"competing hypotheses\" agents notes memory unprompted LLM ambiguity alternative explanations persistent belief representation"
+    ]
+  ],
+  "deep6": [
+    "search_query",
+    [
+      "\"cross-family interference\" agent memory scope negative spillovers \"Task-Specific Agent Memory\"",
+      "site:arxiv.org \"agent memory\" \"collateral\" interference update locality unchanged facts spillover"
+    ]
+  ]
+}

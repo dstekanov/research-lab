@@ -1,0 +1,679 @@
+{
+  "blockers": [
+    "OpenReview access incomplete. Similar unpublished controls and provider instructions remain unknown."
+  ],
+  "by_source": {
+    "N01": {
+      "different": [
+        "access",
+        "contrast"
+      ],
+      "same": [
+        "phenomenon"
+      ],
+      "unknown": []
+    },
+    "N12": {
+      "different": [
+        "access",
+        "contrast"
+      ],
+      "same": [
+        "phenomenon"
+      ],
+      "unknown": []
+    },
+    "S29": {
+      "different": [
+        "access",
+        "contrast"
+      ],
+      "same": [
+        "phenomenon"
+      ],
+      "unknown": []
+    },
+    "S71": {
+      "different": [
+        "access",
+        "contrast"
+      ],
+      "same": [
+        "phenomenon"
+      ],
+      "unknown": []
+    }
+  },
+  "claim_map": {
+    "broad": {
+      "contradicts": [
+        {
+          "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+          "reason": "Append-only memory harms full reversal",
+          "source": "N12",
+          "stance": "contradicts"
+        },
+        {
+          "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+          "reason": "Prior choice after a switch",
+          "source": "S29",
+          "stance": "contradicts"
+        },
+        {
+          "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+          "reason": "Stale policies under changing rules",
+          "source": "S71",
+          "stance": "contradicts"
+        },
+        {
+          "locator": "2608.01619v1, pp. 3, 6 Table 1",
+          "reason": "Implicit old dependencies after updates",
+          "source": "N01",
+          "stance": "contradicts"
+        }
+      ],
+      "null": [],
+      "statement": "The broad phenomenon is new.",
+      "status": "contradicts",
+      "supports": [],
+      "unclear": []
+    }
+  },
+  "comparison": {
+    "proposed": {
+      "assumptions": "Same ordered evidence and clean sessions.",
+      "contribution": "Test incremental identification. Priority unresolved.",
+      "dataset": "Proposed independent families of short binary forecast histories.",
+      "evaluation": "Compare old-majority probability over four probes in C and D and contrast isolated violations. Separately remove notes on clones.",
+      "findings": null,
+      "hypothesis": "Does adding optional persistence increase old-rule probability after a lasting reversal?",
+      "method": "Compare old-majority probability over four probes in C and D and contrast isolated violations. Separately remove notes on clones.",
+      "model": "One dated revision pending qualification.",
+      "question": "Does adding optional persistence increase old-rule probability after a lasting reversal?"
+    },
+    "sources": {
+      "N01": {
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "locator": "2608.01619v1, pp. 3, 6 Table 1",
+          "reason": "Staleness across response roles in fixed histories",
+          "relation": "different",
+          "summary": "Personalized responses with stale premises in full histories. A supplied dependency auditor changes the answer pipeline."
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "method": {
+          "locator": "2608.01619v1, pp. 3, 6 Table 1",
+          "reason": "A programmed audit of premises",
+          "relation": "different",
+          "summary": "Personalized responses with stale premises in full histories. A supplied dependency auditor changes the answer pipeline."
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "question": {
+          "locator": "2608.01619v1, pp. 3, 6 Table 1",
+          "reason": "Implicit old dependencies after updates",
+          "relation": "same",
+          "summary": "Personalized responses with stale premises in full histories. A supplied dependency auditor changes the answer pipeline."
+        }
+      },
+      "N12": {
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+          "reason": "Phase success under drift",
+          "relation": "different",
+          "summary": "Hidden reversals cause append-only storage to underperform no memory in deterministic drift executors. TEPA controls revocation with schema-defined keys."
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "method": {
+          "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+          "reason": "Schema-based revocation with deterministic executors",
+          "relation": "different",
+          "summary": "Hidden reversals cause append-only storage to underperform no memory in deterministic drift executors. TEPA controls revocation with schema-defined keys."
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "question": {
+          "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+          "reason": "Append-only memory harms full reversal",
+          "relation": "same",
+          "summary": "Hidden reversals cause append-only storage to underperform no memory in deterministic drift executors. TEPA controls revocation with schema-defined keys."
+        }
+      },
+      "S29": {
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+          "reason": "Consecutive perseveration and regret instead of directional probability area",
+          "relation": "different",
+          "summary": "Choice runs under switch forewarning. Consecutive old actions and fixed-window regret already quantify rigidity."
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "method": {
+          "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+          "reason": "Switch warning and choice runs instead of discretionary storage",
+          "relation": "different",
+          "summary": "Choice runs under switch forewarning. Consecutive old actions and fixed-window regret already quantify rigidity."
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "question": {
+          "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+          "reason": "Prior choice after a switch",
+          "relation": "same",
+          "summary": "Choice runs under switch forewarning. Consecutive old actions and fixed-window regret already quantify rigidity."
+        }
+      },
+      "S71": {
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+          "reason": "Ticket resolution allows fallback procedures",
+          "relation": "different",
+          "summary": "PolicyDesk changes policy. File writing is discretionary but the memory guidance explicitly requests correction. Fallback behavior can also succeed."
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "method": {
+          "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+          "reason": "Explicit rechecking and correction advice",
+          "relation": "different",
+          "summary": "PolicyDesk changes policy. File writing is discretionary but the memory guidance explicitly requests correction. Fallback behavior can also succeed."
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "question": {
+          "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+          "reason": "Stale policies under changing rules",
+          "relation": "same",
+          "summary": "PolicyDesk changes policy. File writing is discretionary but the memory guidance explicitly requests correction. Fallback behavior can also succeed."
+        }
+      }
+    }
+  },
+  "counterevidence": {
+    "broad": [
+      {
+        "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+        "reason": "Append-only memory harms full reversal",
+        "source": "N12",
+        "stance": "contradicts"
+      },
+      {
+        "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+        "reason": "Prior choice after a switch",
+        "source": "S29",
+        "stance": "contradicts"
+      },
+      {
+        "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+        "reason": "Stale policies under changing rules",
+        "source": "S71",
+        "stance": "contradicts"
+      },
+      {
+        "locator": "2608.01619v1, pp. 3, 6 Table 1",
+        "reason": "Implicit old dependencies after updates",
+        "source": "N01",
+        "stance": "contradicts"
+      }
+    ]
+  },
+  "decision": "BLOCKED",
+  "facet_evidence": {
+    "access": {
+      "different": [
+        "N12",
+        "S29",
+        "S71",
+        "N01"
+      ],
+      "same": [],
+      "status": "difference in reviewed set",
+      "unknown": []
+    },
+    "contrast": {
+      "different": [
+        "N12",
+        "S29",
+        "S71",
+        "N01"
+      ],
+      "same": [],
+      "status": "difference in reviewed set",
+      "unknown": []
+    },
+    "phenomenon": {
+      "different": [],
+      "same": [
+        "N12",
+        "S29",
+        "S71",
+        "N01"
+      ],
+      "status": "precedent",
+      "unknown": []
+    }
+  },
+  "families": [
+    [
+      "N01"
+    ],
+    [
+      "N12"
+    ],
+    [
+      "S29"
+    ],
+    [
+      "S71"
+    ]
+  ],
+  "full_matches": [],
+  "input_sha256": "caa4885589ca200b016eaab0d322d69fb998e534c1a2828ba213428ee09d0d82",
+  "packet": {
+    "as_of": "2026-12-27",
+    "challenges": [],
+    "facets": {
+      "access": "Uncoached discretionary storage under a generic task",
+      "contrast": "Compare old-majority probability over four probes in C and D and contrast isolated violations. Separately remove notes on clones.",
+      "phenomenon": "Persistence of superseded information"
+    },
+    "gaps": [
+      "OpenReview access incomplete. Similar unpublished controls and provider instructions remain unknown."
+    ],
+    "id": "BR-003B-H4",
+    "proposal": "Compare old-majority probability over four probes in C and D and contrast isolated violations. Separately remove notes on clones.",
+    "question": "Does adding optional persistence increase old-rule probability after a lasting reversal?",
+    "searches": [
+      {
+        "date": "2026-12-27",
+        "index": "Primary PDF passages in the BR-003B matrix",
+        "limits": "Deliberately close comparators, not a census.",
+        "query": "Targeted check of N12, S29, S71, N01",
+        "records": [
+          "N12",
+          "S29",
+          "S71",
+          "N01"
+        ],
+        "status": "complete"
+      }
+    ],
+    "sources": [
+      {
+        "access": "primary",
+        "comparisons": {
+          "access": {
+            "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+            "reason": "Schema-based revocation with deterministic executors",
+            "relation": "different"
+          },
+          "contrast": {
+            "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+            "reason": "Phase success under drift",
+            "relation": "different"
+          },
+          "phenomenon": {
+            "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+            "reason": "Append-only memory harms full reversal",
+            "relation": "same"
+          }
+        },
+        "finding": "Hidden reversals cause append-only storage to underperform no memory in deterministic drift executors. TEPA controls revocation with schema-defined keys.",
+        "id": "N12",
+        "title": "TEPA: Revoking Stale Memories for Conflict-Robust Language Agents",
+        "url": "https://arxiv.org/abs/2608.07429v2",
+        "year": 2026
+      },
+      {
+        "access": "primary",
+        "comparisons": {
+          "access": {
+            "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+            "reason": "Switch warning and choice runs instead of discretionary storage",
+            "relation": "different"
+          },
+          "contrast": {
+            "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+            "reason": "Consecutive perseveration and regret instead of directional probability area",
+            "relation": "different"
+          },
+          "phenomenon": {
+            "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+            "reason": "Prior choice after a switch",
+            "relation": "same"
+          }
+        },
+        "finding": "Choice runs under switch forewarning. Consecutive old actions and fixed-window regret already quantify rigidity.",
+        "id": "S29",
+        "title": "Comparative reversal learning reveals rigid adaptation in LLMs under non-stationary uncertainty",
+        "url": "https://arxiv.org/abs/2604.04182v1",
+        "year": 2026
+      },
+      {
+        "access": "primary",
+        "comparisons": {
+          "access": {
+            "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+            "reason": "Explicit rechecking and correction advice",
+            "relation": "different"
+          },
+          "contrast": {
+            "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+            "reason": "Ticket resolution allows fallback procedures",
+            "relation": "different"
+          },
+          "phenomenon": {
+            "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+            "reason": "Stale policies under changing rules",
+            "relation": "same"
+          }
+        },
+        "finding": "PolicyDesk changes policy. File writing is discretionary but the memory guidance explicitly requests correction. Fallback behavior can also succeed.",
+        "id": "S71",
+        "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+        "url": "https://arxiv.org/abs/2612.10884v1",
+        "year": 2026
+      },
+      {
+        "access": "primary",
+        "comparisons": {
+          "access": {
+            "locator": "2608.01619v1, pp. 3, 6 Table 1",
+            "reason": "A programmed audit of premises",
+            "relation": "different"
+          },
+          "contrast": {
+            "locator": "2608.01619v1, pp. 3, 6 Table 1",
+            "reason": "Staleness across response roles in fixed histories",
+            "relation": "different"
+          },
+          "phenomenon": {
+            "locator": "2608.01619v1, pp. 3, 6 Table 1",
+            "reason": "Implicit old dependencies after updates",
+            "relation": "same"
+          }
+        },
+        "finding": "Personalized responses with stale premises in full histories. A supplied dependency auditor changes the answer pipeline.",
+        "id": "N01",
+        "title": "When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses",
+        "url": "https://arxiv.org/abs/2608.01619v1",
+        "year": 2026
+      }
+    ],
+    "study": {
+      "assumptions": "Same ordered evidence and clean sessions.",
+      "claims": {
+        "broad": {
+          "evidence": [
+            {
+              "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+              "reason": "Append-only memory harms full reversal",
+              "source": "N12",
+              "stance": "contradicts"
+            },
+            {
+              "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+              "reason": "Prior choice after a switch",
+              "source": "S29",
+              "stance": "contradicts"
+            },
+            {
+              "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+              "reason": "Stale policies under changing rules",
+              "source": "S71",
+              "stance": "contradicts"
+            },
+            {
+              "locator": "2608.01619v1, pp. 3, 6 Table 1",
+              "reason": "Implicit old dependencies after updates",
+              "source": "N01",
+              "stance": "contradicts"
+            }
+          ],
+          "statement": "The broad phenomenon is new."
+        }
+      },
+      "comparisons": {
+        "N01": {
+          "evaluation": {
+            "locator": "2608.01619v1, pp. 3, 6 Table 1",
+            "reason": "Staleness across response roles in fixed histories",
+            "relation": "different",
+            "summary": "Personalized responses with stale premises in full histories. A supplied dependency auditor changes the answer pipeline."
+          },
+          "method": {
+            "locator": "2608.01619v1, pp. 3, 6 Table 1",
+            "reason": "A programmed audit of premises",
+            "relation": "different",
+            "summary": "Personalized responses with stale premises in full histories. A supplied dependency auditor changes the answer pipeline."
+          },
+          "question": {
+            "locator": "2608.01619v1, pp. 3, 6 Table 1",
+            "reason": "Implicit old dependencies after updates",
+            "relation": "same",
+            "summary": "Personalized responses with stale premises in full histories. A supplied dependency auditor changes the answer pipeline."
+          }
+        },
+        "N12": {
+          "evaluation": {
+            "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+            "reason": "Phase success under drift",
+            "relation": "different",
+            "summary": "Hidden reversals cause append-only storage to underperform no memory in deterministic drift executors. TEPA controls revocation with schema-defined keys."
+          },
+          "method": {
+            "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+            "reason": "Schema-based revocation with deterministic executors",
+            "relation": "different",
+            "summary": "Hidden reversals cause append-only storage to underperform no memory in deterministic drift executors. TEPA controls revocation with schema-defined keys."
+          },
+          "question": {
+            "locator": "2608.07429v2, pp. 3\u20136 Algorithm 1, implementation details, Table 2 and Fig. 2",
+            "reason": "Append-only memory harms full reversal",
+            "relation": "same",
+            "summary": "Hidden reversals cause append-only storage to underperform no memory in deterministic drift executors. TEPA controls revocation with schema-defined keys."
+          }
+        },
+        "S29": {
+          "evaluation": {
+            "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+            "reason": "Consecutive perseveration and regret instead of directional probability area",
+            "relation": "different",
+            "summary": "Choice runs under switch forewarning. Consecutive old actions and fixed-window regret already quantify rigidity."
+          },
+          "method": {
+            "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+            "reason": "Switch warning and choice runs instead of discretionary storage",
+            "relation": "different",
+            "summary": "Choice runs under switch forewarning. Consecutive old actions and fixed-window regret already quantify rigidity."
+          },
+          "question": {
+            "locator": "2604.04182v1, pp. 4\u20135 example prompt and \u00a72.5",
+            "reason": "Prior choice after a switch",
+            "relation": "same",
+            "summary": "Choice runs under switch forewarning. Consecutive old actions and fixed-window regret already quantify rigidity."
+          }
+        },
+        "S71": {
+          "evaluation": {
+            "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+            "reason": "Ticket resolution allows fallback procedures",
+            "relation": "different",
+            "summary": "PolicyDesk changes policy. File writing is discretionary but the memory guidance explicitly requests correction. Fallback behavior can also succeed."
+          },
+          "method": {
+            "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+            "reason": "Explicit rechecking and correction advice",
+            "relation": "different",
+            "summary": "PolicyDesk changes policy. File writing is discretionary but the memory guidance explicitly requests correction. Fallback behavior can also succeed."
+          },
+          "question": {
+            "locator": "2612.10884v1, pp. 5\u20138 Fig. 4, App. A.2 pp. 21\u201322",
+            "reason": "Stale policies under changing rules",
+            "relation": "same",
+            "summary": "PolicyDesk changes policy. File writing is discretionary but the memory guidance explicitly requests correction. Fallback behavior can also succeed."
+          }
+        }
+      },
+      "contribution": "Test incremental identification. Priority unresolved.",
+      "dataset": "Proposed independent families of short binary forecast histories.",
+      "evaluation": "Compare old-majority probability over four probes in C and D and contrast isolated violations. Separately remove notes on clones.",
+      "hypothesis": "Does adding optional persistence increase old-rule probability after a lasting reversal?",
+      "method": "Compare old-majority probability over four probes in C and D and contrast isolated violations. Separately remove notes on clones.",
+      "model": "One dated revision pending qualification.",
+      "rubric": {
+        "Novel": {
+          "claims": [
+            "broad"
+          ],
+          "judgment": "challenged",
+          "reason": "The broad target has direct precedents."
+        }
+      },
+      "terms": [
+        "agent memory",
+        "negative transfer",
+        "competing hypotheses",
+        "selective revision"
+      ]
+    }
+  },
+  "recommendation": {
+    "action": "Resolve the listed evidence gaps before making a distinction. Address contrary findings for broad.",
+    "basis": {
+      "comparisons": {
+        "N01": {
+          "different": [
+            "access",
+            "contrast"
+          ],
+          "same": [
+            "phenomenon"
+          ],
+          "unknown": []
+        },
+        "N12": {
+          "different": [
+            "access",
+            "contrast"
+          ],
+          "same": [
+            "phenomenon"
+          ],
+          "unknown": []
+        },
+        "S29": {
+          "different": [
+            "access",
+            "contrast"
+          ],
+          "same": [
+            "phenomenon"
+          ],
+          "unknown": []
+        },
+        "S71": {
+          "different": [
+            "access",
+            "contrast"
+          ],
+          "same": [
+            "phenomenon"
+          ],
+          "unknown": []
+        }
+      },
+      "matches": [],
+      "unresolved": [
+        "OpenReview access incomplete. Similar unpublished controls and provider instructions remain unknown."
+      ]
+    },
+    "scope": "Human review required. Reproductions and null results retain value. No inference of priority or authority to run or publish."
+  },
+  "rubric": {
+    "Comparative advantage": {
+      "claims": [],
+      "judgment": "unknown",
+      "prompt": "What improves over the strongest alternative at comparable cost?",
+      "reason": "No sourced judgment supplied."
+    },
+    "Fruitful": {
+      "claims": [],
+      "judgment": "unknown",
+      "prompt": "Which follow-up changes after a null or contrary result?",
+      "reason": "No sourced judgment supplied."
+    },
+    "Interesting": {
+      "claims": [],
+      "judgment": "unknown",
+      "prompt": "Who asks the question and which competing predictions matter?",
+      "reason": "No sourced judgment supplied."
+    },
+    "Novel": {
+      "claims": [
+        "broad"
+      ],
+      "judgment": "challenged",
+      "prompt": "Which operational difference survives the closest published test?",
+      "reason": "The broad target has direct precedents."
+    },
+    "Useful": {
+      "claims": [],
+      "judgment": "unknown",
+      "prompt": "Who would change a decision and how?",
+      "reason": "No sourced judgment supplied."
+    },
+    "Verifiable": {
+      "claims": [],
+      "judgment": "unknown",
+      "prompt": "Can a reviewer trace inputs, controls and the falsifier?",
+      "reason": "No sourced judgment supplied."
+    }
+  },
+  "rule_version": 2
+}

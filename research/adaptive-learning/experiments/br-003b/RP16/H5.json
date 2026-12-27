@@ -1,0 +1,217 @@
+{
+  "id": "BR-003B-H5",
+  "as_of": "2026-12-27",
+  "question": "Are incompatible explanations written voluntarily more often after ambiguous than ordinary evidence?",
+  "proposal": "Count a surviving pair per opportunity, including silent cases under C. Keep read and intervention measures separate.",
+  "facets": {
+    "phenomenon": "Retention of alternatives",
+    "access": "Uncoached discretionary storage under a generic task",
+    "contrast": "Count a surviving pair per opportunity, including silent cases under C. Keep read and intervention measures separate."
+  },
+  "sources": [
+    {
+      "id": "N02",
+      "title": "Belief Memory: Agent Memory Under Partial Observability",
+      "url": "https://arxiv.org/abs/2605.05583v2",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Ambiguous API errors motivate multiple alternatives. The memory system explicitly extracts mutually exclusive candidates per attribute and updates their scores.",
+      "comparisons": {
+        "phenomenon": {
+          "relation": "same",
+          "reason": "Multiple hypotheses retained for an attribute",
+          "locator": "2605.05583v2, pp. 2, 4–6 candidate construction and update"
+        },
+        "access": {
+          "relation": "different",
+          "reason": "Designed candidate extraction and weighting",
+          "locator": "2605.05583v2, pp. 2, 4–6 candidate construction and update"
+        },
+        "contrast": {
+          "relation": "different",
+          "reason": "Probability updates instead of opportunity-level spontaneous inscription",
+          "locator": "2605.05583v2, pp. 2, 4–6 candidate construction and update"
+        }
+      }
+    },
+    {
+      "id": "S64",
+      "title": "ScrambleToolBench: Agents Search Exhaustively Even When Their Own Map Points to the Next Step",
+      "url": "https://arxiv.org/abs/2608.02358v1",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Five-task tool episodes include failure and remapping. The enhanced condition stores structured recipes and hypotheses. The inspected source asks for hypotheses.",
+      "comparisons": {
+        "phenomenon": {
+          "relation": "same",
+          "reason": "Agents can edit hypotheses",
+          "locator": "2608.02358v1, pp. 6–7 Table 2 and Memory-Enhanced Baseline, srcS64 lines 304–324"
+        },
+        "access": {
+          "relation": "different",
+          "reason": "Structured database and hypothesis elicitation",
+          "locator": "2608.02358v1, pp. 6–7 Table 2 and Memory-Enhanced Baseline, srcS64 lines 304–324"
+        },
+        "contrast": {
+          "relation": "different",
+          "reason": "Episode completion and actions",
+          "locator": "2608.02358v1, pp. 6–7 Table 2 and Memory-Enhanced Baseline, srcS64 lines 304–324"
+        }
+      }
+    },
+    {
+      "id": "N04",
+      "title": "LProp: Propagating Latent Uncertainty through Evidence-Conditioned Belief Revision in LLM Agents",
+      "url": "https://arxiv.org/abs/2611.23564v1",
+      "year": 2026,
+      "access": "primary",
+      "finding": "An explicit carrier propagates candidate answers, with an uncertainty reader and downstream evaluation.",
+      "comparisons": {
+        "phenomenon": {
+          "relation": "same",
+          "reason": "Retains competing answer hypotheses",
+          "locator": "2611.23564v1, pp. 3–4, 7 Table 1"
+        },
+        "access": {
+          "relation": "different",
+          "reason": "Explicit carrier for latent support",
+          "locator": "2611.23564v1, pp. 3–4, 7 Table 1"
+        },
+        "contrast": {
+          "relation": "different",
+          "reason": "Answer quality and uncertainty estimates",
+          "locator": "2611.23564v1, pp. 3–4, 7 Table 1"
+        }
+      }
+    }
+  ],
+  "study": {
+    "hypothesis": "Are incompatible explanations written voluntarily more often after ambiguous than ordinary evidence?",
+    "method": "Count a surviving pair per opportunity, including silent cases under C. Keep read and intervention measures separate.",
+    "dataset": "Proposed independent families of short binary forecast histories.",
+    "model": "One dated revision pending qualification.",
+    "assumptions": "Same ordered evidence and clean sessions.",
+    "evaluation": "Count a surviving pair per opportunity, including silent cases under C. Keep read and intervention measures separate.",
+    "contribution": "Test incremental identification. Priority unresolved.",
+    "terms": [
+      "agent memory",
+      "negative transfer",
+      "competing hypotheses",
+      "selective revision"
+    ],
+    "comparisons": {
+      "N02": {
+        "question": {
+          "relation": "same",
+          "reason": "Multiple hypotheses retained for an attribute",
+          "locator": "2605.05583v2, pp. 2, 4–6 candidate construction and update",
+          "summary": "Ambiguous API errors motivate multiple alternatives. The memory system explicitly extracts mutually exclusive candidates per attribute and updates their scores."
+        },
+        "method": {
+          "relation": "different",
+          "reason": "Designed candidate extraction and weighting",
+          "locator": "2605.05583v2, pp. 2, 4–6 candidate construction and update",
+          "summary": "Ambiguous API errors motivate multiple alternatives. The memory system explicitly extracts mutually exclusive candidates per attribute and updates their scores."
+        },
+        "evaluation": {
+          "relation": "different",
+          "reason": "Probability updates instead of opportunity-level spontaneous inscription",
+          "locator": "2605.05583v2, pp. 2, 4–6 candidate construction and update",
+          "summary": "Ambiguous API errors motivate multiple alternatives. The memory system explicitly extracts mutually exclusive candidates per attribute and updates their scores."
+        }
+      },
+      "S64": {
+        "question": {
+          "relation": "same",
+          "reason": "Agents can edit hypotheses",
+          "locator": "2608.02358v1, pp. 6–7 Table 2 and Memory-Enhanced Baseline, srcS64 lines 304–324",
+          "summary": "Five-task tool episodes include failure and remapping. The enhanced condition stores structured recipes and hypotheses. The inspected source asks for hypotheses."
+        },
+        "method": {
+          "relation": "different",
+          "reason": "Structured database and hypothesis elicitation",
+          "locator": "2608.02358v1, pp. 6–7 Table 2 and Memory-Enhanced Baseline, srcS64 lines 304–324",
+          "summary": "Five-task tool episodes include failure and remapping. The enhanced condition stores structured recipes and hypotheses. The inspected source asks for hypotheses."
+        },
+        "evaluation": {
+          "relation": "different",
+          "reason": "Episode completion and actions",
+          "locator": "2608.02358v1, pp. 6–7 Table 2 and Memory-Enhanced Baseline, srcS64 lines 304–324",
+          "summary": "Five-task tool episodes include failure and remapping. The enhanced condition stores structured recipes and hypotheses. The inspected source asks for hypotheses."
+        }
+      },
+      "N04": {
+        "question": {
+          "relation": "same",
+          "reason": "Retains competing answer hypotheses",
+          "locator": "2611.23564v1, pp. 3–4, 7 Table 1",
+          "summary": "An explicit carrier propagates candidate answers, with an uncertainty reader and downstream evaluation."
+        },
+        "method": {
+          "relation": "different",
+          "reason": "Explicit carrier for latent support",
+          "locator": "2611.23564v1, pp. 3–4, 7 Table 1",
+          "summary": "An explicit carrier propagates candidate answers, with an uncertainty reader and downstream evaluation."
+        },
+        "evaluation": {
+          "relation": "different",
+          "reason": "Answer quality and uncertainty estimates",
+          "locator": "2611.23564v1, pp. 3–4, 7 Table 1",
+          "summary": "An explicit carrier propagates candidate answers, with an uncertainty reader and downstream evaluation."
+        }
+      }
+    },
+    "claims": {
+      "broad": {
+        "statement": "The broad phenomenon is new.",
+        "evidence": [
+          {
+            "source": "N02",
+            "locator": "2605.05583v2, pp. 2, 4–6 candidate construction and update",
+            "reason": "Multiple hypotheses retained for an attribute",
+            "stance": "contradicts"
+          },
+          {
+            "source": "S64",
+            "locator": "2608.02358v1, pp. 6–7 Table 2 and Memory-Enhanced Baseline, srcS64 lines 304–324",
+            "reason": "Agents can edit hypotheses",
+            "stance": "contradicts"
+          },
+          {
+            "source": "N04",
+            "locator": "2611.23564v1, pp. 3–4, 7 Table 1",
+            "reason": "Retains competing answer hypotheses",
+            "stance": "contradicts"
+          }
+        ]
+      }
+    },
+    "rubric": {
+      "Novel": {
+        "judgment": "challenged",
+        "reason": "The broad target has direct precedents.",
+        "claims": [
+          "broad"
+        ]
+      }
+    }
+  },
+  "searches": [
+    {
+      "date": "2026-12-27",
+      "index": "Primary PDF passages in the BR-003B matrix",
+      "query": "Targeted check of N02, S64, N04",
+      "records": [
+        "N02",
+        "S64",
+        "N04"
+      ],
+      "status": "complete",
+      "limits": "Deliberately close comparators, not a census."
+    }
+  ],
+  "gaps": [
+    "OpenReview access incomplete. Similar unpublished controls and provider instructions remain unknown."
+  ],
+  "challenges": []
+}
