@@ -1,0 +1,17 @@
+model,branch,tasks,continuations,successes,loss_vs_sham_pp,lower_tasks,tied_tasks,higher_tasks
+deepseek-v4-pro,content_only,128,256,0,66.01562,94,34,0
+deepseek-v4-pro,empty,128,256,0,66.01562,94,34,0
+deepseek-v4-pro,identity_only,128,256,24,56.64062,86,40,2
+deepseek-v4-pro,irrelevant,128,256,166,1.17188,14,104,10
+deepseek-v4-pro,literal_text,128,256,164,1.95312,17,100,11
+deepseek-v4-pro,paraphrase,128,256,166,1.17188,15,102,11
+deepseek-v4-pro,rescue,128,256,167,0.78125,15,101,12
+deepseek-v4-pro,sham,128,256,169,0.00000,0,128,0
+gpt-5.6-sol,content_only,128,256,0,80.46875,117,11,0
+gpt-5.6-sol,empty,128,256,0,80.46875,117,11,0
+gpt-5.6-sol,identity_only,128,256,38,65.62500,103,22,3
+gpt-5.6-sol,irrelevant,128,256,215,-3.51562,13,93,22
+gpt-5.6-sol,literal_text,128,256,225,-7.42188,11,92,25
+gpt-5.6-sol,paraphrase,128,256,201,1.95312,21,89,18
+gpt-5.6-sol,rescue,128,256,215,-3.51562,17,88,23
+gpt-5.6-sol,sham,128,256,206,0.00000,0,128,0

@@ -1,0 +1,171 @@
+[
+  {
+    "key": "Jia",
+    "id": "S2666651026000215",
+    "authors": "Xiao Jia",
+    "work": "AI Open · Causal state binding",
+    "locator": "§§3.2–3.3, 4.2–4.4, 5.2, Fig. 5",
+    "observed": "Required agent-written state. Same checkpoint. Deletion, restoration, content substitution and target rescoring redirect transactions. A separate software task removes or mismatches a prompted working hypothesis.",
+    "boundary": "Defeats broad priority. No voluntary pair predating disambiguation. Software outcome is diagnostic accuracy.",
+    "depth": "methods and results / journal",
+    "url": "https://doi.org/10.1016/j.aiopen.2026.11.001"
+  },
+  {
+    "key": "Luck",
+    "id": "2610.33029",
+    "authors": "Kazuki Nakayashiki",
+    "work": "Lessons from Luck",
+    "locator": "§§2–4, Tables 1–2, App. A",
+    "observed": "Scripted prior action. Same endpoint with elicited lesson, fresh session, same log and result within contrast. Higher rate of naming the worse tool after a good choice failed.",
+    "boundary": "Defeats same-evidence first-choice novelty in isolation. Writing and exposure assigned. Advice and salience bundled.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2610.33029",
+    "read_via": "https://borowiecki.dev/pdf/2610.33029#page=1"
+  },
+  {
+    "key": "Belief",
+    "id": "2605.05583",
+    "authors": "Junfeng Liao et al.",
+    "work": "Belief Memory",
+    "locator": "§4.2, Table 3, App. C.2",
+    "observed": "Keeping only the most likely conclusion reduces ALFWorld success compared with probabilistic alternatives.",
+    "boundary": "Engineered update and storage rule. Whole trajectory, no selective edit to a voluntary note.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2605.05583"
+  },
+  {
+    "key": "Evolve",
+    "id": "2601.22436",
+    "authors": "Weixiang Zhao et al.",
+    "work": "Large Language Model Agents Are Not Always Faithful Self-Evolvers",
+    "locator": "§§3.3, 4.1, Figs. 2–3, Apps. A, C, D.2",
+    "observed": "Perturb raw or condensed experience, including in Dynamic Cheatsheet. Dependence on distilled advice can be weak.",
+    "boundary": "Programmed retrieval. Identical full history across evolving trajectories not established.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2601.22436"
+  },
+  {
+    "key": "Trap",
+    "id": "2611.07554",
+    "authors": "Kaiqu Liang et al.",
+    "work": "The Memory Trap",
+    "locator": "§§2.2, 5, Fig. 9",
+    "observed": "Self-written notes from repairing obsolete tests can bias later edits of valid tests. Compare with transcripts and no memory.",
+    "boundary": "Automatic loading, whole-note comparison. Does not establish intent.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2611.07554"
+  },
+  {
+    "key": "Workflow",
+    "id": "2605.12978",
+    "authors": "Dylan Zhang et al.",
+    "work": "Useful Memories Become Faulty When Continuously Updated by LLMs",
+    "locator": "App. I.1, Tables 15–16",
+    "observed": "Remove just W8 from consolidated WebShop workflows. Directionally better results over same 50 sessions per condition.",
+    "boundary": "Demonstration-derived consolidation. Single run. No spontaneous rival pair.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2605.12978"
+  },
+  {
+    "key": "Drift",
+    "id": "2611.25583",
+    "authors": "Licheng Pan et al.",
+    "work": "DriftGuard",
+    "locator": "§4.1 eqs. 1–3, §5.1, App. B.3.2",
+    "observed": "Replay pre-action history with one retrieved record neutralized while aiming to preserve facts.",
+    "boundary": "Poisoning setting. Provenance of the targeted content differs. Later suffixes may diverge.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2611.25583",
+    "read_via": "https://arxiv.cnoctave.top/pdf/2611.25583"
+  },
+  {
+    "key": "Credit",
+    "id": "2611.15600",
+    "authors": "Quanjiang Guo et al.",
+    "work": "MemCredit",
+    "locator": "§§3.1–3.2, p. 5",
+    "observed": "Add or remove typed memory at reconstructed states. 1,041 interventions across 45 ALFWorld tasks.",
+    "boundary": "Repeated decisions within task. Voluntary hypothesis formation not shown.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2611.15600",
+    "read_via": "https://borowiecki.dev/pdf/2611.15600"
+  },
+  {
+    "key": "Hyp",
+    "id": "2612.36782",
+    "authors": "Guokai Chen et al.",
+    "work": "A Lesson Is a Hypothesis",
+    "locator": "§§3.2–3.3, Algorithm 1",
+    "observed": "Withhold a proposed conditional lesson from a matched rewrite. Evaluate resulting program against paired opponents.",
+    "boundary": "Controller schedules failure reflection. Test precedes persistent admission.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2612.36782",
+    "read_via": "https://zga-arxiv.unionpdf.com/pdf/2612.36782"
+  },
+  {
+    "key": "Cards",
+    "id": "2611.05108",
+    "authors": "Jeremy Qin et al.",
+    "work": "From AutoResearch to Continual AutoResearch",
+    "locator": "§5.5, Apps. B.5, C.2–3, Figs. 13–14",
+    "observed": "Give fresh sessions relevant, shuffled or no agent-written insight cards. Inspect changes in search and forecasting.",
+    "boundary": "Card sets vary as a whole. Individual trace examples are illustrative.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2611.05108"
+  },
+  {
+    "key": "Order",
+    "id": "2609.05441",
+    "authors": "Shweta Mishra and Shashank Mishra",
+    "work": "Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools",
+    "locator": "§6.4, Table 12",
+    "observed": "Reorder four unchanged chunks in matched replays. Order affects action.",
+    "boundary": "Presentation control, no intervention on self-generated alternatives.",
+    "depth": "methods and results / preprint",
+    "url": "https://arxiv.org/abs/2609.05441"
+  },
+  {
+    "key": "Reflect",
+    "id": "2303.11366",
+    "authors": "Noah Shinn et al.",
+    "work": "Reflexion",
+    "locator": "Fig. 4c, App. D.4",
+    "observed": "Self-reflection with memory vs episodic memory alone in HotPotQA.",
+    "boundary": "Explicit reflection. A component contrast changes the process.",
+    "depth": "methods and results / paper via arXiv",
+    "url": "https://arxiv.org/abs/2303.11366"
+  },
+  {
+    "key": "CMI",
+    "id": "2605.17641",
+    "authors": "Saksham Sahai Srivastava",
+    "work": "Causal Intervention-Based Memory Selection",
+    "locator": "Abstract",
+    "observed": "Estimates influence by intervening on candidates from a structured conversation memory bank.",
+    "boundary": "Adjacent only. No inference from methods here.",
+    "depth": "abstract",
+    "url": "https://arxiv.org/abs/2605.17641"
+  },
+  {
+    "key": "Verge",
+    "id": "2612.27839",
+    "authors": "Wenzhe Huang et al.",
+    "work": "VERGE-Mem",
+    "locator": "Abstract, §1",
+    "observed": "Failure memories inform a learned controller with matched repair checks.",
+    "boundary": "Adjacent only. No evidence here of a voluntary pair.",
+    "depth": "abstract and introduction",
+    "url": "https://arxiv.org/abs/2612.27839"
+  },
+  {
+    "key": "Lead",
+    "id": "context4agents.github.io",
+    "authors": "Zhimei Chen and Mu Chen",
+    "work": "Provenance Discounting of Self-Written Memory in LLM Agents",
+    "locator": "Context4Agents program, accepted papers",
+    "observed": "Listed title and authors only.",
+    "boundary": "Methods unresolved. Do not count as evidence of a result.",
+    "depth": "listing",
+    "url": "https://context4agents.github.io/"
+  }
+]

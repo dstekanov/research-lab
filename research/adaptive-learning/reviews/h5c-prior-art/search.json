@@ -1,0 +1,1636 @@
+{
+ "date": "2026-12-27",
+ "queries": {
+  "a": {
+   "query": "\"causal\" \"memory\" LLM agents counterfactual remove specific memories self-generated agent recall action choice ablation 2026",
+   "source": "arXiv search"
+  },
+  "b": {
+   "query": "site:arxiv.org \"self-written\" agent memory causal interventions notes erase counterfactual ablation LLM",
+   "source": "web"
+  },
+  "c": {
+   "query": "\"memory intervention\" agent \"counterfactual\" memory attribution decisions longitudinal LLM agent memory ablation actions",
+   "source": "arXiv search"
+  },
+  "d": {
+   "query": "site:arxiv.org \"self-generated\" agent memory intervention editing memories counterfactual behavior agent memory notes ablated persistent lessons",
+   "source": "web"
+  },
+  "e": {
+   "query": "\"competing hypotheses\" agent \"memory\" maintaining alternatives belief agent benchmark memory LLM uncertainty alternative hypotheses",
+   "source": "arXiv search"
+  },
+  "f": {
+   "query": "LLM agents self-written notes persistent memory ablation intervention same history causal influence decision",
+   "source": "arXiv search"
+  },
+  "g": {
+   "query": "self-generated memory causal attribution remove memories LLM agents counterfactual replay same state",
+   "source": "arXiv search"
+  },
+  "h": {
+   "query": "spontaneous competing hypotheses alternative hypotheses beliefs LLM agents episodic memory uncertainty hypothesis revision",
+   "source": "arXiv search"
+  },
+  "i": {
+   "query": "agents self written memory \"notes\" remove swap agent autonomous notes test-time learning ablations",
+   "source": "arXiv search"
+  },
+  "j": {
+   "query": "\"Lessons from Luck\" LLM lessons experiments decision lessons advice tool 2610.33029",
+   "source": "arXiv search"
+  },
+  "k": {
+   "query": "\"LLM-written\" \"lesson\" interventions self-generated remove neutral action decisions script tool choice",
+   "source": "arXiv search"
+  },
+  "l": {
+   "query": "\"memory ablation\" \"self-written\" causal choice LLM written experience notes note deletion",
+   "source": "arXiv search"
+  },
+  "m": {
+   "query": "\"agent-written\" \"memory\" ablation counterfactual replay agent choices memory transplant ablation notes",
+   "source": "arXiv search"
+  },
+  "n": {
+   "query": "\"causal\" \"self-generated\" memory lessons agent memory content ablations counterfactual replacement competing hypotheses",
+   "source": "arXiv search"
+  },
+  "o": {
+   "query": "\"agent-written\" notes LLM agent interventions persistent memory influence on future behavior agent-written notes memory ablations decision 2026",
+   "source": "web"
+  },
+  "p": {
+   "query": "\"Causal state binding\" \"agent-written\" interventions memory tool records Xiao Jia related work agents causal content removal",
+   "source": "web"
+  },
+  "q": {
+   "query": "\"Large Language Model Agents Are Not Always Faithful Self-Evolvers\" memory corrupt experiments conclusions",
+   "source": "web"
+  },
+  "r": {
+   "query": "\"self-written\" OR \"self-authored\" persistent notes memory agents \"ablation\" deletion memories outcome tool actions causal state binding LLM interventional",
+   "source": "web"
+  },
+  "s": {
+   "query": "\"competing hypotheses\" \"memory\" LLM agent \"ablation\" evidence retain alternative hypotheses posterior memory collapse decisions",
+   "source": "arXiv search"
+  },
+  "t": {
+   "query": "\"memory\" agent \"alternative hypotheses\" ablation retention multimodal beliefs long horizon multiple conclusions BeliefMem competing candidates",
+   "source": "arXiv search"
+  },
+  "u": {
+   "query": "self-generated agent memory \"interventions\" swapping replacing alternative lessons next choice decisions content counterfactual past behavior LLM",
+   "source": "arXiv search"
+  },
+  "v": {
+   "query": "\"agent-written\" \"memory\" \"causal\" removal agent actions benchmarks causal intervention unprompted self-written agents notes memory",
+   "source": "arXiv search"
+  },
+  "w": {
+   "query": "\"Provenance Discounting of Self-Written Memory\" Chen arxiv paper",
+   "source": "web"
+  },
+  "x": {
+   "query": "\"alternative hypotheses\" \"counterfactual\" agents self-written hypothesis memory decision intervention alternatives ablation memory options",
+   "source": "arXiv search"
+  }
+ },
+ "fields": [
+  "query",
+  "returned position",
+  "URL without fragment",
+  "work key or not used in synthesis",
+  "approximate work match by key, arXiv number or URL"
+ ],
+ "hits": [
+  [
+   "a",
+   1,
+   "https://arxiv.org/abs/2605.17641",
+   "CMI",
+   "first"
+  ],
+  [
+   "a",
+   2,
+   "https://arxiv.org/abs/2611.25583",
+   "Drift",
+   "first"
+  ],
+  [
+   "a",
+   3,
+   "https://arxiv.org/abs/2605.23723",
+   "not used",
+   "first"
+  ],
+  [
+   "a",
+   4,
+   "https://arxiv.org/abs/2610.33432",
+   "not used",
+   "first"
+  ],
+  [
+   "a",
+   5,
+   "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA4LjEwNTAydjEjQTcuU1MxLlNTUzAuUHg0",
+   "not used",
+   "first"
+  ],
+  [
+   "a",
+   6,
+   "https://github.com/JingxuanC/causal-memory",
+   "not used",
+   "first"
+  ],
+  [
+   "a",
+   7,
+   "https://www.aimodels.fyi/papers/arxiv/meclear-cooperative-game-theoretic-attribution-risk-aware",
+   "not used",
+   "first"
+  ],
+  [
+   "a",
+   8,
+   "https://arxiv.cnoctave.top/pdf/2611.25583",
+   "Drift",
+   "repeat"
+  ],
+  [
+   "a",
+   9,
+   "https://www.alphaxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "a",
+   10,
+   "https://www.alphaxiv.org/abs/2603.00026v1",
+   "not used",
+   "first"
+  ],
+  [
+   "b",
+   1,
+   "https://arxiv.org/pdf/2106.12179",
+   "not used",
+   "first"
+  ],
+  [
+   "b",
+   2,
+   "https://arxiv.org/pdf/1801.06418",
+   "not used",
+   "first"
+  ],
+  [
+   "b",
+   3,
+   "https://arxiv.org/pdf/nlin/0108033",
+   "not used",
+   "first"
+  ],
+  [
+   "b",
+   4,
+   "https://arxiv.org/pdf/2601.22433",
+   "not used",
+   "first"
+  ],
+  [
+   "b",
+   5,
+   "https://arxiv.org/pdf/1903.10395",
+   "not used",
+   "first"
+  ],
+  [
+   "c",
+   1,
+   "https://arxiv.org/abs/2612.27839",
+   "Verge",
+   "first"
+  ],
+  [
+   "c",
+   2,
+   "https://zga-arxiv.unionpdf.com/pdf/2612.27839",
+   "Verge",
+   "repeat"
+  ],
+  [
+   "c",
+   3,
+   "https://www.catalyzex.com/paper/verge-mem-counterfactual-policy-learning-for",
+   "not used",
+   "first"
+  ],
+  [
+   "c",
+   4,
+   "https://arxiv-troller.com/paper/3436208/",
+   "not used",
+   "first"
+  ],
+  [
+   "c",
+   5,
+   "https://zga-arxiv.unionpdf.com/abs/2612.27839",
+   "Verge",
+   "repeat"
+  ],
+  [
+   "c",
+   6,
+   "https://zga-arxiv.unionpdf.com/pdf/2612.27839",
+   "Verge",
+   "repeat"
+  ],
+  [
+   "c",
+   7,
+   "https://arxiv.cnoctave.top/pdf/2611.25583",
+   "Drift",
+   "repeat"
+  ],
+  [
+   "c",
+   8,
+   "https://lacuna.tiptreesystems.com/work/verge-mem-counterfactual-policy-learning-for-action",
+   "not used",
+   "first"
+  ],
+  [
+   "c",
+   9,
+   "https://borowiecki.dev/pdf/2611.36798",
+   "not used",
+   "first"
+  ],
+  [
+   "c",
+   10,
+   "https://papers.cool/arxiv/2612.27839",
+   "Verge",
+   "repeat"
+  ],
+  [
+   "d",
+   1,
+   "https://arxiv.org/pdf/2506.23260",
+   "not used",
+   "first"
+  ],
+  [
+   "d",
+   2,
+   "https://arxiv.org/pdf/1706.03661",
+   "not used",
+   "first"
+  ],
+  [
+   "d",
+   3,
+   "https://arxiv.org/pdf/2506.23844",
+   "not used",
+   "first"
+  ],
+  [
+   "d",
+   4,
+   "https://arxiv.org/pdf/2506.23844",
+   "not used",
+   "repeat"
+  ],
+  [
+   "d",
+   5,
+   "https://arxiv.org/pdf/1706.03661",
+   "not used",
+   "repeat"
+  ],
+  [
+   "d",
+   6,
+   "https://arxiv.org/pdf/2608.17596",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   1,
+   "https://arxiv.org/abs/2610.26955",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   2,
+   "https://journals.sagepub.com/doi/10.1177/26339137261429497",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   3,
+   "https://acceptodds.com/papers/iclr2027-9674",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   4,
+   "https://www.erikbrockbank.com/static/docs/papers/hm_rps_ccn_2025.pdf",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   5,
+   "https://www.medrxiv.org/content/10.64898/2026.06.14.26355612v1.full.pdf",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   6,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9662737/",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   7,
+   "https://paperity.org/p/373935452/belief-memory-agent-memory-under-partial-observability",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   8,
+   "https://www.researchgate.net/publication/404628216_Belief_Memory_Agent_Memory_Under_Partial_Observability/download",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   9,
+   "https://www.alphaxiv.org/abs/2407.07086",
+   "not used",
+   "first"
+  ],
+  [
+   "e",
+   10,
+   "https://www.paperpeel.com/paper/2610.26955",
+   "not used",
+   "repeat"
+  ],
+  [
+   "f",
+   1,
+   "https://aixiv.openai.com/2610.25760/snippet-10-30 ; rewritten summary of https://arxiv.org/abs/2610.25760",
+   "not used",
+   "first"
+  ],
+  [
+   "f",
+   2,
+   "https://aixiv.openai.com/2605.19240/snippet-341-349 ; rewritten summary of https://arxiv.org/abs/2605.19240",
+   "not used",
+   "first"
+  ],
+  [
+   "f",
+   3,
+   "https://aixiv.openai.com/2608.15939/snippet-162-178 ; rewritten summary of https://arxiv.org/abs/2608.15939",
+   "not used",
+   "first"
+  ],
+  [
+   "f",
+   4,
+   "https://aixiv.openai.com/2605.19240/snippet-30-36 ; rewritten summary of https://arxiv.org/abs/2605.19240",
+   "not used",
+   "repeat"
+  ],
+  [
+   "f",
+   5,
+   "https://aixiv.openai.com/2608.30198/snippet-10-28 ; rewritten summary of https://arxiv.org/abs/2608.30198",
+   "not used",
+   "first"
+  ],
+  [
+   "f",
+   6,
+   "https://aixiv.openai.com/2610.33029/snippet-272-290 ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "first"
+  ],
+  [
+   "f",
+   7,
+   "https://aixiv.openai.com/2611.08779/snippet-295-301 ; rewritten summary of https://arxiv.org/abs/2611.08779",
+   "not used",
+   "first"
+  ],
+  [
+   "f",
+   8,
+   "https://aixiv.openai.com/2608.30198/snippet-10-16 ; rewritten summary of https://arxiv.org/abs/2608.30198",
+   "not used",
+   "repeat"
+  ],
+  [
+   "f",
+   9,
+   "https://aixiv.openai.com/2612.19277/snippet-309-313 ; rewritten summary of https://arxiv.org/abs/2612.19277",
+   "not used",
+   "first"
+  ],
+  [
+   "f",
+   10,
+   "https://aixiv.openai.com/2610.21711/snippet-257-274 ; rewritten summary of https://arxiv.org/abs/2610.21711",
+   "not used",
+   "first"
+  ],
+  [
+   "g",
+   1,
+   "https://aixiv.openai.com/2611.25583/snippet-47-51 ; rewritten summary of https://arxiv.org/abs/2611.25583",
+   "Drift",
+   "repeat"
+  ],
+  [
+   "g",
+   2,
+   "https://aixiv.openai.com/2605.23723/snippet-327-363 ; rewritten summary of https://arxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "g",
+   3,
+   "https://aixiv.openai.com/2611.25583/extended-abstract ; rewritten summary of https://arxiv.org/abs/2611.25583",
+   "Drift",
+   "repeat"
+  ],
+  [
+   "g",
+   4,
+   "https://aixiv.openai.com/2605.23723/snippet-41-47 ; rewritten summary of https://arxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "g",
+   5,
+   "https://aixiv.openai.com/2605.23723/snippet-97-135 ; rewritten summary of https://arxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "g",
+   6,
+   "https://aixiv.openai.com/2611.25583/snippet-421-425 ; rewritten summary of https://arxiv.org/abs/2611.25583",
+   "Drift",
+   "repeat"
+  ],
+  [
+   "g",
+   7,
+   "https://aixiv.openai.com/2605.23723/snippet-25-37 ; rewritten summary of https://arxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "g",
+   8,
+   "https://aixiv.openai.com/2611.25583/snippet-99-133 ; rewritten summary of https://arxiv.org/abs/2611.25583",
+   "Drift",
+   "repeat"
+  ],
+  [
+   "g",
+   9,
+   "https://aixiv.openai.com/2611.25583/snippet-57-73 ; rewritten summary of https://arxiv.org/abs/2611.25583",
+   "Drift",
+   "repeat"
+  ],
+  [
+   "g",
+   10,
+   "https://aixiv.openai.com/2605.23723/snippet-399-405 ; rewritten summary of https://arxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "h",
+   1,
+   "https://aixiv.openai.com/2611.37955/snippet-29-31 ; rewritten summary of https://arxiv.org/abs/2611.37955",
+   "not used",
+   "first"
+  ],
+  [
+   "h",
+   2,
+   "https://aixiv.openai.com/2611.23564/snippet-37-47 ; rewritten summary of https://arxiv.org/abs/2611.23564",
+   "not used",
+   "first"
+  ],
+  [
+   "h",
+   3,
+   "https://aixiv.openai.com/2610.12789/snippet-223-225 ; rewritten summary of https://arxiv.org/abs/2610.12789",
+   "not used",
+   "first"
+  ],
+  [
+   "h",
+   4,
+   "https://aixiv.openai.com/2512.07801/extended-abstract ; rewritten summary of https://arxiv.org/abs/2512.07801",
+   "not used",
+   "first"
+  ],
+  [
+   "h",
+   5,
+   "https://aixiv.openai.com/2609.01526/snippet-241-243 ; rewritten summary of https://arxiv.org/abs/2609.01526",
+   "not used",
+   "first"
+  ],
+  [
+   "h",
+   6,
+   "https://aixiv.openai.com/2609.01526/snippet-405-425 ; rewritten summary of https://arxiv.org/abs/2609.01526",
+   "not used",
+   "repeat"
+  ],
+  [
+   "h",
+   7,
+   "https://aixiv.openai.com/2605.08956/snippet-146-150 ; rewritten summary of https://arxiv.org/abs/2605.08956",
+   "not used",
+   "first"
+  ],
+  [
+   "h",
+   8,
+   "https://aixiv.openai.com/2610.29467/extended-abstract ; rewritten summary of https://arxiv.org/abs/2610.29467",
+   "not used",
+   "first"
+  ],
+  [
+   "h",
+   9,
+   "https://aixiv.openai.com/2610.12789/snippet-13-35 ; rewritten summary of https://arxiv.org/abs/2610.12789",
+   "not used",
+   "repeat"
+  ],
+  [
+   "h",
+   10,
+   "https://aixiv.openai.com/2609.01526/snippet-14-20 ; rewritten summary of https://arxiv.org/abs/2609.01526",
+   "not used",
+   "repeat"
+  ],
+  [
+   "i",
+   1,
+   "https://aixiv.openai.com/2610.22686/snippet-181-185 ; rewritten summary of https://arxiv.org/abs/2610.22686",
+   "not used",
+   "first"
+  ],
+  [
+   "i",
+   2,
+   "https://aixiv.openai.com/2611.33519/snippet-12-24 ; rewritten summary of https://arxiv.org/abs/2611.33519",
+   "not used",
+   "first"
+  ],
+  [
+   "i",
+   3,
+   "https://aixiv.openai.com/2604.01658/snippet-154-164 ; rewritten summary of https://arxiv.org/abs/2604.01658",
+   "not used",
+   "first"
+  ],
+  [
+   "i",
+   4,
+   "https://aixiv.openai.com/2609.38641/snippet-163-169 ; rewritten summary of https://arxiv.org/abs/2609.38641",
+   "not used",
+   "first"
+  ],
+  [
+   "i",
+   5,
+   "https://aixiv.openai.com/2604.01658/snippet-264-289 ; rewritten summary of https://arxiv.org/abs/2604.01658",
+   "not used",
+   "repeat"
+  ],
+  [
+   "i",
+   6,
+   "https://aixiv.openai.com/2610.38392/snippet-111-123 ; rewritten summary of https://arxiv.org/abs/2610.38392",
+   "not used",
+   "first"
+  ],
+  [
+   "i",
+   7,
+   "https://aixiv.openai.com/2604.01658/snippet-30-34 ; rewritten summary of https://arxiv.org/abs/2604.01658",
+   "not used",
+   "repeat"
+  ],
+  [
+   "i",
+   8,
+   "https://aixiv.openai.com/2611.07554/extended-abstract ; rewritten summary of https://arxiv.org/abs/2611.07554",
+   "Trap",
+   "first"
+  ],
+  [
+   "i",
+   9,
+   "https://aixiv.openai.com/2506.05813/extended-abstract ; rewritten summary of https://arxiv.org/abs/2506.05813",
+   "not used",
+   "first"
+  ],
+  [
+   "i",
+   10,
+   "https://aixiv.openai.com/2602.01966/snippet-41-47 ; rewritten summary of https://arxiv.org/abs/2602.01966",
+   "not used",
+   "first"
+  ],
+  [
+   "j",
+   1,
+   "https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   2,
+   "https://borowiecki.dev/pdf/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   3,
+   "https://arxiv.cnoctave.top/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   4,
+   "https://borowiecki.dev/pdf/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   5,
+   "https://borowiecki.dev/pdf/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   6,
+   "https://borowiecki.dev/pdf/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   7,
+   "https://papers.cool/arxiv/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   8,
+   "https://borowiecki.dev/pdf/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   9,
+   "https://borowiecki.dev/pdf/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "j",
+   10,
+   "https://www.aimodels.fyi/papers/arxiv/lessons-luck-do-llm-written-lessons-carry",
+   "not used",
+   "first"
+  ],
+  [
+   "k",
+   1,
+   "https://aixiv.openai.com/2610.33029/snippet-68-80 ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "k",
+   2,
+   "https://aixiv.openai.com/2610.33029/extended-abstract ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "k",
+   3,
+   "https://aixiv.openai.com/2610.33029/snippet-312-328 ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "k",
+   4,
+   "https://aixiv.openai.com/2610.33029/snippet-224-228 ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "k",
+   5,
+   "https://aixiv.openai.com/2610.33029/snippet-272-290 ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "k",
+   6,
+   "https://aixiv.openai.com/2610.33029/snippet-142-161 ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "k",
+   7,
+   "https://aixiv.openai.com/2610.33029/snippet-292-310 ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "k",
+   8,
+   "https://aixiv.openai.com/2610.33029/snippet-12-20 ; rewritten summary of https://arxiv.org/abs/2610.33029",
+   "Luck",
+   "repeat"
+  ],
+  [
+   "k",
+   9,
+   "https://aixiv.openai.com/2606.13904/extended-abstract ; rewritten summary of https://arxiv.org/abs/2606.13904",
+   "not used",
+   "first"
+  ],
+  [
+   "k",
+   10,
+   "https://aixiv.openai.com/2605.29653/snippet-348-374 ; rewritten summary of https://arxiv.org/abs/2605.29653",
+   "not used",
+   "first"
+  ],
+  [
+   "l",
+   1,
+   "https://aixiv.openai.com/2610.05041/snippet-139-145 ; rewritten summary of https://arxiv.org/abs/2610.05041",
+   "not used",
+   "first"
+  ],
+  [
+   "l",
+   2,
+   "https://aixiv.openai.com/2611.29818/extended-abstract ; rewritten summary of https://arxiv.org/abs/2611.29818",
+   "not used",
+   "first"
+  ],
+  [
+   "l",
+   3,
+   "https://aixiv.openai.com/2606.02215/snippet-200-220 ; rewritten summary of https://arxiv.org/abs/2606.02215",
+   "not used",
+   "first"
+  ],
+  [
+   "l",
+   4,
+   "https://aixiv.openai.com/2606.02215/snippet-692-698 ; rewritten summary of https://arxiv.org/abs/2606.02215",
+   "not used",
+   "repeat"
+  ],
+  [
+   "l",
+   5,
+   "https://aixiv.openai.com/2610.19386/snippet-40-44 ; rewritten summary of https://arxiv.org/abs/2610.19386",
+   "not used",
+   "first"
+  ],
+  [
+   "l",
+   6,
+   "https://aixiv.openai.com/2611.34750/snippet-511-535 ; rewritten summary of https://arxiv.org/abs/2611.34750",
+   "not used",
+   "first"
+  ],
+  [
+   "l",
+   7,
+   "https://aixiv.openai.com/2606.02215/extended-abstract ; rewritten summary of https://arxiv.org/abs/2606.02215",
+   "not used",
+   "repeat"
+  ],
+  [
+   "l",
+   8,
+   "https://aixiv.openai.com/2610.05041/snippet-13-21 ; rewritten summary of https://arxiv.org/abs/2610.05041",
+   "not used",
+   "repeat"
+  ],
+  [
+   "l",
+   9,
+   "https://aixiv.openai.com/2606.02215/snippet-27-29 ; rewritten summary of https://arxiv.org/abs/2606.02215",
+   "not used",
+   "repeat"
+  ],
+  [
+   "l",
+   10,
+   "https://aixiv.openai.com/2611.22102/snippet-325-355 ; rewritten summary of https://arxiv.org/abs/2611.22102",
+   "not used",
+   "first"
+  ],
+  [
+   "m",
+   1,
+   "https://aixiv.openai.com/2608.22512/snippet-63-69 ; rewritten summary of https://arxiv.org/abs/2608.22512",
+   "not used",
+   "first"
+  ],
+  [
+   "m",
+   2,
+   "https://aixiv.openai.com/2611.17068/snippet-160-160 ; rewritten summary of https://arxiv.org/abs/2611.17068",
+   "not used",
+   "first"
+  ],
+  [
+   "m",
+   3,
+   "https://aixiv.openai.com/2606.07127/snippet-297-299 ; rewritten summary of https://arxiv.org/abs/2606.07127",
+   "not used",
+   "first"
+  ],
+  [
+   "m",
+   4,
+   "https://aixiv.openai.com/2605.23723/snippet-191-205 ; rewritten summary of https://arxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "m",
+   5,
+   "https://aixiv.openai.com/2609.12413/snippet-179-193 ; rewritten summary of https://arxiv.org/abs/2609.12413",
+   "not used",
+   "first"
+  ],
+  [
+   "m",
+   6,
+   "https://aixiv.openai.com/2611.23045/snippet-449-457 ; rewritten summary of https://arxiv.org/abs/2611.23045",
+   "not used",
+   "first"
+  ],
+  [
+   "m",
+   7,
+   "https://aixiv.openai.com/2605.23723/snippet-327-363 ; rewritten summary of https://arxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "m",
+   8,
+   "https://aixiv.openai.com/2606.15932/snippet-651-655 ; rewritten summary of https://arxiv.org/abs/2606.15932",
+   "not used",
+   "first"
+  ],
+  [
+   "m",
+   9,
+   "https://aixiv.openai.com/2605.23723/snippet-207-219 ; rewritten summary of https://arxiv.org/abs/2605.23723",
+   "not used",
+   "repeat"
+  ],
+  [
+   "m",
+   10,
+   "https://aixiv.openai.com/2606.14805/snippet-215-217 ; rewritten summary of https://arxiv.org/abs/2606.14805",
+   "not used",
+   "first"
+  ],
+  [
+   "n",
+   1,
+   "https://aixiv.openai.com/2601.22436/snippet-55-77 ; rewritten summary of https://arxiv.org/abs/2601.22436",
+   "Evolve",
+   "first"
+  ],
+  [
+   "n",
+   2,
+   "https://aixiv.openai.com/2612.10564/snippet-31-37 ; rewritten summary of https://arxiv.org/abs/2612.10564",
+   "not used",
+   "first"
+  ],
+  [
+   "n",
+   3,
+   "https://aixiv.openai.com/2612.36782/snippet-324-332 ; rewritten summary of https://arxiv.org/abs/2612.36782",
+   "Hyp",
+   "first"
+  ],
+  [
+   "n",
+   4,
+   "https://aixiv.openai.com/2509.06269/snippet-415-423 ; rewritten summary of https://arxiv.org/abs/2509.06269",
+   "not used",
+   "first"
+  ],
+  [
+   "n",
+   5,
+   "https://aixiv.openai.com/2604.21725/snippet-37-56 ; rewritten summary of https://arxiv.org/abs/2604.21725",
+   "not used",
+   "first"
+  ],
+  [
+   "n",
+   6,
+   "https://aixiv.openai.com/2603.25158/snippet-427-441 ; rewritten summary of https://arxiv.org/abs/2603.25158",
+   "not used",
+   "first"
+  ],
+  [
+   "n",
+   7,
+   "https://aixiv.openai.com/2608.22899/snippet-41-47 ; rewritten summary of https://arxiv.org/abs/2608.22899",
+   "not used",
+   "first"
+  ],
+  [
+   "n",
+   8,
+   "https://aixiv.openai.com/2612.36782/snippet-41-53 ; rewritten summary of https://arxiv.org/abs/2612.36782",
+   "Hyp",
+   "repeat"
+  ],
+  [
+   "n",
+   9,
+   "https://aixiv.openai.com/2610.23677/snippet-19-31 ; rewritten summary of https://arxiv.org/abs/2610.23677",
+   "not used",
+   "first"
+  ],
+  [
+   "n",
+   10,
+   "https://aixiv.openai.com/2610.23677/extended-abstract ; rewritten summary of https://arxiv.org/abs/2610.23677",
+   "not used",
+   "repeat"
+  ],
+  [
+   "o",
+   1,
+   "https://www.sciencedirect.com/science/article/pii/S2666651026000215",
+   "Jia",
+   "first"
+  ],
+  [
+   "o",
+   2,
+   "https://www.alphaxiv.org/abs/2611.07554",
+   "Trap",
+   "repeat"
+  ],
+  [
+   "o",
+   3,
+   "https://arxiv.cnoctave.top/pdf/2611.19359",
+   "not used",
+   "first"
+  ],
+  [
+   "o",
+   4,
+   "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvcGRmLzI2MTIuMDEyNTg",
+   "not used",
+   "first"
+  ],
+  [
+   "o",
+   5,
+   "https://huggingface.co/papers?q=Agent+values",
+   "not used",
+   "first"
+  ],
+  [
+   "o",
+   6,
+   "https://www.aimodels.fyi/papers/arxiv/self-propagating-misalignment-llm-agents-why-auditing",
+   "not used",
+   "first"
+  ],
+  [
+   "o",
+   7,
+   "https://www.alphaxiv.org/ur/abs/2611.07554",
+   "Trap",
+   "repeat"
+  ],
+  [
+   "o",
+   8,
+   "https://www.maximem.ai/blog/agent-memory-write-policy/",
+   "not used",
+   "first"
+  ],
+  [
+   "o",
+   9,
+   "https://academ.us/article/2607.26637/",
+   "not used",
+   "first"
+  ],
+  [
+   "o",
+   10,
+   "https://nevolin.be/assets/blog/coding-agents-shared-team-memory/report.pdf",
+   "not used",
+   "first"
+  ],
+  [
+   "p",
+   1,
+   "https://www.sciencedirect.com/science/article/pii/S2666651026000215",
+   "Jia",
+   "repeat"
+  ],
+  [
+   "p",
+   2,
+   "https://moona.ozlunara.com/intelligence/protocols",
+   "not used",
+   "first"
+  ],
+  [
+   "q",
+   1,
+   "https://proceedings.mlr.press/v306/zhao26aw.html",
+   "not used",
+   "first"
+  ],
+  [
+   "q",
+   2,
+   "https://arxiv.org/abs/2601.22436",
+   "Evolve",
+   "repeat"
+  ],
+  [
+   "q",
+   3,
+   "https://openresearch.sh/abs/2601.22436?paper=Large+Language+Model+Agents+Are+Not+Always+Faithful+Self-Evolvers",
+   "Evolve",
+   "repeat"
+  ],
+  [
+   "q",
+   4,
+   "https://zby.github.io/commonplace/work/explanatory-theories-deployment-time-learning/exo-evidence.html",
+   "not used",
+   "first"
+  ],
+  [
+   "q",
+   5,
+   "https://lacuna.tiptreesystems.com/work/large-language-model-agents-are-not-always-faithful",
+   "not used",
+   "first"
+  ],
+  [
+   "q",
+   6,
+   "https://www.alphaxiv.org/ar/abs/2601.22436",
+   "Evolve",
+   "repeat"
+  ],
+  [
+   "q",
+   7,
+   "https://github.com/Dreamcatcher0622/Faithfulness/blob/main/README.md",
+   "not used",
+   "first"
+  ],
+  [
+   "q",
+   8,
+   "https://lacuna.tiptreesystems.com/work/large-language-model-agents-are-not-always-faithful/version/art_5288fffb97626230c3fa9435a89f1c5a",
+   "not used",
+   "first"
+  ],
+  [
+   "q",
+   9,
+   "https://aclanthology.org/2026.findings-acl.2091.pdf",
+   "not used",
+   "first"
+  ],
+  [
+   "q",
+   10,
+   "https://paperverse.io/paper/894c3eeb-72e4-4f48-b1f1-750169b09299",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   1,
+   "https://zerotofrontier.app/book/chapters/memory/long-term-memory",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   2,
+   "https://multiagentsecurity.ai/areas/prompt-injection?limit=468",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   3,
+   "https://huggingface.co/papers?q=state-modifying+actions",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   4,
+   "https://www.aigcage.com/en/papers?page=28",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   5,
+   "https://arxiv-troller.com/?q=paper%3A+2611.07164",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   6,
+   "https://neoneye.github.io/agent-memory-atlas/families/",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   7,
+   "https://huggingface.co/papers?q=self-evolving+agents",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   8,
+   "https://baba9811.github.io/en/papers/0031-nvidia-labs-oo-agents-native-python-object-oriented-agents/",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   9,
+   "https://huggingface.co/papers?q=execution+experience",
+   "not used",
+   "first"
+  ],
+  [
+   "r",
+   10,
+   "https://huggingface.co/papers?q=task+memory",
+   "not used",
+   "first"
+  ],
+  [
+   "s",
+   1,
+   "https://aixiv.openai.com/2605.05583/snippet-10-20 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "first"
+  ],
+  [
+   "s",
+   2,
+   "https://aixiv.openai.com/2605.05583/snippet-38-54 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "s",
+   3,
+   "https://aixiv.openai.com/2605.05583/snippet-102-112 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "s",
+   4,
+   "https://aixiv.openai.com/2612.02290/snippet-273-304 ; rewritten summary of https://arxiv.org/abs/2612.02290",
+   "not used",
+   "first"
+  ],
+  [
+   "s",
+   5,
+   "https://aixiv.openai.com/2609.25337/snippet-228-240 ; rewritten summary of https://arxiv.org/abs/2609.25337",
+   "not used",
+   "first"
+  ],
+  [
+   "s",
+   6,
+   "https://aixiv.openai.com/2609.39360/snippet-33-47 ; rewritten summary of https://arxiv.org/abs/2609.39360",
+   "not used",
+   "first"
+  ],
+  [
+   "s",
+   7,
+   "https://aixiv.openai.com/2603.02640/snippet-34-53 ; rewritten summary of https://arxiv.org/abs/2603.02640",
+   "not used",
+   "first"
+  ],
+  [
+   "s",
+   8,
+   "https://aixiv.openai.com/2605.05583/snippet-56-68 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "s",
+   9,
+   "https://aixiv.openai.com/2605.05583/snippet-186-186 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "s",
+   10,
+   "https://aixiv.openai.com/2510.19973/snippet-144-152 ; rewritten summary of https://arxiv.org/abs/2510.19973",
+   "not used",
+   "first"
+  ],
+  [
+   "t",
+   1,
+   "https://aixiv.openai.com/2605.05583/snippet-10-20 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "t",
+   2,
+   "https://aixiv.openai.com/2605.05583/snippet-102-112 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "t",
+   3,
+   "https://aixiv.openai.com/2605.05583/snippet-1-6 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "t",
+   4,
+   "https://aixiv.openai.com/2610.26955/snippet-46-56 ; rewritten summary of https://arxiv.org/abs/2610.26955",
+   "not used",
+   "repeat"
+  ],
+  [
+   "t",
+   5,
+   "https://aixiv.openai.com/2605.05583/snippet-84-84 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "t",
+   6,
+   "https://aixiv.openai.com/2605.05583/snippet-143-165 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "t",
+   7,
+   "https://aixiv.openai.com/2605.05583/extended-abstract ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "t",
+   8,
+   "https://aixiv.openai.com/2605.05583/snippet-167-180 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "t",
+   9,
+   "https://aixiv.openai.com/2605.05583/snippet-410-424 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "t",
+   10,
+   "https://aixiv.openai.com/2605.05583/snippet-188-190 ; rewritten summary of https://arxiv.org/abs/2605.05583",
+   "Belief",
+   "repeat"
+  ],
+  [
+   "u",
+   1,
+   "https://aixiv.openai.com/2601.22436/snippet-55-77 ; rewritten summary of https://arxiv.org/abs/2601.22436",
+   "Evolve",
+   "repeat"
+  ],
+  [
+   "u",
+   2,
+   "https://aixiv.openai.com/2611.32085/snippet-493-505 ; rewritten summary of https://arxiv.org/abs/2611.32085",
+   "not used",
+   "first"
+  ],
+  [
+   "u",
+   3,
+   "https://aixiv.openai.com/2306.02552/extended-abstract ; rewritten summary of https://arxiv.org/abs/2306.02552",
+   "not used",
+   "first"
+  ],
+  [
+   "u",
+   4,
+   "https://aixiv.openai.com/2612.36782/snippet-55-71 ; rewritten summary of https://arxiv.org/abs/2612.36782",
+   "Hyp",
+   "repeat"
+  ],
+  [
+   "u",
+   5,
+   "https://aixiv.openai.com/2610.11732/snippet-151-153 ; rewritten summary of https://arxiv.org/abs/2610.11732",
+   "not used",
+   "first"
+  ],
+  [
+   "u",
+   6,
+   "https://aixiv.openai.com/2610.14431/snippet-13-29 ; rewritten summary of https://arxiv.org/abs/2610.14431",
+   "not used",
+   "first"
+  ],
+  [
+   "u",
+   7,
+   "https://aixiv.openai.com/2509.25140/snippet-45-51 ; rewritten summary of https://arxiv.org/abs/2509.25140",
+   "not used",
+   "first"
+  ],
+  [
+   "u",
+   8,
+   "https://aixiv.openai.com/2608.08497/snippet-183-203 ; rewritten summary of https://arxiv.org/abs/2608.08497",
+   "not used",
+   "first"
+  ],
+  [
+   "u",
+   9,
+   "https://aixiv.openai.com/2603.06859/snippet-15-21 ; rewritten summary of https://arxiv.org/abs/2603.06859",
+   "not used",
+   "first"
+  ],
+  [
+   "u",
+   10,
+   "https://aixiv.openai.com/2610.11732/snippet-40-48 ; rewritten summary of https://arxiv.org/abs/2610.11732",
+   "not used",
+   "repeat"
+  ],
+  [
+   "v",
+   1,
+   "https://aixiv.openai.com/2611.12412/extended-abstract ; rewritten summary of https://arxiv.org/abs/2611.12412",
+   "not used",
+   "first"
+  ],
+  [
+   "v",
+   2,
+   "https://aixiv.openai.com/2611.12412/snippet-377-381 ; rewritten summary of https://arxiv.org/abs/2611.12412",
+   "not used",
+   "repeat"
+  ],
+  [
+   "v",
+   3,
+   "https://aixiv.openai.com/2610.25760/snippet-10-30 ; rewritten summary of https://arxiv.org/abs/2610.25760",
+   "not used",
+   "repeat"
+  ],
+  [
+   "v",
+   4,
+   "https://aixiv.openai.com/2611.12412/snippet-20-40 ; rewritten summary of https://arxiv.org/abs/2611.12412",
+   "not used",
+   "repeat"
+  ],
+  [
+   "v",
+   5,
+   "https://aixiv.openai.com/2612.25148/extended-abstract ; rewritten summary of https://arxiv.org/abs/2612.25148",
+   "not used",
+   "first"
+  ],
+  [
+   "v",
+   6,
+   "https://aixiv.openai.com/2601.22436/snippet-79-79 ; rewritten summary of https://arxiv.org/abs/2601.22436",
+   "Evolve",
+   "repeat"
+  ],
+  [
+   "v",
+   7,
+   "https://aixiv.openai.com/2611.36670/extended-abstract ; rewritten summary of https://arxiv.org/abs/2611.36670",
+   "not used",
+   "first"
+  ],
+  [
+   "v",
+   8,
+   "https://aixiv.openai.com/2611.07554/snippet-26-50 ; rewritten summary of https://arxiv.org/abs/2611.07554",
+   "Trap",
+   "repeat"
+  ],
+  [
+   "v",
+   9,
+   "https://aixiv.openai.com/2610.25707/snippet-229-237 ; rewritten summary of https://arxiv.org/abs/2610.25707",
+   "not used",
+   "first"
+  ],
+  [
+   "v",
+   10,
+   "https://aixiv.openai.com/2611.18642/snippet-18-22 ; rewritten summary of https://arxiv.org/abs/2611.18642",
+   "not used",
+   "first"
+  ],
+  [
+   "w",
+   1,
+   "https://context4agents.github.io/",
+   "Lead",
+   "first"
+  ],
+  [
+   "w",
+   2,
+   "https://borowiecki.dev/pdf/2612.41075",
+   "not used",
+   "first"
+  ],
+  [
+   "w",
+   3,
+   "https://neoneye.github.io/agent-memory-atlas/appendix/",
+   "not used",
+   "first"
+  ],
+  [
+   "w",
+   4,
+   "https://multiagentsecurity.ai/areas/trust-and-identity?limit=468",
+   "not used",
+   "first"
+  ],
+  [
+   "x",
+   1,
+   "https://aixiv.openai.com/2612.19718/snippet-185-196 ; rewritten summary of https://arxiv.org/abs/2612.19718",
+   "not used",
+   "first"
+  ],
+  [
+   "x",
+   2,
+   "https://aixiv.openai.com/2612.19718/extended-abstract ; rewritten summary of https://arxiv.org/abs/2612.19718",
+   "not used",
+   "repeat"
+  ],
+  [
+   "x",
+   3,
+   "https://aixiv.openai.com/2307.05068/extended-abstract ; rewritten summary of https://arxiv.org/abs/2307.05068",
+   "not used",
+   "first"
+  ],
+  [
+   "x",
+   4,
+   "https://aixiv.openai.com/2612.19718/snippet-23-29 ; rewritten summary of https://arxiv.org/abs/2612.19718",
+   "not used",
+   "repeat"
+  ],
+  [
+   "x",
+   5,
+   "https://aixiv.openai.com/2609.32870/snippet-36-42 ; rewritten summary of https://arxiv.org/abs/2609.32870",
+   "not used",
+   "first"
+  ],
+  [
+   "x",
+   6,
+   "https://aixiv.openai.com/2608.26849/snippet-427-441 ; rewritten summary of https://arxiv.org/abs/2608.26849",
+   "not used",
+   "first"
+  ],
+  [
+   "x",
+   7,
+   "https://aixiv.openai.com/2607.12267/snippet-396-431 ; rewritten summary of https://arxiv.org/abs/2607.12267",
+   "not used",
+   "first"
+  ],
+  [
+   "x",
+   8,
+   "https://aixiv.openai.com/2610.33227/extended-abstract ; rewritten summary of https://arxiv.org/abs/2610.33227",
+   "not used",
+   "first"
+  ],
+  [
+   "x",
+   9,
+   "https://aixiv.openai.com/2612.19718/snippet-1-2 ; rewritten summary of https://arxiv.org/abs/2612.19718",
+   "not used",
+   "repeat"
+  ],
+  [
+   "x",
+   10,
+   "https://aixiv.openai.com/2606.22449/snippet-190-232 ; rewritten summary of https://arxiv.org/abs/2606.22449",
+   "not used",
+   "first"
+  ]
+ ],
+ "additional_or_cross_reference": [
+  "Workflow",
+  "Credit",
+  "Cards",
+  "Order",
+  "Reflect"
+ ]
+}
