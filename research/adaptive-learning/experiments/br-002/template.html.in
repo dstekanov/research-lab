@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What changes when we restore excluded updates? · BR-002</title>
+<style>
+:root{--ink:#162f2a;--green:#0b6559;--rust:#a44020;--rule:#bfcec6;--quiet:#405952;--pale:#e4f1eb}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f3;color:var(--ink);font:17px/1.58 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{margin:auto;width:min(1100px,91%)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:28px 0 16px;border-bottom:2px solid var(--ink)}
+header,.tag{font:700 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}
+.tag{color:var(--green);margin:0 0 14px}.warm{color:var(--rust)}
+h1,h2,h3{line-height:1.09;margin:0 0 .45em}h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,72px);max-width:22ch}
+h2{font-size:clamp(30px,3vw,40px)}h3{font-size:19px;line-height:1.35;margin-top:18px}
+p{margin:0 0 1em;max-width:74ch}
+a{color:var(--green);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--rust)}
+section{padding:clamp(25px,4vw,48px) 0;border-bottom:1px solid var(--rule)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,54px);align-items:center}
+.grid>*{min-width:0}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.48;max-width:72ch}
+.key{color:#fff;background:#113f37;padding:24px clamp(18px,3vw,32px);border-radius:5px}
+.key .tag{color:#bbdfd0;margin-bottom:4px}
+.key strong{font:500 clamp(42px,4.8vw,62px)/1.2 Georgia,serif}
+.key p{margin-bottom:5px}.key p:last-child{margin:12px 0 0;padding-top:12px;border-top:1px solid #719589}
+figure{margin:0;padding:18px;border:1px solid #d1ddd5;border-radius:5px;background:#fff}
+svg{display:block;height:auto;width:100%}
+figcaption,.note,footer,small{color:var(--quiet);font-size:14px;line-height:1.55}
+figcaption{margin:8px 7px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:14px 0}
+th,td{padding:11px 8px;border-bottom:1px solid var(--rule);text-align:right}
+tr>:first-child{text-align:left}td{font-weight:650}th{text-align:left}thead th{text-align:right;background:var(--pale)}
+small{display:block;font-size:13px;font-weight:450}
+.keyline{color:var(--rust);font-weight:700}
+aside{border-left:3px solid var(--rust);padding:12px 18px;background:#f8ede3}
+footer{padding:28px 0 48px}
+footer p{max-width:96ch}
+code{font:14px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+@media(max-width:850px){
+.grid{grid-template-columns:1fr;gap:16px}.grid>figure{max-width:600px;margin:auto;width:100%}body{font-size:16px}
+figure{padding:10px 5px}th,td{padding:9px 3px}table{font-size:14px}small{font-size:12px}
+header{font-size:11px}.key{padding:18px}
+}
+@media print{
+body{font-size:10pt;background:white}main,header,footer{width:100%}h1{font-size:34pt}h2{font-size:23pt}.lead{font-size:13pt}
+.key{color:var(--ink);background:#fff;border:1px solid var(--rule)}.key .tag{color:var(--green)}
+.key strong{font-size:30pt}section{padding:14px 0}.grid{grid-template-columns:1fr 1fr;gap:16px}
+figure,table,aside,.key{break-inside:avoid}h2,h3{break-after:avoid}
+figcaption,footer,table,.note{font-size:9pt}small{font-size:8pt}
+}
+</style>
+</head>
+<body>
+<header><span>Research Lab &nbsp; / &nbsp; BR-002</span><span>Exploratory analysis · 27 Dec 2026</span></header>
+<main>
+<section>
+<p class="tag warm">Adaptive learning · After BR-001</p>
+<h1>What changes when we restore excluded updates?</h1>
+<p class="lead">The contrast between contexts gets smaller, and its direction holds. Excluding $excluded updates after unusual shots raised the estimate by <strong>$pct%</strong> relative to including them. Whether that shift matters in practice remains uncertain.</p>
+<div class="grid">
+<div class="key">
+<p class="tag">Original minus restored</p>
+<strong>$delta</strong>
+<p>95% paired interval &nbsp; $lo to $hi</p>
+<p>The interval clears zero and extends just past +0.07. It leaves room for both a small shift and a materially larger estimate.</p>
+</div>
+<figure>$shift
+<figcaption>The point shows the mean difference across $cohort people. The line shows its 95% interval. The shaded range uses a margin proposed after BR&#8209;001.</figcaption></figure>
+</div>
+</section>
+<section>
+<p class="tag">01 &nbsp; / &nbsp; Same people, different selections</p>
+<div class="grid">
+<div>
+<h2>Which updates count?</h2>
+<p>People moved a shield to catch a cannonball. The cannon could abruptly change aim in one context. In the other, aim drifted and occasional shots landed at random. These random shots were called oddballs.</p>
+<p>After an oddball, moving back could reflect memory of an earlier position. The authors excluded the update in response to the <em>next</em> observation. We restored just those updates.</p>
+</div>
+<div>
+<h3>From trials to usable updates</h3>
+<table aria-label="Participant and observation flow">
+<tbody>
+<tr><th scope="row">Participants in every comparison</th><td>$cohort</td></tr>
+<tr><th scope="row">Original observations</th><td>$sample</td></tr>
+<tr><th scope="row">Block endings with no next update</th><td>−$terminal</td></tr>
+<tr><th scope="row">Other invalid rows</th><td>0</td></tr>
+<tr><th scope="row">B · All eligible updates</th><td>$eligible</td></tr>
+<tr><th scope="row">Post-oddball exclusions</th><td>−$excluded</td></tr>
+<tr><th scope="row">A · Original selection</th><td>$kept</td></tr>
+</tbody>
+</table>
+<p class="note">Both selections retain $each changepoint updates. A retains $odd_a oddball updates, B retains $each. C uses A’s counts with random exclusions.</p>
+</div></div>
+</section>
+<section>
+<p class="tag">02 &nbsp; / &nbsp; Direct estimates</p>
+<div class="grid">
+<div>
+<h2>Both patterns survive</h2>
+<p>As surprise rose, people gave prediction errors more weight in changepoint blocks and less weight in oddball blocks. Restoring the updates mainly weakened the negative oddball slope.</p>
+<table aria-label="Arm means and participant-level 95 percent intervals"><thead><tr><th scope="col">Estimate</th><th scope="col">A · Original</th><th scope="col">B · Restored</th></tr></thead>
+<tbody>$rows</tbody></table>
+<p class="note">The interaction is the contrast between surprise slopes. The interval on the paired difference accounts for repeated observations of the same people. Overlap of these separate intervals cannot answer the paired question.</p>
+</div>
+<figure>$estimates
+<figcaption>Regression coefficient units. Lines show participant-level 95% t intervals. The same $cohort people contribute to every point.</figcaption>
+</figure>
+</div>
+<h3>How consistent was the shift?</h3>
+<p>Exclusion raised the interaction for $positive participants and lowered it for $negative. The interaction kept its sign in $same people. Omitting one person at a time yielded mean differences from $low to $high, a maximum absolute change of $max_shift.</p>
+<p class="note">Median $median &nbsp; · &nbsp; SD $sd &nbsp; · &nbsp; SE $sem &nbsp; · &nbsp; Paired t(38) = $t &nbsp; · &nbsp; Two-sided p = $p &nbsp; · &nbsp; d<sub>z</sub> = $dz</p>
+<aside><strong>Practical verdict · Inconclusive.</strong> The 95% interval had to lie entirely above +0.07 for material inflation, below −0.07 for material attenuation, or inside both limits for practical stability. This exploratory rule has no independent validation. We performed no formal equivalence test.</aside>
+</section>
+<section>
+<p class="tag">03 &nbsp; / &nbsp; Matched random deletions</p>
+<div class="grid">
+<div>
+<h2>Could the sample size alone account for it?</h2>
+<p>We removed the same number of eligible oddball updates at random within each person and block, starting from B each time. <span class="keyline">None of 100 masks</span> produced an absolute shift as large as the original selection.</p>
+<p>For this simulation, the 95% exact binomial interval runs from zero to $upper%. A larger set of draws might still yield such a shift.</p>
+<p class="note">Mean C − B $cmean, SD $csd, Monte Carlo SE $mcse. The central 95% of simulated shifts spans $clo to $chi by linear quantiles.</p>
+</div>
+<figure>$controls
+<figcaption>Each green dot is one mask’s mean C − B grouped in bins of width 0.002. The orange line marks A − B. These repetitions reuse the sample and do not add independent participants.</figcaption></figure>
+</div>
+</section>
+<section>
+<p class="tag">04 &nbsp; / &nbsp; Interpretation and limits</p>
+<h2>Report both estimates</h2>
+<p>The <a href="https://elifesciences.org/articles/46975">original article</a> reports that inclusion preserved the main findings. The <a href="https://github.com/learning-memory-and-decision-lab/NassarBrucknerFrank_eLife_2019/blob/ed500ff28129c7d9a021fe167782bc07ebf7c23d/nassarBrucknerFrank2019_analysis.m#L311-L322">authors’ analysis notes</a> describe larger residual variance after oddballs. Both observations are compatible with this result.</p>
+<div class="grid">
+<div>
+<h3>Where the model fits less well</h3>
+<p>With the restored model, mean circular loss was $post on restored rows versus $other on the other oddball rows. Overall loss was $before in A and $after in B. This measure, 1 − cos(residual), also responds to systematic bias.</p>
+<p>Every fit converged. In each set of 39 fits two concentration estimates reached 100. No regression coefficient hit a bound.</p>
+</div>
+<div>
+<h3>What this study cannot explain</h3>
+<p>Random deletion matches block counts but leaves timing and surprise uncontrolled. The comparison cannot separate memory, correction and learning mechanisms.</p>
+<p>These exploratory estimates reuse the original sample and full-session event rates. The discrepancy between the paper’s t = 9.9 and the BR-001 Python result of 9.98459 remains open.</p>
+</div></div>
+</section>
+</main>
+<footer>
+<p><strong>Methods.</strong> We rebuilt the original primary estimate before fitting the other selections. Full histories, centering, circular regression, bounds and optimizer settings were fixed. The only primary inference was a two-sided paired test at 5%. Context slopes and simulation summaries are descriptive.</p>
+<p>Codex contributed the implementation and report. A separate Codex context recalculated the primary contrast from the same behavioral archive. This study adds no new participants. The reviewed records describe the limits of that check.</p>
+<p><a href="$repo/PLAN.md">Frozen plan</a> &nbsp; · &nbsp; <a href="$repo/results.json">Aggregate data</a> &nbsp; · &nbsp; <a href="$repo/RESULTS.md">Analysis record</a> &nbsp; · &nbsp; <a href="$repo/AUDIT.md">Audit</a> &nbsp; · &nbsp; <a href="$repo/REFEREE.md">Rulings</a> &nbsp; · &nbsp; <a href="$repo/REPRODUCE.md">Reproduction steps</a></p>
+<p>From the experiment directory with the pinned archive and Python environment, run <code>python verify.py</code> and <code>python render.py</code>. All figures are embedded and require no internet connection.</p>
+</footer>
+</body></html>
