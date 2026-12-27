@@ -36,3 +36,5 @@
 - 2026-12-27T20:14:13.351712Z · BR-003A · 0009 strategy · READY → decide · event SHA-256 `f3309fd6a9ab97056c308ae2db58620979a1ff0654b17b216aa2e20f0f90152d`
 
 - 2026-12-27T20:20:09Z · Release verification · The [clean checkout](../../research-pipeline/VERIFICATION.md) passed the local suites and the unchanged live retry after a DataCite timeout. Both new threads remain at the owner decision. See the [session](sessions/2026-12-27.md) and [technical overview](../../docs/report.html).
+
+- 2026-12-27T22:43:39Z · BR-003B · Local proposal preparation only. [Candidate v2](proposals/br-003b/README.md) and [session](sessions/2026-12-27.md). PROPOSED / UNTESTED / AWAITING OWNER. Independent reviews PENDING. No queue event or execution.

@@ -134,11 +134,11 @@
       "outcome": "UNTESTED",
       "review": "PENDING",
       "decision": "AWAITING OWNER",
-      "summary": "Compare optional persistent notes with the same ordered observations in a stateless condition. Score the first forecast before feedback. BR-001 supplies the instructed human reference.",
+      "summary": "A local candidate compares optional notes with the same ordered observations and protects unchanged cases. Only planning arithmetic is available. See the area index for the protocol and review packets.",
       "open": [
         "What advantage, if any, remains after matching the information budget?"
       ],
-      "next": "Await the owner's decision before planning any model run.",
+      "next": "Decide whether to seek independent review of the proposal. No pilot, spending or model run is approved.",
       "depends": [
         "BR-001"
       ],
