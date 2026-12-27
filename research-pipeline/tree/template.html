@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Research tree · Research lab</title>
+<style>
+:root{
+  --paper:#f7f8f5; --ink:#172f2c; --quiet:#566965; --faint:#73817d; --line:#d8e1dc;
+  --green:#006854; --mint:#e5f5ed; --amber:#95540b; --violet:#7252a0; --blue:#255e8a;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+  --serif:Georgia,"Times New Roman",serif;
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:var(--ink); background:var(--paper);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,p,ol,ul,dl,dd,fieldset{margin:0}
+body{min-width:300px}
+button,input,select{font:inherit; color:inherit}
+button,select{cursor:pointer}
+button{background:none; padding:0; border:0}
+button:hover,a:hover{color:var(--green)}
+a{color:var(--green); text-decoration:none}
+a:hover{text-decoration:underline; text-underline-offset:4px}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #cb671b; outline-offset:3px}
+.svg{width:18px; height:18px; display:inline-block; vertical-align:middle; flex-shrink:0; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round}
+.row{display:flex; align-items:center; gap:8px}
+.split{justify-content:space-between}
+.wrap{width:min(1376px,92%); margin:auto}
+.skip{position:absolute; z-index:5; left:-1000px; background:white; padding:10px}
+.skip:focus{left:8px; top:8px}
+header{border-bottom:1px solid var(--line); background:white}
+header .wrap{min-height:67px; gap:15px}
+header strong{font-size:19px; letter-spacing:-.7px; font-weight:680}
+.mark{color:var(--green); width:34px; height:34px}
+.program{margin-left:4px; padding-left:19px; border-left:1px solid var(--line); font-size:14px; font-weight:520}
+.program select{border:none; background:white}
+.repo{margin-left:auto; font-size:14px; font-weight:550; color:var(--quiet)}
+.intro{margin:29px auto 22px; align-items:flex-end}
+h1,h2{font-family:var(--serif); font-weight:400; text-wrap:balance}
+h1{font-size:clamp(36px,3.5vw,53px); line-height:1.11; letter-spacing:-.045em}
+.intro p{margin-top:8px; color:var(--quiet); font-size:15px}
+.date{font:12px var(--mono); color:var(--quiet); padding-bottom:4px}
+nav{flex-wrap:wrap; gap:6px 30px!important}
+nav button{padding:11px 0 12px; border-bottom:3px solid transparent; font-size:14px; color:var(--quiet); font-weight:560; white-space:nowrap}
+nav button[aria-pressed=true]{border-color:var(--green); color:var(--green)}
+.badge{font:12px var(--mono); border-radius:15px; padding:3px 7px; background:#e5eae6; color:var(--ink)}
+.stage{background:white; border:1px solid var(--line); border-radius:0 14px 14px 14px; box-shadow:0 4px 17px #183e2e06; overflow:clip}
+.workspace{display:grid; grid-template-columns:minmax(0,1fr) clamp(348px,29vw,416px)}
+.map{min-width:0; display:flex; flex-direction:column}
+.toolbar{position:relative; gap:12px; padding:16px 20px; border-bottom:1px solid var(--line)}
+.search{flex:1; min-width:0; color:var(--quiet)}
+.search input{border:0; min-width:0; background:transparent; padding:5px; font-size:14px; flex:1; color:var(--ink)}
+.search input::placeholder{color:#63756f}
+.control{display:flex; gap:7px; align-items:center; justify-content:center; padding:7px 12px; border:1px solid #cdd8d2; border-radius:7px; font-size:13px; font-weight:550}
+.control:hover,.control.on{background:var(--mint); border-color:#9fc7b6}
+.control .svg{width:16px}
+#filters{position:absolute; z-index:4; top:calc(100% - 6px); right:18px; background:white; width:min(305px,92%); padding:20px; border:1px solid var(--line); border-radius:12px; box-shadow:0 9px 36px #11312222}
+#filters label{display:block; font-size:13px; color:var(--quiet); margin-bottom:14px}
+#filters select{display:block; width:100%; padding:8px; color:var(--ink); background:var(--paper); border:1px solid var(--line); margin-top:4px; border-radius:5px}
+.textAction{font-size:13px; font-weight:600; color:var(--green); text-decoration:underline; text-underline-offset:3px}
+#match{font-size:13px; color:var(--quiet); padding:8px 20px; background:#f3f7f4; border-bottom:1px solid var(--line)}
+#canvas{flex:1; display:grid; overflow:auto; padding:25px 19px 26px; background:radial-gradient(circle,#cfddd5 .85px,transparent 1px) 0 0/18px 18px,#f5f8f6}
+#forest, .children{list-style:none; padding:0; display:flex; position:relative; justify-content:center}
+#forest{margin:auto; width:max-content; max-height:880px}
+.branch{position:relative; padding:0 16px}
+.children{padding-top:24px}
+.children .branch{padding-top:24px}
+.children::before,.children .branch::before,.children .branch::after{content:""; position:absolute; left:50%; height:24px; top:0; border-left:1.7px solid #6d9789}
+.children .branch::before{width:50%; border-top:1.7px solid #6d9789; border-top-left-radius:11px}
+.children .branch::after{left:0; width:50%; border-left:none; border-right:1.7px solid #6d9789; border-top:1.7px solid #6d9789; border-top-right-radius:11px}
+.children .branch:first-child::after,.children .branch:last-child::before{display:none}
+.children .branch:only-child::after{display:block; left:50%; width:0; border-top:none; border-top-right-radius:0}
+.children .branch.future::before,.children .branch.future::after{border-style:dashed; border-width:1.7px 0 0 1.7px}
+.children .branch.future::after{border-width:1.7px 1.7px 0 0}
+.children:has(>.future:only-child)::before{border-left-style:dashed}
+.node{position:relative; margin:auto; width:clamp(248px,20.5vw,300px)}
+.thread{position:relative; width:100%; text-align:left; display:block; background:white; border:1px solid #b9cec4; border-radius:11px; padding:15px 17px 17px; box-shadow:0 2px 5px #1a533012; transition:border-color .15s,box-shadow .15s}
+.future .thread{border-style:dashed; border-color:#788e84; background:#fbfcfa}
+.thread:hover{box-shadow:0 3px 12px #164a3520; border-color:var(--green)}
+.thread[aria-pressed=true]{border-color:var(--green); box-shadow:0 0 0 1px var(--green),0 0 0 5px #00685413}
+.thread[aria-pressed=true] .id{color:var(--green)}
+.id{font:600 12px var(--mono); color:#365c54; letter-spacing:.035em}
+.kind{font-size:12px; color:var(--quiet); font-weight:480}
+.thread strong{font-size:17px; font-weight:610; line-height:1.23; display:block; margin:9px 0 10px; letter-spacing:-.025em; text-wrap:balance}
+.thread .status{font-size:13px}
+.status{gap:7px; font-weight:520; line-height:1.35}
+.status .svg{width:16px; height:16px; stroke-width:2}
+.amber{color:var(--amber)}
+.green{color:var(--green)}
+.violet{color:var(--violet)}
+.blue{color:var(--blue)}
+.muted{color:var(--quiet)}
+.toggle{position:absolute; z-index:1; bottom:-12px; left:calc(50% - 12px); background:white; color:var(--green); width:25px; height:25px; border-radius:50%; border:1px solid #84ab9d; display:grid; place-items:center}
+.toggle::after{content:""; position:absolute; inset:-7px}
+.toggle .svg{width:14px; height:14px}
+.toggle:hover{color:white; background:var(--green)}
+.ancestor{opacity:.72}
+.legend{padding:15px 20px; border-top:1px solid var(--line); color:var(--quiet); font-size:12px; flex-wrap:wrap; gap:9px 19px}
+.legend .status{font-size:12px; font-weight:480; gap:5px}
+.legend .svg{height:14px; width:14px}
+.overline{font:600 11px/1.4 var(--mono); letter-spacing:.09em; text-transform:uppercase; color:var(--quiet)}
+#detail{border-left:1px solid var(--line); padding:23px 25px 20px; min-width:0; align-self:stretch}
+#detail h2{font-size:clamp(23px,1.82vw,28px); letter-spacing:-.022em; line-height:1.19; margin:13px 0}
+#detail p{font-size:14px; line-height:1.52; color:#384e47}
+#detail dl{display:grid; grid-template-columns:max-content 1fr; gap:9px 9px; font-size:13px; padding:16px 0; margin:17px 0; border-block:1px solid var(--line)}
+#detail dd{text-align:right; font-weight:540; overflow-wrap:anywhere}
+#detail dd .status{justify-content:flex-end}
+#detail dt{color:var(--quiet)}
+#detail .label{font:600 11px var(--mono); letter-spacing:.08em; color:var(--green)}
+#detail h3{font-size:14px; margin-bottom:5px}
+#detail .concern{font-weight:600; color:var(--amber)}
+#detail section{margin-bottom:16px}
+#detail summary{cursor:pointer; font-size:14px; font-weight:560; padding:11px 0}
+#detail details{border-top:1px solid var(--line)}
+#detail .resource{font-size:13px; padding:5px 0}
+#detail .resource .svg{width:15px; height:15px}
+.commit{font:12px var(--mono); color:var(--quiet)}
+.relation{font-size:13px; padding:4px 0; color:var(--green); text-align:left}
+#dismiss{display:none}
+.panel{padding:28px 34px 36px}
+.panel h2{font-size:28px; letter-spacing:-.02em; margin-bottom:6px}
+.panel h3{font-size:16px; margin:22px 0 8px}
+.panel p{font-size:14px; color:var(--quiet); margin-bottom:18px}
+.line{display:grid; grid-template-columns:100px 1fr minmax(130px,auto) 20px; align-items:center; gap:12px; text-align:left; padding:14px 9px; width:100%; border-top:1px solid var(--line); font-size:15px; color:var(--ink)}
+.line:hover{background:#f5f9f7; text-decoration:none}
+.line .ruling{font-size:13px; text-align:right}
+footer{align-items:flex-start!important; color:var(--quiet); font-size:12px; padding:19px 0 23px}
+footer a{white-space:nowrap}
+dialog{border:0; padding:0; border-radius:16px; width:min(93vw,500px); max-height:90dvh; color:var(--ink)}
+dialog::backdrop{background:#092a23a6}
+dialog #dismiss{display:grid; place-items:center; height:32px; width:32px; border-radius:50%; color:var(--ink); background:var(--paper)}
+dialog #detail{border:none; padding:18px 20px}
+.empty{padding:36px 20px; margin:auto; max-width:400px; text-align:center}
+@media(max-width:1160px){
+ .wrap{width:95%}
+ .branch{padding-inline:11px}
+ #detail{padding-inline:19px}
+ .node{width:243px}
+ .thread{padding:14px 14px 16px}
+ .thread strong{font-size:16px}
+}
+@media(max-width:990px){
+ .workspace{display:block}
+ .node{width:clamp(235px,37vw,290px)}
+ #side{display:none}
+ #canvas{padding-block:31px}
+ .intro{margin-top:21px}
+}
+@media(max-width:680px){
+ .wrap{width:92%}
+ header .wrap{min-height:56px; gap:9px}
+ header strong{font-size:17px}
+ .mark{width:29px; height:29px}
+ .program{padding-left:11px; font-size:13px; margin:0}
+ .repo span,.date{display:none}
+ .intro{margin:19px auto 13px}
+ h1{font-size:35px}
+ .intro p{font-size:14px; margin-top:5px}
+ nav{gap:2px 0!important; justify-content:space-between}
+ nav button{font-size:12px; flex-direction:column; gap:4px!important; padding:8px 2px}
+ nav .badge{display:none}
+ .stage{border-radius:0 0 12px 12px}
+ .toolbar{padding:11px 13px; gap:8px}
+ .control{padding:7px 9px}
+ .search input{font-size:16px}
+ .search input::placeholder{font-size:14px}
+ #canvas{padding:22px 17px 24px; overflow-x:auto}
+ #forest,.children{display:block; width:100%; max-height:none}
+ .branch{padding:0}
+ .node{width:auto; min-width:190px}
+ .children{padding:0 0 0 24px}
+ .children .branch{padding-top:19px}
+ .children::before,.children .branch::after,.children .branch:only-child::after{display:none}
+ .children .branch::before,.children .branch:last-child::before{
+    display:block; left:-14px; top:0; width:14px; height:70px; border-top:none; border-bottom:1.7px solid #6d9789;
+    border-radius:0 0 0 9px
+ }
+ .children .branch.future::before{border-bottom-style:dashed}
+ .children .branch:not(:last-child)::after{display:block; left:-14px; width:0; height:100%; border-top:none; border-radius:0}
+ .toggle{left:-2px}
+ .thread{padding:12px 14px 14px}
+ .thread strong{margin:6px 0}
+ .thread .status{font-size:12px}
+ .kind{font-size:11px}
+ .legend{padding:13px; gap:7px 12px}
+ .legend .overline{width:100%}
+ footer{flex-direction:column; gap:8px!important}
+ .panel{padding:19px 16px}
+ .panel h2{font-size:24px}
+ .line{grid-template-columns:1fr 1fr 18px; gap:5px; padding:12px 2px; font-size:14px}
+ .line .subject{grid-row:2; grid-column:1/4}
+ .line .ruling{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to research</a>
+<header>
+ <div class="wrap row">
+  <div class="row">
+   <svg class="mark" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+    <path d="M6 18h7q5 0 5-5v-2q0-4 4-4h5M13 18q5 0 5 5v2q0 4 4 4h5"/>
+    <circle cx="6" cy="18" r="4" fill="currentColor"/><circle cx="29" cy="7" r="4"/><circle cx="29" cy="29" r="4"/>
+   </svg>
+   <strong>Research lab</strong>
+  </div>
+  <div class="program" id="program"></div>
+  <a class="repo row" id="repo"><span>Repository</span><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7M20 4 10 14M9 5H4v15h15v-5"/></svg></a>
+ </div>
+</header>
+<main id="main" class="wrap">
+ <div class="intro row split">
+  <div><h1>Research tree</h1><p id="subtitle"></p></div>
+  <div class="date row" id="date"></div>
+ </div>
+ <nav aria-label="Research views" class="row" id="nav"></nav>
+ <div class="stage">
+  <div class="workspace" id="workspace">
+   <section class="map" aria-label="Research branches">
+    <div class="toolbar row">
+     <label class="search row"><svg viewBox="0 0 24 24" class="svg" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input id="search" type="search" placeholder="Search threads" aria-label="Search threads">
+     </label>
+     <button class="control" id="filter" aria-expanded="false" aria-controls="filters">Filters</button>
+     <div id="filters" hidden>
+      <label>Workflow<select id="workflow"></select></label>
+      <label>Scientific outcome<select id="outcome"></select></label>
+      <label>Review<select id="review"></select></label>
+      <div class="row split"><button class="textAction" id="clear">Reset all</button><button class="control" id="apply">Done</button></div>
+     </div>
+    </div>
+    <div id="match" hidden class="row split" aria-live="polite"></div>
+    <div id="canvas"><ul id="forest" aria-label="Threads by parent"></ul></div>
+    <div class="legend row" id="legend"></div>
+   </section>
+   <div id="side"></div>
+  </div>
+  <section class="panel" id="panel" hidden></section>
+ </div>
+ <footer class="row split"><span>Branching research threads inspired by Ihor Kendiukhov. Codex assisted with research and review.</span><a id="protocol">Research protocol ↗</a></footer>
+</main>
+<dialog id="modal" aria-label="Thread details"></dialog>
+<aside id="detail" aria-label="Selected thread" aria-live="polite"></aside>
+<noscript>Open the Markdown research index to browse the register without JavaScript.</noscript>
+<script id="records" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const get=id=>document.getElementById(id), all=query=>[...document.querySelectorAll(query)];
+const data=JSON.parse(get("records").textContent), byId=new Map(data.threads.map(n=>[n.id,n]));
+const symbols={
+  tree:'<rect x="9" y="2" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/>',
+  time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  ask:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3q-1 .4-1 2m0 3h.01"/>',
+  engine:'<path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/>',
+  filter:'<path d="M3 7h6m4 0h8M3 17h11m4 0h3"/><circle cx="11" cy="7" r="2"/><circle cx="16" cy="17" r="2"/>',
+  plus:'<path d="M4 12h16M12 4v16"/>', minus:'<path d="M4 12h16"/>',
+  close:'<path d="m5 5 14 14M19 5 5 19"/>', arrow:'<path d="M4 12h16m-6-6 6 6-6 6"/>',
+  out:'<path d="M6 18 18 6M6 6h12v12"/>',
+  partial:'<circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 1 0 0 18Z"/>',
+  empty:'<circle cx="12" cy="12" r="9" stroke-dasharray="3.1 4"/>',
+  equal:'<circle cx="12" cy="12" r="9"/><path d="M8 10h8M8 14h8"/>',
+  up:'<path d="M12 20V4M5 11l7-7 7 7"/>', down:'<path d="M12 4v16M5 13l7 7 7-7"/>',
+  check:'<circle cx="12" cy="12" r="9"/><path d="m7 12 4 4 6-8"/>',
+  unknown:'<path d="m12 2 10 10-10 10L2 12zM8 12h8"/>',
+  page:'<path d="M5 2h9l5 5v15H5ZM14 2v6h5M9 12h6m-6 4h6"/>'
+};
+function icon(key){return '<svg aria-hidden="true" class="svg" viewBox="0 0 24 24">'+symbols[key]+'</svg>'}
+function e(value){return String(value).replaceAll("&","&amp;").replaceAll('"',"&quot;").replaceAll("<","&lt;").replaceAll(">","&gt;")}
+const sentence=s=>s.charAt(0)+s.slice(1).toLowerCase();
+const palette={
+  "PARTIAL REPRODUCTION":["partial","amber"],"OPEN QUESTION":["ask","violet"],
+  "PRACTICAL STABILITY":["equal","green"], "MATERIAL ATTENUATION":["down","blue"],
+  "MATERIAL INFLATION":["up","blue"], "INCONCLUSIVE":["unknown","amber"],
+  "PENDING":["time","blue"], "UNTESTED":["empty","muted"], "REPRODUCED":["check","green"],
+  "NEGATIVE":["minus","blue"], "POSITIVE":["plus","blue"],"NULL":["equal","blue"],
+  "NOT REPRODUCED":["close","amber"]
+};
+function status(value,legend=false){
+  const [picture,color]=palette[value];
+  const label=legend && value==="UNTESTED"?"Untested proposal":sentence(value);
+  return '<span class="row status '+color+'">'+icon(picture)+e(label)+'</span>';
+}
+const views=[["tree","Tree"],["time","Timeline"],["ask","Open questions"],["engine","Engineering"]];
+const fields=["workflow","outcome","review"], narrow=matchMedia("(max-width: 990px)");
+const detail=get("detail"), modal=get("modal"), forest=get("forest"), panel=get("panel"), filter=get("filter");
+let program,nodes,selected,view="tree",collapsed=new Set(),matches=new Set(),visible=new Set();
+const children=id=>nodes.filter(n=>n.parent===id && visible.has(n.id));
+const count=(n,noun)=>n+" "+noun+(n===1?"":"s");
+const displayDate=s=>new Date(s+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+function init(id){
+  program=data.programs.find(p=>p.id===id);
+  nodes=data.threads.filter(n=>n.program===id);
+  selected=nodes[0];
+  const proposals=nodes.filter(n=>n.workflow==="PROPOSED").length;
+  get("subtitle").textContent=[count(nodes.length-proposals,"research thread"),count(proposals,"proposal"),count(nodes.filter(n=>n.review==="CONCERN").length,"review concern")].join("  ·  ");
+  get("date").innerHTML=program.events.length?icon("time")+"Last activity "+displayDate(program.events[0].day):"";
+  get("nav").innerHTML=views.map(([key,label])=>'<button class="row" data-view="'+key+'">'+icon(key)+label+(key==="ask"?'<span class="badge">'+nodes.flatMap(n=>n.open).length+'</span>':"")+'</button>').join("");
+  for(const key of fields){
+    get(key).innerHTML='<option value="">All</option>'+[...new Set(nodes.map(n=>n[key]))].map(value=>'<option value="'+e(value)+'">'+sentence(value)+'</option>').join("");
+  }
+  get("legend").innerHTML='<span class="overline">Outcomes</span>'+[...new Set(nodes.map(n=>n.outcome))].map(s=>status(s,true)).join("");
+  reset(); show("tree");
+}
+function reset(){
+  collapsed.clear();
+  for(const key of ["search",...fields])get(key).value="";
+  draw();
+}
+function filtersOpen(open){
+  get("filters").hidden=!open;
+  filter.setAttribute("aria-expanded",String(open));
+  if(open)get("workflow").focus();
+}
+function branch(n){
+  const kids=children(n.id), expanded=!collapsed.has(n.id), proposed=n.workflow==="PROPOSED";
+  const button='<button class="thread" data-thread="'+n.id+'" aria-pressed="'+(n===selected)+'">'+
+    '<span class="row split"><span class="id">'+n.id+'</span><span class="kind">'+(proposed?"Proposed":e(n.kind))+'</span></span>'+
+    '<strong>'+e(n.title)+'</strong>'+status(n.outcome)+'</button>';
+  const toggle=kids.length?'<button class="toggle" data-toggle="'+n.id+'" aria-expanded="'+expanded+'" aria-controls="kids-'+n.id+'" aria-label="'+(expanded?"Collapse ":"Expand ")+n.id+'">'+icon(expanded?"minus":"plus")+'</button>':"";
+  const list=kids.length?'<ul class="children" id="kids-'+n.id+'" '+(expanded?"":"hidden")+'>'+kids.map(branch).join("")+'</ul>':"";
+  return '<li class="branch'+(proposed?" future":"")+'"><div class="node'+(matches.has(n.id)?"":" ancestor")+'">'+button+toggle+'</div>'+list+'</li>';
+}
+function draw(){
+  const text=get("search").value.trim().toLowerCase(), active=fields.filter(k=>get(k).value);
+  filter.classList.toggle("on",active.length>0);
+  filter.innerHTML=icon("filter")+"Filters"+(active.length?" ("+active.length+")":"");
+  matches=new Set(nodes.filter(n=>active.every(k=>n[k]===get(k).value) &&
+    [n.id,n.kind,n.title,n.question,n.summary,n.next,n.workflow,n.decision,n.outcome,n.review,...n.open].join(" ").toLowerCase().includes(text)).map(n=>n.id));
+  visible=new Set(matches);
+  for(const id of matches){
+    let parent=byId.get(id).parent;
+    while(parent){visible.add(parent); parent=byId.get(parent).parent}
+  }
+  const match=get("match");
+  match.hidden=!text && !active.length;
+  match.innerHTML=(matches.size===1?"1 match":matches.size+" matches")+(visible.size>matches.size?" with ancestors":"")+'<button id="reset" class="textAction">Reset</button>';
+  if(!matches.has(selected.id) && matches.size)selected=byId.get([...matches][0]);
+  forest.innerHTML=matches.size?children(null).map(branch).join(""):'<li class="empty">No thread matches. Try a broader search or reset the filters.</li>';
+  details();
+}
+const fileNames={"README.md":"Study overview","PLAN.md":"Frozen plan","results.json":"Aggregate results","AUDIT.md":"Methods audit",
+  "REFEREE.md":"Referee ruling","STRATEGY.md":"Strategy","report.html":"Standalone report","EVIDENCE-MATRIX.json":"Evidence matrix",
+  "PROPOSED-BENCHMARK.md":"Proposed benchmark","NOVELTY.md":"Novelty assessment","LITERATURE-REVIEW.md":"Literature review"};
+function resource(n,file){
+  const sha=n.commits[file];
+  const url=data.repo+(file.endsWith(".html")?"/raw/":"/blob/")+sha+"/"+n.folder+"/"+file;
+  return '<div class="resource row split"><a class="row" href="'+e(url)+'">'+icon("page")+e(fileNames[file]||file)+'</a>'+
+    '<a class="commit" aria-label="Source commit for '+e(file)+'" href="'+data.repo+'/commit/'+sha+'">'+sha.slice(0,7)+' ↗</a></div>';
+}
+function details(){
+  const n=selected;
+  if(!matches.size){
+    detail.innerHTML='<div class="empty muted">No selected thread.</div>';
+    return;
+  }
+  const evidence=n.evidence.map(file=>resource(n,file)).join("");
+  const sources=Object.entries(n.sources).map(([label,url])=>'<a class="resource row" href="'+e(url)+'">'+icon("out")+e(label)+'</a>').join("");
+  const related=[n.parent,...n.depends].filter(Boolean).map(id=>'<div><button class="relation" data-related="'+id+'">'+(id===n.parent?"Parent":"Depends on")+' · '+id+' '+icon("arrow")+'</button></div>').join("");
+  detail.innerHTML='<div class="row split"><span class="label">'+n.id+" &nbsp;·&nbsp; "+e(n.kind)+'</span>'+
+    '<button id="dismiss" aria-label="Close details">'+icon("close")+'</button></div>'+
+    '<h2>'+e(n.question)+'</h2><p>'+e(n.summary)+'</p>'+
+    '<dl><dt>Workflow</dt><dd>'+sentence(n.workflow)+' · '+n.stage+'</dd>'+
+    '<dt>Outcome</dt><dd>'+status(n.outcome)+'</dd>'+
+    '<dt>Review</dt><dd class="'+(n.review==="CONCERN"?"concern":"")+'">'+sentence(n.review)+'</dd>'+
+    '<dt>Decision</dt><dd>'+sentence(n.decision)+'</dd></dl>'+
+    '<section><h3>Next decision</h3><p>'+e(n.next)+'</p></section>'+
+    (evidence?'<details><summary>Evidence &amp; commits ('+n.evidence.length+')</summary>'+evidence+'</details>':"")+
+    (sources?'<details><summary>Sources ('+Object.keys(n.sources).length+')</summary>'+sources+'</details>':"")+related;
+  get("dismiss").onclick=()=>modal.close();
+}
+function selectThread(id,focus=false){
+  const n=byId.get(id);
+  if(program.id!==n.program){get("programSelect").value=n.program; init(n.program)}
+  selected=n;
+  let parent=n.parent;
+  while(parent){collapsed.delete(parent); parent=byId.get(parent).parent}
+  if(!matches.has(id))reset();
+  show("tree");
+  if(focus)document.querySelector('[data-thread="'+id+'"]').focus();
+  if(narrow.matches){
+    if(!modal.open)modal.showModal();
+    modal.scrollTop=0;
+    get("dismiss").focus();
+  }
+}
+function line(id,subject,ruling){
+  return '<button class="line" data-related="'+id+'"><span class="id">'+id+'</span><span class="subject">'+e(subject)+'</span><span class="ruling '+(["CONCERN","BLOCKED"].includes(ruling)?"amber":"muted")+'">'+e(sentence(ruling))+'</span>'+icon("arrow")+'</button>';
+}
+function show(name){
+  view=name;
+  filtersOpen(false);
+  all("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===name)));
+  get("workspace").hidden=name!=="tree";
+  panel.hidden=name==="tree";
+  if(name==="tree"){draw();return}
+  if(name==="time"){
+    let day="", html="<h2>Research timeline</h2><p>Public milestones in UTC, grouped by day and thread. Each thread shows the latest step first.</p>";
+    for(const event of program.events){
+      if(event.day!==day){day=event.day; html+="<h3>"+displayDate(day)+"</h3>"}
+      html+=line(event.id,sentence(event.role)+" · "+byId.get(event.id).title,event.state);
+    }
+    panel.innerHTML=html+(day?"":"No milestones recorded yet.");
+  }else if(name==="ask"){
+    panel.innerHTML="<h2>Open questions</h2><p>Select a question to inspect its parent study or proposal.</p>"+
+      (nodes.flatMap(n=>n.open.map(q=>line(n.id,q,n.workflow))).join("")||"No unresolved questions listed.");
+  }else{
+    panel.innerHTML="<h2>Research pipeline</h2><p>Engineering status tracks tool development separately from the results of studies.</p>"+
+      data.engineering.map(item=>'<a class="line" href="'+data.repo+'/blob/'+item.sha+'/'+item.path+'"><span class="id">'+item.id+'</span><span class="subject">'+e(item.title)+'</span><span class="ruling">'+sentence(item.status)+'</span>'+icon("out")+'</a>').join("");
+  }
+}
+function layout(){
+  if(modal.open)modal.close();
+  (narrow.matches?modal:get("side")).appendChild(detail);
+}
+get("repo").href=data.repo;
+get("repo").setAttribute("aria-label","Research repository");
+get("protocol").href=data.repo+"/blob/main/research/PROTOCOL.md";
+if(data.programs.length>1){
+  get("program").innerHTML='<select id="programSelect" aria-label="Program">'+data.programs.map(p=>'<option value="'+p.id+'">'+e(p.title)+'</option>').join("")+'</select>';
+  get("programSelect").onchange=event=>init(event.target.value);
+}else get("program").textContent=data.programs[0].title;
+for(const key of ["search",...fields])get(key).oninput=()=>{collapsed.clear(); draw()};
+filter.onclick=()=>filtersOpen(get("filters").hidden);
+get("apply").onclick=()=>{filtersOpen(false);filter.focus()};
+get("clear").onclick=()=>{reset();filter.focus();filtersOpen(false)};
+document.addEventListener("click",event=>{
+  if(!event.target.closest(".toolbar"))filtersOpen(false);
+  const b=event.target.closest("button");
+  if(!b)return;
+  if(b.dataset.view)show(b.dataset.view);
+  if(b.dataset.thread)selectThread(b.dataset.thread,true);
+  if(b.dataset.related)selectThread(b.dataset.related,true);
+  if(b.id==="reset"){reset();get("search").focus()}
+  const id=b.dataset.toggle;
+  if(id){
+    if(collapsed.has(id))collapsed.delete(id);
+    else{
+      collapsed.add(id);
+      let ancestor=selected.parent;
+      while(ancestor){if(ancestor===id)selected=byId.get(id);ancestor=byId.get(ancestor).parent}
+    }
+    draw();
+    document.querySelector('[data-toggle="'+id+'"]').focus();
+  }
+});
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape" && !get("filters").hidden){filtersOpen(false);filter.focus()}
+  if(view!=="tree" || !event.target.matches("[data-thread]"))return;
+  const items=all("[data-thread]").filter(b=>b.getClientRects().length), index=items.indexOf(event.target);
+  const step=({ArrowDown:1,ArrowUp:-1,Home:-items.length,End:items.length})[event.key];
+  if(step){
+    event.preventDefault();
+    items[Math.max(0,Math.min(items.length-1,index+step))].focus();
+  }
+});
+narrow.addEventListener("change",layout);
+layout();
+init(data.programs[0].id);
+</script>
+</body>
+</html>
