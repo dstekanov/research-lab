@@ -19,3 +19,11 @@ Recalculate the primary statistic from source with a separate implementation. Ch
 Maintain an area index, current priorities, UTC session notes, an append-only log and experiment records. Include the frozen plan, source manifest, analysis, audit, aggregate outputs and limitations when those steps exist. Link each numerical claim to an output and command. Disclose AI contributions and distinguish a clean rerun from independent empirical confirmation.
 
 Verify a fresh checkout and inspect the complete Git history before release. Keep setup files, credentials, logs, raw participant observations, individual estimates, unreviewed exports and third-party copies private. Publish only authorized, reviewed work. Record the remote commit and visibility after a push. Correct errors with dated entries.
+
+## Structured reviews and retrospective extensions
+
+A review has a dated search protocol, a retention and duplicate ledger, one row per work and precise locators linking statements to evidence. Distinguish abstract evidence from methods inspection, verified venues from unchecked preprints and non-detection from absence. Check the strongest disconfirming studies. Independent reviewers inspect primary passages as well as recalculating counts. Disclose sampling and any shared reviewer context. A protocol change after freeze needs a separate dated amendment with its rationale and timing.
+
+A sensitivity study is a new child. Preserve the original claim and repeat its baseline before changing one analysis choice. State how the historical evidence influenced each hypothesis or margin, how unmatched observations or failures will be handled and which decisions remain open.
+
+Use the [local tools](../research-pipeline/README.md) to follow legitimate source alternatives, compare prior work and publish reviewed metadata. Keep workflow completion, empirical outcome, reviewer disposition and owner authority separate. Public technical records may document a concern when explicitly authorized. This grants no permission to start a proposed study or submit a manuscript.

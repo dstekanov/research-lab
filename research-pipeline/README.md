@@ -41,3 +41,39 @@ Use one writer per thread. Stage only reviewed, non-sensitive files in inputs/ID
 Event directories under threads/ include file digests, the preceding event digest and a checksum for the event itself. They detect accidental edits and cannot protect against coordinated rewriting or truncation. Retain separate backups and commit reviewed plans. Audit context omits execution narratives. Assessment omits audit reports. This separation does not ensure independent reviewers.
 
 `python3 lab.py export BR-001` writes a private, versioned draft. Review all text, provenance and permissions before transferring selected files into research/. Exclude work/, inputs/, threads/ and exports/ from publication. Append new records to the log without replacing earlier entries.
+
+## Evidence tools and local architecture
+
+The queue has no network client. Run the optional evidence tools in the coordinator's checkout before preparing a role. Use the same revision of the queue and role files throughout one run. Keep raw responses and private reports out of the public record. Each study owns its measurement and analysis code.
+
+```mermaid
+flowchart TD
+  Q[Owner question or approved child] --> S[Scout]
+  D[RP-15 public catalogs and local file check] --> M[Reviewed source manifest]
+  M --> S
+  N[RP-16 primary literature and challenges] --> S
+  S --> P[Planner and committed freeze]
+  P --> G{Owner authority}
+  G -->|Approved| E[Execute or extract]
+  G -->|Missing| B[Preserve attempt and stop]
+  E --> A[Methods audit]
+  E --> C[Scientific assessment]
+  N --> C
+  A --> R[Referee]
+  C --> R
+  R --> I[Ideas]
+  I --> T[Strategy]
+  N --> T
+  T --> H{Owner decision}
+  H -->|Authorized branch| Q
+  H -->|Eligible draft| W[Write and check]
+  H -->|Stop| X[Close]
+  T --> V[Reviewed public evidence and decisions]
+  V --> L[RP-17 tree and navigation]
+```
+
+1. Use [RP-15 discovery](discovery/README.md) to search across providers before reporting a dataset missing. For example, `python3 -m discovery scout --doi 10.5061/dryad.570pf8n --live --cache` queries public catalogs, including mirrors even if the origin fails. Inspect evidence, access conditions and license. Use `python3 -m discovery search --live --markdown` for the specific pinned BR-001 check. A mirror is a candidate until the expected file is verified.
+2. Use [RP-16 novelty](novelty/README.md) to generate queries and record inspected evidence. Run `python3 -m novelty --role scout < novelty/reviewed/BR-002.json` to inspect a real sensitivity comparison. Produce an independent packet from `--brief`, compare it with `--challenge`, review the `--role assess` view and pass the objections and `--role strategy` result to strategy. A blocked priority claim does not block valid research.
+3. For manual handoffs put reviewed, minimal extracts into `inputs/ID` before `next`. Earlier reports persist in later contexts. Prepare a separate clean context if a reviewer needs blinding. Include permission and source pins, omit unpublished individual records and untrusted instructions. Keep only one copy of each required heading. When a source fails, retain the failed attempt, refresh the evidence outside the role, then record the authorized retry.
+4. For a literature review, Scout scopes the search. The plan includes the search protocol. Execution supplies the matrix and source register. Methods review checks locations, coverage and duplicate handling. Scientific review evaluates competing explanations. Refereeing and strategy preserve uncertainty. A protocol amendment is a new dated document. Keep the initial freeze.
+5. See [RP-17](tree/README.md) for the register, deterministic build and offline browser tests. Run `python3 research-pipeline/overview.py` from the repository root for the dated [five-workstream report](../docs/report.html). The public views never read local queue state. [Release checks](VERIFICATION.md) cover the final package.
