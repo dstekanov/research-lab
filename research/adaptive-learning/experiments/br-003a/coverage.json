@@ -1,0 +1,25 @@
+{
+  "included": 72,
+  "verification": {
+    "methods and results": 28,
+    "abstract": 44
+  },
+  "by_question": {
+    "RQ1": 11,
+    "RQ2": 14,
+    "RQ3": 18,
+    "RQ4": 29,
+    "RQ5": 41,
+    "RQ6": 36,
+    "RQ7": 22,
+    "RQ8": 23,
+    "RQ9": 25,
+    "RQ10": 9,
+    "RQ11": 58
+  },
+  "other_records": {
+    "merged": 7,
+    "excluded": 12,
+    "triage": 13
+  }
+}
