@@ -1,0 +1,630 @@
+{
+  "id": "BR-003A",
+  "as_of": "2026-12-27",
+  "question": "RQ11. Does adaptive belief revision emerge under generic tasks with neutral persistent memory tools?",
+  "proposal": "Highest priority, pending. Distinguish revising a general rule from keeping a local exception. A null advantage would weaken the case for persistence under matched information.",
+  "facets": {
+    "task": "Generic tasks with exceptions and genuine changes, without explicit revision coaching.",
+    "memory": "Neutral persistent storage and retrieval tools with discretionary use.",
+    "matched": "Compare to the same available information without persistent memory.",
+    "strategy": "Compare to hard-coded revision strategies.",
+    "prompt": "Compare to explicit cognitive prompt instructions.",
+    "revision": "Measure adaptive revision, including false revisions and delay to adoption."
+  },
+  "sources": [
+    {
+      "id": "S02",
+      "title": "STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.06527v1",
+      "access": "primary",
+      "finding": "Retrieving evidence need not change behaviour. The CUPMem prototype improves overall resolution",
+      "comparisons": {
+        "task": {
+          "relation": "different",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Implicit conflicts in constructed dialogues have an adjudicated state."
+        },
+        "memory": {
+          "relation": "different",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "CUPMem uses typed evidence and write-time status."
+        },
+        "matched": {
+          "relation": "different",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Full dialogue and retrieved state differ in exposure."
+        },
+        "strategy": {
+          "relation": "same",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "The prototype supplies a schema-driven revision comparator."
+        },
+        "prompt": {
+          "relation": "same",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Adjudication instructions are a precedent for coaching, although there is no paired neutral intervention."
+        },
+        "revision": {
+          "relation": "different",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "The downstream probes score use of new facts, not false-alarm and delay curves."
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "AdaExploreBench: Benchmarking LLM Agents for Proactive Exploration and Test-time Adaptation in Evolving Environments",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.25950v1",
+      "access": "primary",
+      "finding": "Removing drift or supplying evidence helps on average. Reversals challenge recognition",
+      "comparisons": {
+        "task": {
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "The prompt identifies rule families and eligible change windows."
+        },
+        "memory": {
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "An episode history supports probes."
+        },
+        "matched": {
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "Probe access changes which labels are seen."
+        },
+        "strategy": {
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "Oracle evidence intervenes on information."
+        },
+        "prompt": {
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "The default already hints at change without isolating the effect of coaching."
+        },
+        "revision": {
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "The focus is exploration and recognition after changes."
+        }
+      }
+    },
+    {
+      "id": "S26",
+      "title": "PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.04003v1",
+      "access": "primary",
+      "finding": "Benefits varied across capabilities. Aggregate gains can conceal weak evidence of the intended process",
+      "comparisons": {
+        "task": {
+          "relation": "unknown",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Native framework instructions vary. Neutrality remains unknown."
+        },
+        "memory": {
+          "relation": "different",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Framework-specific retention spans profiles, history and skills."
+        },
+        "matched": {
+          "relation": "different",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Off blocks access to earlier state."
+        },
+        "strategy": {
+          "relation": "different",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "The framework intervention bundles several components."
+        },
+        "prompt": {
+          "relation": "same",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Hermes+ includes explicit intervention instructions alongside other changes."
+        },
+        "revision": {
+          "relation": "different",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Task reuse differs from prospective revision latency."
+        }
+      }
+    },
+    {
+      "id": "S64",
+      "title": "ScrambleToolBench: Agents Search Exhaustively Even When Their Own Map Points to the Next Step",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.02358v1",
+      "access": "primary",
+      "finding": "External state reduced some repeated discovery costs but agents often failed to exploit structural information after remapping",
+      "comparisons": {
+        "task": {
+          "relation": "different",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "A timeout is an identifiable signal, unlike an indistinguishable first error."
+        },
+        "memory": {
+          "relation": "different",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Two structured stores enter each prompt automatically."
+        },
+        "matched": {
+          "relation": "different",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "The store supplies extra context."
+        },
+        "strategy": {
+          "relation": "different",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Storage scaffolding need not implement a selective revision rule."
+        },
+        "prompt": {
+          "relation": "unknown",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "A matched cognitive instruction contrast was not established."
+        },
+        "revision": {
+          "relation": "different",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Discovery cost and map use are different endpoints."
+        }
+      }
+    },
+    {
+      "id": "S71",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.10884v1",
+      "access": "primary",
+      "finding": "External memory reduced some exploration costs without consistent success gains",
+      "comparisons": {
+        "task": {
+          "relation": "different",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "A dedicated memory procedure is described."
+        },
+        "memory": {
+          "relation": "different",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "File handling is discretionary but sustained by explicit updating guidance."
+        },
+        "matched": {
+          "relation": "different",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "Clean sessions withhold prior evidence."
+        },
+        "strategy": {
+          "relation": "different",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "The comparison varies infrastructure."
+        },
+        "prompt": {
+          "relation": "same",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "File-store guidance directly addresses stale information."
+        },
+        "revision": {
+          "relation": "different",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "Transfer cost and task success can miss selective revision."
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-27",
+      "index": "BR-003A primary PDFs",
+      "query": "Targeted check of STALE, AdaExploreBench, PAST-Bench, ScrambleToolBench, DejaVuBench",
+      "records": [
+        "S02",
+        "S09",
+        "S26",
+        "S64",
+        "S71"
+      ],
+      "status": "complete",
+      "limits": "Subset selected to challenge novelty. See BR-003A search log and independent source-audit.json."
+    }
+  ],
+  "gaps": [
+    "This purposive set cannot rule out all earlier combinations. Hidden system prompts, training exposure and unpublished controls remain incompletely observable."
+  ],
+  "challenges": [
+    {
+      "source": "S26",
+      "facet": "matched",
+      "objection": "Is on/off persistence already the matched comparison?",
+      "resolution": {
+        "source": "S26",
+        "relation": "different",
+        "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+        "reason": "Off blocks access to earlier state."
+      }
+    },
+    {
+      "source": "S71",
+      "facet": "memory",
+      "objection": "Does file discretion isolate spontaneous revision?",
+      "resolution": {
+        "source": "S71",
+        "relation": "different",
+        "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+        "reason": "File handling is discretionary but sustained by explicit updating guidance."
+      }
+    },
+    {
+      "source": "S64",
+      "facet": "task",
+      "objection": "Does combining failures with drift already settle this question?",
+      "resolution": {
+        "source": "S64",
+        "relation": "different",
+        "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+        "reason": "A timeout is an identifiable signal, unlike an indistinguishable first error."
+      }
+    }
+  ],
+  "study": {
+    "hypothesis": "Without revision coaching, discretionary persistence improves discrimination of rule changes from local exceptions over matched information alone.",
+    "method": "Generic tasks with optional neutral persistent reads and writes. Compare matched information without persistence, hard-coded strategies and explicit cognitive instructions.",
+    "dataset": "Pending task streams with exceptions, changes and reversals. No observations collected.",
+    "model": "Agent model undecided. Include a fixed revision policy as a baseline.",
+    "assumptions": "Equalize available evidence and task budgets. Check actual tool use and information exposure.",
+    "evaluation": "Compare false revisions and adoption delay jointly by independent stream. Check performance after reversals.",
+    "contribution": "Investigate whether revision is spontaneous under neutral tools and distinguish it from coached or scripted behavior.",
+    "terms": [
+      "belief revision agent memory",
+      "implicit memory conflicts",
+      "cross-task interference",
+      "change point learning exceptions",
+      "stateful software testing regression",
+      "memory ablation matched context"
+    ],
+    "comparisons": {
+      "S02": {
+        "question": {
+          "summary": "Will implicit changes govern action?",
+          "relation": "unknown",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Implicit policy probes resemble spontaneous expression. Typed slots and propagation in the prototype supply structure."
+        },
+        "method": {
+          "summary": "Fixed store at probe, CUPMem adjudicates on write",
+          "relation": "different",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Generic downstream probes differ from programmed state tracking"
+        },
+        "dataset": {
+          "summary": "STALE dialogues",
+          "relation": "different",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Implicit conflict with a scored current state"
+        },
+        "model": {
+          "summary": "Long-context LLMs and memory frameworks",
+          "relation": "unknown",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Future model choice remains open."
+        },
+        "assumptions": {
+          "summary": "Later events invalidate prior states without explicit negation",
+          "relation": "unknown",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Probes reuse constructed histories. The abstract's strongest model statement excludes the prototype"
+        },
+        "evaluation": {
+          "summary": "State accuracy, premise resistance and policy adaptation",
+          "relation": "different",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "The downstream probes score use of new facts, not false-alarm and delay curves."
+        },
+        "findings": {
+          "summary": "Retrieving evidence need not change behaviour. The CUPMem prototype improves overall resolution",
+          "relation": "unknown",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "No RQ11 data collected."
+        },
+        "contribution": {
+          "summary": "Implicit policy probes resemble spontaneous expression. Typed slots and propagation in the prototype supply structure.",
+          "relation": "unknown",
+          "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+          "reason": "Separate recall from use"
+        }
+      },
+      "S09": {
+        "question": {
+          "summary": "Can an agent re-explore after unannounced drift?",
+          "relation": "unknown",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "A strong counterexample for hidden-event adaptation. Fig. 16 explicitly scaffolds inference and re-probing."
+        },
+        "method": {
+          "summary": "Agent selects probes and actions",
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "System describes change possibility and suggests probe strategy"
+        },
+        "dataset": {
+          "summary": "AdaExploreBench rule tasks",
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "Event hidden, timing window and families disclosed"
+        },
+        "model": {
+          "summary": "Frontier LLMs",
+          "relation": "unknown",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "Future model choice remains open."
+        },
+        "assumptions": {
+          "summary": "Probe feedback reveals a rule that can change between batches",
+          "relation": "unknown",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "Action-dependent evidence and structural hints"
+        },
+        "evaluation": {
+          "summary": "Calibrated accuracy, change recognition and probe use",
+          "relation": "different",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "The focus is exploration and recognition after changes."
+        },
+        "findings": {
+          "summary": "Removing drift or supplying evidence helps on average. Reversals challenge recognition",
+          "relation": "unknown",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "No RQ11 data collected."
+        },
+        "contribution": {
+          "summary": "A strong counterexample for hidden-event adaptation. Fig. 16 explicitly scaffolds inference and re-probing.",
+          "relation": "unknown",
+          "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+          "reason": "Match feedback before crediting search"
+        }
+      },
+      "S26": {
+        "question": {
+          "summary": "Does experience improve later task performance?",
+          "relation": "unknown",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Direct challenge to a generic memory gain claim. State availability differs, so this is not the matched D estimand."
+        },
+        "method": {
+          "summary": "Native actions or targeted Hermes+ interventions",
+          "relation": "different",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Agent choices inside framework policies"
+        },
+        "dataset": {
+          "summary": "PAST-Bench fresh-session sequences",
+          "relation": "different",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Task-dependent clues in a fixed agent runtime"
+        },
+        "model": {
+          "summary": "Personal agent frameworks",
+          "relation": "unknown",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Future model choice remains open."
+        },
+        "assumptions": {
+          "summary": "Rules, skills and information may be reused or updated",
+          "relation": "unknown",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Persistence-off removes access to prior state. Interventions can direct consultation"
+        },
+        "evaluation": {
+          "summary": "Family-balanced gain and save/retrieve/update pathway evidence",
+          "relation": "different",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Task reuse differs from prospective revision latency."
+        },
+        "findings": {
+          "summary": "Benefits varied across capabilities. Aggregate gains can conceal weak evidence of the intended process",
+          "relation": "unknown",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "No RQ11 data collected."
+        },
+        "contribution": {
+          "summary": "Direct challenge to a generic memory gain claim. State availability differs, so this is not the matched D estimand.",
+          "relation": "unknown",
+          "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+          "reason": "Strongest prior persistence contrast for pathway tracking"
+        }
+      },
+      "S64": {
+        "question": {
+          "summary": "Can agents retain and revise mappings amid transient failures?",
+          "relation": "unknown",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Challenges broad novelty decisively. Adjudication is not isolated from the explicit state schema, injection and distinguishable feedback."
+        },
+        "method": {
+          "summary": "Optional edits to recipes and tool hypotheses, state reinjected every step",
+          "relation": "different",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Agent edits, framework supplies schema including confidence"
+        },
+        "dataset": {
+          "summary": "ScrambleToolBench sequential discovery tasks",
+          "relation": "different",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Function names hidden, timeout feedback observable"
+        },
+        "model": {
+          "summary": "Tool-using language models",
+          "relation": "unknown",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Future model choice remains open."
+        },
+        "assumptions": {
+          "summary": "Failures produce timeouts and mappings can change between tasks",
+          "relation": "unknown",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "A timeout message can distinguish failures from mapping errors. Injected content and scope differ"
+        },
+        "evaluation": {
+          "summary": "Completion, stale calls, retries and use of structural information",
+          "relation": "different",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Discovery cost and map use are different endpoints."
+        },
+        "findings": {
+          "summary": "External state reduced some repeated discovery costs but agents often failed to exploit structural information after remapping",
+          "relation": "unknown",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "No RQ11 data collected."
+        },
+        "contribution": {
+          "summary": "Challenges broad novelty decisively. Adjudication is not isolated from the explicit state schema, injection and distinguishable feedback.",
+          "relation": "unknown",
+          "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+          "reason": "Closest direct joint test of temporary failures and persistent changes"
+        }
+      },
+      "S71": {
+        "question": {
+          "summary": "Can agents transfer lessons under policy changes?",
+          "relation": "unknown",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "Changing policies plus files come close. App. A.2 explicitly teaches handling stale and temporary state."
+        },
+        "method": {
+          "summary": "Agent edits files, harness compacts history",
+          "relation": "different",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "System guidance prescribes rechecking, correction and state separation"
+        },
+        "dataset": {
+          "summary": "DejaVuBench including PolicyDesk and APIArch",
+          "relation": "different",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "Agents infer rules through API outcomes"
+        },
+        "model": {
+          "summary": "LLM agents across long streams",
+          "relation": "unknown",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "Future model choice remains open."
+        },
+        "assumptions": {
+          "summary": "Hidden procedures, policy changes and irrelevant tasks",
+          "relation": "unknown",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "Guided memory and endogenous observations confound attribution to spontaneous revision"
+        },
+        "evaluation": {
+          "summary": "Pass rates, token use and variability across seeds",
+          "relation": "different",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "Transfer cost and task success can miss selective revision."
+        },
+        "findings": {
+          "summary": "External memory reduced some exploration costs without consistent success gains",
+          "relation": "unknown",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "No RQ11 data collected."
+        },
+        "contribution": {
+          "summary": "Changing policies plus files come close. App. A.2 explicitly teaches handling stale and temporary state.",
+          "relation": "unknown",
+          "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+          "reason": "Closest long-stream ecological comparison"
+        }
+      }
+    },
+    "claims": {
+      "emergence": {
+        "statement": "Without revision coaching, discretionary persistence improves discrimination of rule changes from local exceptions over matched information alone.",
+        "evidence": []
+      },
+      "broad": {
+        "statement": "Testing stale memory or shifts would itself be new.",
+        "evidence": [
+          {
+            "source": "S02",
+            "locator": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+            "reason": "Implicit changes already inform action probes.",
+            "stance": "contradicts"
+          },
+          {
+            "source": "S71",
+            "locator": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+            "reason": "Policy changes occur across long workflows.",
+            "stance": "contradicts"
+          },
+          {
+            "source": "S64",
+            "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+            "reason": "Drift and transient failures already coexist.",
+            "stance": "contradicts"
+          }
+        ]
+      },
+      "control": {
+        "statement": "Equal available evidence is a consequential design distinction.",
+        "evidence": [
+          {
+            "source": "S26",
+            "locator": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+            "reason": "Off blocks access to earlier state.",
+            "stance": "supports"
+          },
+          {
+            "source": "S64",
+            "locator": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+            "reason": "Two structured stores enter each prompt automatically.",
+            "stance": "supports"
+          }
+        ]
+      }
+    },
+    "rubric": {
+      "Interesting": {
+        "judgment": "supported",
+        "reason": "Related studies already ask when a prior rule goes stale.",
+        "claims": [
+          "broad"
+        ]
+      },
+      "Novel": {
+        "judgment": "challenged",
+        "reason": "Shifts, faults and editable files all have precedents.",
+        "claims": [
+          "broad"
+        ]
+      },
+      "Fruitful": {
+        "judgment": "supported",
+        "reason": "A null under matched information redirects attention to access.",
+        "claims": [
+          "control"
+        ]
+      },
+      "Useful": {
+        "judgment": "supported",
+        "reason": "Separating assistance can prevent crediting a prompt to the learner.",
+        "claims": [
+          "control"
+        ]
+      },
+      "Verifiable": {
+        "judgment": "mixed",
+        "reason": "Prompt templates can be checked, model training histories often remain unknown.",
+        "claims": [
+          "control"
+        ]
+      },
+      "Comparative advantage": {
+        "judgment": "mixed",
+        "reason": "A compact matched design reduces ambiguity. Existing benchmarks cover more realistic workflows.",
+        "claims": [
+          "control",
+          "broad"
+        ]
+      }
+    }
+  }
+}

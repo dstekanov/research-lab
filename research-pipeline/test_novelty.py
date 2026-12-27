@@ -349,3 +349,19 @@ class TestReview(unittest.TestCase):
                       {"NBF2019": {"method": {"relation": "same"}}}):
             with self.assertRaises(ValueError):
                 assess(dict(p, study=dict(p["study"], comparisons=cells)))
+
+
+class ReviewedRecords(unittest.TestCase):
+    def test_post_extraction_and_challenge(self):
+        from pathlib import Path
+        from novelty import assess, loads
+        from novelty.review import challenge
+        base = Path(__file__).resolve().parent / "novelty" / "reviewed"
+        paired, main, second = (loads((base / f"{name}.json").read_bytes())
+                                for name in ("BR-002", "BR-003A", "second"))
+        self.assertEqual(assess(paired)["decision"], "CANDIDATE_DELTA")
+        review = challenge(main, second)
+        for side in ("original", "second"):
+            self.assertEqual(review[side]["decision"], "BLOCKED")
+            self.assertTrue(review[side]["blockers"])
+        self.assertTrue(review["disagreements"])

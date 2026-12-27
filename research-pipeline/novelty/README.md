@@ -2,7 +2,26 @@
 
 Use a packet to compare a specific design against passages checked by reviewers. Search results are leads. The tool makes a scoped comparison and leaves scientific judgment, controller status and publication decisions to people.
 
-## Reproduce offline
+## Reviewed comparisons · 2026-12-27 UTC
+
+Use the early examples below to exercise missing evidence. The following commands replay later reviews of the actual questions. The source of truth for the scientific conclusions remains each study's plan, evidence and referee ruling. BLOCKED here means a novelty claim lacks support. It has no effect on an authorized study or its publication.
+
+| Study | Scope of the comparison | Result |
+|---|---|---|
+| [BR-001](examples/BR-001.json) | Same question, sample and interaction target | REPLICATION_ONLY |
+| [BR-002](reviewed/BR-002.json) | The paper already reports retained direction. Measuring the paired effect and matching random deletions extend the inspected comparison. | CANDIDATE_DELTA within the original study only |
+| [BR-003A](reviewed/BR-003A.json) | RQ11, neutral tools and equal information. The [independent challenge](reviewed/review.md) also identifies overlap and residual uncertainty. | BLOCKED for priority, possible methodological extension |
+
+```sh
+python3 -m novelty < novelty/examples/BR-001.json
+python3 -m novelty --format markdown < novelty/reviewed/BR-002.json
+python3 -m novelty --format html < novelty/reviewed/BR-003A.json
+python3 -m novelty --challenge novelty/reviewed/second.json < novelty/reviewed/BR-003A.json
+```
+
+The third command returns 1 with a complete report. The fourth compares the coordinator's readings of five papers with a fresh agent's independently searched packet. The agent received a stripped brief. It surfaced DejaVuBench and HABIT-Bench, which the team then inspected and added to the synthesis. Final sets consequently overlap. This is an adversarial review with shared follow-up, not two blinded final votes. Different source IDs and inclusion choices can generate comparison differences even when interpretations agree. The records preserve the unresolved questions. Live Crossref lookup and candidate search succeeded separately. Metadata does not verify a method.
+
+## Reproduce the early examples offline
 
 Run from `research-pipeline` with Python 3.11 and the standard library. Each command reads public inputs and writes to stdout only.
 
@@ -13,19 +32,19 @@ python3.11 -B -m novelty --format markdown < novelty/examples/BR-002.json
 python3.11 -B -m novelty --format html < novelty/examples/BR-003A.json
 ```
 
-Assessment and role views exit 0 for a scoped match or candidate difference, 1 for blocked or inconclusive, and 2 for invalid input. Discovery, brief and comparison commands exit 0 on successful processing. JSON includes the complete packet, rule version and SHA-256 of sorted compact ASCII-escaped JSON. Keep previous versions. All views echo supplied text. Use only reviewed public prose and metadata. Keep outputs and drafts private under `.local`. No privacy scanner is included.
+Assessment and role views exit 0 for a scoped match or candidate difference, 1 for blocked or inconclusive, and 2 for invalid input. Discovery, brief and comparison commands exit 0 on successful processing. JSON includes the complete packet, rule version and SHA-256 of sorted compact ASCII-escaped JSON. Keep previous versions. All views echo supplied text. Use only reviewed public prose and metadata. Keep unreviewed outputs and drafts private in the repository root’s ignored `.local` directory. No privacy scanner is included.
 
 | Packet | Expected result | Interpretation |
 | --- | --- | --- |
 | BR-001 | REPLICATION_ONLY | Replays the documented [primary review](../../research/adaptive-learning/experiments/br-001/SCOUT.md) of [Figure 2F](https://elifesciences.org/articles/46975#fig2). Same data and target. Direction recovered with the [t discrepancy unresolved](../../research/adaptive-learning/experiments/br-001/SCIENCE.md). |
 | BR-002 | BLOCKED | [Branch 1](../../research/adaptive-learning/experiments/br-001/IDEAS.md) reports qualitative precedent in the [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC6716947/). Check methods, supplements and reanalyses for a paired estimate and placebo masks. The exploratory threshold is separate from the reproduction plan. |
-| BR-003A | BLOCKED | Highest-priority RQ11 is pending. Two leads from the earlier scout need title and methods verification. Check matched information, neutral tools, hard-coded strategies and explicit prompts separately. Outcomes and model choice remain open. |
+| BR-003A | BLOCKED | At intake RQ11 was pending. Two leads from the earlier scout need title and methods verification. Check matched information, neutral tools, hard-coded strategies and explicit prompts separately. Outcomes and model choice remain open. |
 
 ## Find and group candidates
 
 ```sh
 python3.11 -B -m novelty --queries < novelty/examples/BR-003A.json
-python3.11 -B -m novelty --catalog novelty/.local/catalog.json < novelty/examples/BR-003A.json
+python3.11 -B -m novelty --catalog ../.local/catalog.json < novelty/examples/BR-003A.json
 ```
 
 Supply a JSON array for the second command. Each row requires a unique `id`, `title` and public HTTPS `url` without query parameters. Optional fields are `year`, `keywords` (text), `dois` (bare identifiers for confirmed versions) and `family` (reviewer-assigned work ID). Use stable IDs across searches. Copy only reviewed metadata into a packet.
@@ -56,7 +75,7 @@ Missing searches, unresolved gaps, inaccessible evidence, unlogged records, unkn
 ```sh
 python3.11 -B -m novelty --role scout < novelty/examples/BR-003A.json
 python3.11 -B -m novelty --brief < novelty/examples/BR-003A.json
-python3.11 -B -m novelty --challenge novelty/.local/second.json < novelty/examples/BR-003A.json
+python3.11 -B -m novelty --challenge ../.local/second.json < novelty/examples/BR-003A.json
 python3.11 -B -m novelty --role assess < novelty/examples/BR-003A.json
 python3.11 -B -m novelty --role strategy < novelty/examples/BR-003A.json
 ```
