@@ -1,0 +1,41 @@
+R1 / normal widths (comparison only)
+768 0.06 0.008487
+1152 0.1 0.011549
+1408 0.1 0.010447
+5632 0.15 0.007835
+7168 0.15 0.006945
+R1 / absolute gap in independent MC standard errors, 20k draws each
+0.98925 0.9908 1.56
+0.9263 0.92235 1.494
+0.3371 0.33585 0.265
+0.22355 0.2234 0.036
+R1 / expected missing, P(no missing), P(>=5), positive lower and upper if monotone tail
+3.84 0.021411114391416207 0.33990709613193704 0.22512341660118837 0.23012005091432786
+R1 / pilot 95% exact one-sided upper for zero events, minimum n for upper<.02
+0.0893681989862648 149
+R1 / costs from rounded millions, max rounding uncertainty
+[6.5475, 195.9975, 453.165] 0.02625
+R1 / affordable complete families under linear unit assumptions
+25 204 18
+100 816 73
+250 2041 184
+500 4082 369
+R2 / implied gain on isolated branch
+0.235 0.0975
+R2 / noise reduction with same constant stored forecast on both branches
+outcome 0 expected improvement 0.0225
+outcome 1 expected improvement 0.0225
+R3 / rounded table inputs
+calibrated last given symmetric flip rate 0.20484375
+gap 0.027333999999999997
+four excess over full 0.01541 fraction recovered 0.436233
+one_bit excess over full 0.001349 fraction recovered 0.950648
+imbalance excess over full 0.000479 fraction recovered 0.982476
+minimum D for gain .03 0.20751 minimum D for .01 0.18751 gain among 75% for .03 0.04
+correction scenarios at adoption .75 with half and full interpolation
+[0.01537526, 0.02050035]
+H5 / rate, n for one, probability in 32, n for 100 at all usable, n at 25% usable, quoted n, implied probability at 25%
+0.001 2995 0.031509 116989 467980 467980 0.9500011
+0.01 299 0.27502 11691 46790 46790 0.9500035
+0.05 59 0.806289 2331 9351 9351 0.9500297
+0.1 29 0.965663 1161 4671 4671 0.9500389
