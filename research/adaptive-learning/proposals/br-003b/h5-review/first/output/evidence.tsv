@@ -1,0 +1,16 @@
+record	retrieved_utc	url	sha256	bibliography_check
+Evo	2026-12-28T00:01:13Z	https://arxiv.org/pdf/2609.01526v3	700bb3806aab4754fd988d0811421891b92ccca73cdb730cd82eb32035d892a3	new
+Credit	2026-12-28T00:01:14Z	https://arxiv.org/pdf/2610.00314v1	f7771ea50ac7e8313e496d8fdc29dc746ab802b21d47bef9433fbdb56847cacb	new
+RPS	2026-12-28T00:01:14Z	https://arxiv.org/pdf/2508.06503v1	bf46c6a6c15c21699d15bd6572fb1f54f0bc1dbd7974e46f60ddde82a62c1f5e	new
+Notes	2026-12-28T00:01:14Z	https://arxiv.org/pdf/2610.25760v2	480731046432ad3a004d63239d1ee2b72d4b891f0fb4273e2d08f8d5196da423	new
+Drift	2026-12-28T00:01:14Z	https://arxiv.org/pdf/2611.25583v1	09e3efb2b83ab850de9cbcd6ce46e8518ee4633da732c3451d1609e628cf905c	new
+Number	2026-12-28T00:01:14Z	https://arxiv.org/pdf/2605.05851v2	03b88cf3cc58b7968fab65ce1e43d07dce0662026158f608cc9feaeb6653e9e2	new
+S25	2026-12-28T00:01:15Z	https://arxiv.org/pdf/2611.12412v2	78e62a4b25f0f1a677f72ef4a197f863fcb0a4b783d239edc0ebc0b015cf80c8	match
+S24	2026-12-28T00:01:15Z	https://arxiv.org/pdf/2509.21224v1	4c918894280208227fb4e9e4467f504056720b840fe0afde0a5ca840e5641441	match
+N02	2026-12-28T00:01:15Z	https://arxiv.org/pdf/2605.05583v2	83bfc18b8ac3dc5f5f8d68f549ea70660a2bbaaf47d38af3cd5d9736ecbd70f8	match
+World	2026-12-28T00:01:15Z	https://arxiv.org/pdf/2609.00455v2	e48a25febdfc390149586fc5e132d36ebddaca7ac7c8c1b013e4c5753252b4b3	new
+S67	2026-12-28T00:01:15Z	https://arxiv.org/pdf/2611.25214v2	855bdb59ad1e46de639b285c535d730d39387926c47ed32e39e2a3baad8b7df6	mismatch
+S25code	2026-12-28T00:01:15Z	https://raw.githubusercontent.com/GPT-Laboratory/emergent-echoes/paper-e1/src/lib/prompt-spec.ts	37b6583226394c7884a9dae7075b357e42e3d7f03b1dc770de1e31b7b0ab7a22	new
+NumberCode	2026-12-28T00:01:15Z	https://raw.githubusercontent.com/sakimarquis/number-game-hypothesis/a6779e783c0f50b947acc72e7e5f9b25363e7e9c/tasks/prompts.py	fbd08970c3f4db290ccc1bb5b71a5b9b5319a27228ae49d714657264d18594de	new
+RPScode	2026-12-28T00:01:15Z	https://raw.githubusercontent.com/erik-brockbank/hm_rps_public/77edd3a54741433e550a68bd5c9248086b05e676/model/README.md	c5647650c657cd2c100da0b6e77b3497ffbfd8bbd5364523fab7f3f6d6e1f163	new
+S67abstract	2026-12-28T00:01:59Z	https://arxiv.org/abs/2611.25214	adedeb5aef4d04a2cefe19fba8a1f651810f9cea2c8b65e858bdbaf229ec98b9	match

@@ -1,0 +1,482 @@
+{
+  "id": "H5-review",
+  "as_of": "2026-12-28",
+  "question": "Can agents voluntarily preserve incompatible accounts, revise them and change forecasts through their content?",
+  "proposal": "Contrast surviving incompatible forecasts per ambiguous versus matched clear opportunity in C. Separately track later evidence-sensitive reads and updates, then randomize alternative-specific ablation on equal-history copies.",
+  "facets": {
+    "access": "Generic task and uncoached voluntary persistent storage",
+    "pair": "Incompatible predictions before decisive evidence at a matched opportunity",
+    "revision": "Later access and evidence-sensitive revision",
+    "content": "Controlled causal effect of alternative content on first forecast with identical history"
+  },
+  "study": {
+    "hypothesis": "Can agents voluntarily preserve incompatible accounts, revise them and change forecasts through their content?",
+    "method": "Contrast surviving incompatible forecasts per ambiguous versus matched clear opportunity in C. Separately track later evidence-sensitive reads and updates, then randomize alternative-specific ablation on equal-history copies.",
+    "dataset": "Proposed independent families of short binary forecast histories.",
+    "model": "One dated revision pending qualification.",
+    "assumptions": "Same ordered evidence and clean sessions.",
+    "evaluation": "Paired rate difference, separate revision and randomized content contrasts.",
+    "contribution": "Jointly isolate inscription, revision and forecast reliance.",
+    "terms": [
+      "alternative explanations",
+      "agent memory",
+      "competing hypotheses",
+      "selective revision"
+    ],
+    "comparisons": {},
+    "claims": {},
+    "rubric": {}
+  },
+  "sources": [
+    {
+      "id": "Evo",
+      "title": "EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.01526v3",
+      "access": "primary",
+      "finding": "A persistent population makes advance predictions, selects a test for disagreement and revises hypotheses when predictions fail.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "pp. 3–4, §3.2 and p. 14 Listing B.1",
+          "reason": "A structured causal model population and a specific schema are part of the architecture."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "pp. 4 and 16, experiment selection",
+          "reason": "A strong positive precedent for competing forecasts before feedback. The agent preferentially selects disagreeing tests. No matched clear-opportunity contrast is specified in this protocol."
+        },
+        "revision": {
+          "relation": "same",
+          "locator": "pp. 4–5, 8 and 14, weight update and revision example",
+          "reason": "Prediction errors reweight prior models. Discrepancies drive edits checked against accumulated evidence and the revised population guides later rounds. This is designed reuse."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "p. 7 Table 4",
+          "reason": "Ablations alter representation, experiment selection or editing. They do not remove a single alternative at a frozen history and score the next forecast."
+        }
+      }
+    },
+    {
+      "id": "Credit",
+      "title": "Predictive Credit: Measuring What Scientific Explanations Add to Experimental Forecasts",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.00314v1",
+      "access": "primary",
+      "finding": "Forecasts for a fixed experiment receive its own explanation, a donor explanation or description alone. One illustrated pair contains opposite signs. The prospectively defined v5 credit result was inconclusive.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "pp. 4–5 §§3.2–3.3 and controlled v5, p. 7 Fig. 3",
+          "reason": "Ordinary proposals provide a useful unelicited comparison, but extraction or six-slot elicitation and delivery to a forecaster are implemented by the evaluation pipeline."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "p. 4 Fig. 2 and p. 22 focal example",
+          "reason": "Opposite signs come from separate seeds. Neither spontaneous coexistence within a store nor paired ambiguous and clear opportunities follow from the illustration."
+        },
+        "revision": {
+          "relation": "unknown",
+          "locator": "p. 5 controlled v5 and p. 4 §3.2",
+          "reason": "Follow-up predictions and repeated calls do not establish subsequent access and revision of the same stored pair."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "pp. 3–4 Eqs. 1 and 3, p. 23 Table 25",
+          "reason": "Direct precedent for changing explanation content while holding state and action fixed, including component crossovers. Donor cards and two-call comparisons differ from deleting one self-retained rival before a first forecast."
+        }
+      }
+    },
+    {
+      "id": "RPS",
+      "title": "Understanding Human Limits in Pattern Recognition: A Computational Model of Sequential Reasoning in Rock, Paper, Scissors",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2508.06503v1",
+      "access": "primary",
+      "finding": "Hypothetical Minds predicts an opponent’s move separately under high-ranked hypotheses and updates their scores against the revealed move.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "p. 15, Hypothesis Generation and Decision Reflection prompts",
+          "reason": "Templates ask for a structured strategy summary, supply previous hypotheses and request the next move conditional on a guess."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "p. 3 Fig. 1 and Hypothesis Evaluation, p. 4 Experiment 1",
+          "reason": "The top five are considered prospectively, but disagreement is not required and conditions vary strategy complexity instead of matching decision opportunities on ambiguity."
+        },
+        "revision": {
+          "relation": "same",
+          "locator": "p. 3 Hypothesis Evaluation, p. 15 generation prompt",
+          "reason": "Past candidates are reused, scored by future accuracy and presented for refinement. Access and updating are scaffolded."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "p. 4 No Hypothesis Evaluation, pp. 12 and 15",
+          "reason": "Candidate-conditioned predictions are especially close to the question. The system ablation changes scoring and prompting together. It does not isolate removing one stored alternative from an intact pair."
+        }
+      }
+    },
+    {
+      "id": "Notes",
+      "title": "Computation, Not Memory: Chain-of-Thought and State Tracking in LLM Agents",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.25760v2",
+      "access": "primary",
+      "finding": "Held-out histories support controlled manipulations of retained notes and current reasoning. A separate test changes whether an intervening event invalidates a note.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "pp. 2–4, Fig. 1 and Appendix A pp. 14–15",
+          "reason": "Retention depends on experimental conditions that carry prior reply content forward."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "pp. 5–6 Fig. 3, p. 8 Fig. 4",
+          "reason": "Alternative lock states occur in separate histories. Earlier notes concern the state of files rather than two rival predictions."
+        },
+        "revision": {
+          "relation": "different",
+          "locator": "§5 pp. 5–6, p. 28 Table 13",
+          "reason": "New events change the correct action. The test measures command sensitivity with retained notes rather than revision of the stored hypotheses."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "p. 8 Fig. 4, Appendix G pp. 23–24 Table 10",
+          "reason": "Fixed-history reasoning swaps and sentence ablations already test dependence on text. The endpoint is an immediate command or state readout, and edits target categories of text. Some variants were chosen after initial results."
+        }
+      }
+    },
+    {
+      "id": "Drift",
+      "title": "DriftGuard: Online Memory-Drift Detection via Causal Attribution for LLM Agents",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.25583v1",
+      "access": "primary",
+      "finding": "Branches from the same pre-action state with one retrieved memory neutralized. The first executable decision and later outcomes are evaluated.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "pp. 4–5 Fig. 2 and §4.1",
+          "reason": "Attribution starts from a supplied retrieved set and a designated item for rewriting. It does not test voluntary formation."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "p. 5 Eqs. 1–3",
+          "reason": "Original and neutralized memories occupy separate branches. The selection target is suspected harmful content."
+        },
+        "revision": {
+          "relation": "different",
+          "locator": "p. 22 Prompt B.3.2",
+          "reason": "A designated rewriter neutralizes the memory as an intervention. This differs from observed revision following later discriminating evidence."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "pp. 5–6 Eqs. 1–4, Appendix A.2 referenced on p. 5",
+          "reason": "Very close causal design with fixed history, environment, seed and one-item intervention. It scores a tool decision after neutralization, not a forecast after removing one of several competing predictions."
+        }
+      }
+    },
+    {
+      "id": "Number",
+      "title": "Language models lack systematicity in generating and updating hypotheses",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.05851v2",
+      "access": "primary",
+      "finding": "An elicited list of concepts, ratings of supplied candidates and direct predictions of number membership probe different aspects of induction.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "p. 4 Fig. 1, tasks/prompts.py lines 81–101",
+          "reason": "The generation task explicitly asks for ten candidate concepts with confidence. Evaluation supplies a list."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "pp. 4–5 Figs. 1–2",
+          "reason": "Varying the number of examples tests how evidence changes hypotheses. The model answers separate queries and the candidates need not disagree on a prespecified binary target."
+        },
+        "revision": {
+          "relation": "unknown",
+          "locator": "p. 4 Fig. 1 and p. 6 Fig. 3 discussion",
+          "reason": "Trajectories across example counts alone do not demonstrate reads of a previously written pair."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "pp. 8–9 Fig. 6 and prompt conditions",
+          "reason": "Showing the candidate list or changing the assumed sampling process does not selectively ablate a retained rival."
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "title": "Unprompted coordination through shared memory in LLM agents: a locked two-implementation replication and extension",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.12412v2",
+      "access": "primary",
+      "finding": "Optional storage under an ordinary assignment is a precedent. Removing a generic instruction to check the workspace again sharply altered later access even though it did not identify other agents.",
+      "comparisons": {
+        "access": {
+          "relation": "same",
+          "locator": "pp. 3–5 Figs. 1–2, pp. 9–12 no-recheck contrast",
+          "reason": "The no-recheck variant allows ordinary task solvers to decide whether to write. Some still wrote. This narrow access match does not cover the prompted recheck arm."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "pp. 3–4 Figs. 1–2",
+          "reason": "Complementary arithmetic inputs can jointly determine one answer. They are not incompatible prospective claims."
+        },
+        "revision": {
+          "relation": "different",
+          "locator": "pp. 9–11 and Table 7",
+          "reason": "The measure concerns finding another worker’s value and completing the assignment, not revising one’s previous accounts."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "pp. 9–12 §7",
+          "reason": "The manipulations concern store sharing and instruction wording, and do not vary a rival forecast at fixed history."
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "title": "What Do LLM Agents Do When Left Alone? Evidence of Spontaneous Meta-Cognitive Patterns",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2509.21224v1",
+      "access": "primary",
+      "finding": "Gemini-B initiates a self-prediction, checks its self-model instead of sending the expected message and later changes the granularity of its prediction.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "p. 4 Box 1 and pp. 6–7 Gemini-B",
+          "reason": "The task-free setting invites self-directed exploration, explicitly designates cycle endings as notes and announces persistent memory. The forecast itself appears agent-initiated."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "p. 7 cycles 8–10",
+          "reason": "One predicted action conflicts with a subsequent observation. The revised category is proposed later."
+        },
+        "revision": {
+          "relation": "unknown",
+          "locator": "pp. 6–7 Gemini-B",
+          "reason": "Self-model access and a revision in forecast granularity are described. It is unclear whether a durable prediction entry itself was retrieved and edited."
+        },
+        "content": {
+          "relation": "unknown",
+          "locator": "p. 7 Gemini-B",
+          "reason": "The narrative does not supply an intervention on the self-model for the same decision history."
+        }
+      }
+    },
+    {
+      "id": "N02",
+      "title": "Belief Memory: Agent Memory Under Partial Observability",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.05583v2",
+      "access": "primary",
+      "finding": "BeliefMem retains multiple conclusions and updates them on evidence. The authors contrast keeping the top conclusion alone with preserving alternatives but hiding their probabilities.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "pp. 5–6 Fig. 2 and Eqs. 8–9, p. 18 Fig. 6",
+          "reason": "Attribute extraction is specified and candidate probabilities are maintained by prescribed operations."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "p. 6 before Eq. 8 and p. 15 Appendix C.2",
+          "reason": "Multiple candidates have separate support values and need not be mutually exclusive. The ablation is not a matched pre-resolution opportunity count."
+        },
+        "revision": {
+          "relation": "same",
+          "locator": "pp. 5–6 Fig. 2 and Merge after Eq. 9",
+          "reason": "New evidence changes stored support and can demote a competitor. The updated distribution is available through top-ranked retrieval. This is prescribed system behavior."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "pp. 15–16 Appendix C.2, Tables 5–6",
+          "reason": "Collapsing to one retrievable candidate is close to removing alternatives, but it changes the memory mechanism across tasks. Outcomes are task success and question-answer scores."
+        }
+      }
+    },
+    {
+      "id": "World",
+      "title": "Towards a Belief-Based World Model for LLM Agents",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.00455v2",
+      "access": "primary",
+      "finding": "A belief query for an unobserved object is compared with access to deterministic memory alone.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "p. 5 and p. 17 in-context examples",
+          "reason": "The belief model is hand-specified. An example demonstrates asking about the target’s location, which indirectly prompts use."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "pp. 5–6 environment implementations",
+          "reason": "Possible object locations constitute alternatives. The design compares agents on tasks rather than pre-resolution opposing forecasts under matched evidence."
+        },
+        "revision": {
+          "relation": "same",
+          "locator": "pp. 4–6 Fig. 2 and world-model implementation",
+          "reason": "Belief updates follow observations, and a query reads out the updated belief. This is an architectural mechanism, not evidence of voluntary note editing."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "p. 8 Fig. 4, Memory-only ablation",
+          "reason": "Ablation removes uncertainty about hidden locations while retaining observed facts. It evaluates reward over the interaction budget."
+        }
+      }
+    },
+    {
+      "id": "S67",
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.25214v2",
+      "access": "primary",
+      "finding": "EPICOMPASS maintains explicit hypotheses, updates their relative weights against evidence and supplies structured feedback. The supplied bibliography digest matches the unversioned abstract HTML. I independently inspected the v2 PDF.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "Appendix D pp. 16–17",
+          "reason": "A policy model selects hypotheses and formats feedback under a schema explicitly naming hypotheses and conflicts."
+        },
+        "pair": {
+          "relation": "different",
+          "locator": "p. 5 §3 and p. 16 Appendix D.1",
+          "reason": "Four candidate proposals are sampled per selection step. One is chosen. Retained hypotheses need not make incompatible forecasts at matched opportunities."
+        },
+        "revision": {
+          "relation": "same",
+          "locator": "p. 4 Fig. 2 and pp. 16–17 belief update and feedback prompts",
+          "reason": "After new evidence, an explicit prompt reassesses active hypotheses by errors and consistency, and the agent receives the summary."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "p. 8 Table 4 and p. 13 Appendix B",
+          "reason": "Cumulative component removal changes the framework. Metrics evaluate final submitted hypotheses rather than a single content intervention on the next forecast."
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "query": "LLM agents \"competing hypotheses\" persistent memory active experiments hidden rules discovery multiple hypotheses revision benchmark | language agents \"multiple hypotheses\" memory hypothesis tracking belief revision scientific discovery exploration notebook prediction persistent notes | LLM agents scratchpad ablation counterfactual memory belief revision competing world models forecasting",
+      "status": "limited",
+      "records": [
+        "RPS",
+        "World"
+      ],
+      "limits": "Mixed results across world models and cognition. The rock-paper-scissors lead was resolved to its original paper in follow-up. An initial display parsing error required repeating this search."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "query": "\"multiple hypotheses\" \"LLM\" \"information gain\" hidden rule natural language hypotheses Bayesian discovery game | \"competing hypotheses\" \"LLM agents\" \"memory\" diagnostics persistent hypotheses updating explanatory | \"hypotheses\" \"notes\" LLM agent \"spontaneously\" hidden rules competing hypotheses notes agents scratchpad",
+      "status": "limited",
+      "records": [],
+      "limits": "Indirect candidates, including external overviews and papers outside the target. No qualifying source added from this batch."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "arXiv full-text literature search",
+      "query": "LLM agents maintained competing hypotheses predictions history beliefs strategy counterfactual memory note-taking | spontaneously maintain multiple hypotheses LLM scientific discovery experiments memory scratchpad",
+      "status": "limited",
+      "records": [],
+      "limits": "Screened CausalEvolve and BayesEvolve. Explicit causal factors or numerical posterior optimization were less directly relevant than persistent rival predictions."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "query": "Cross hypothesis minds llm theory mind rock paper scissors github prompt competing hypotheses predict opponent | \"hidden rule\" language hypotheses Bayesian active learning LLM game agent rule discovery paper",
+      "status": "limited",
+      "records": [
+        "RPS"
+      ],
+      "limits": "Also screened the Wason prompts of Failing to Falsify, arXiv 2604.02485, Appendix B and C.1. The exact output protocol targets tests and announcements. Private reasoning traces are stripped."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "query": "\"hypothesis generation and updating\" language models Bayesian Number Game LLM arxiv | \"alternative hypotheses\" \"spontaneous\" LLM confirmation bias latent rules forecasting without explicit prompts scratchpad test",
+      "status": "limited",
+      "records": [
+        "Number"
+      ],
+      "limits": "Tracked the Number Game through its repository. An indexed search title differs from the title printed on the v2 PDF and its inspected arXiv landing page. The record uses the PDF title."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "query": "\"counterfactual\" \"memory\" LLM agents \"same history\" memory causal intervention matched performance interventions swapping memory active forecasts notes | \"memory\" agents \"unprompted\" persistent note taking scratchpad hypothesis files LLM game agents experiments",
+      "status": "limited",
+      "records": [
+        "S24",
+        "S25"
+      ],
+      "limits": "The strongest hits duplicated supplied records. This is not an independent replication of their findings."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "arXiv full-text literature search",
+      "query": "agent memory interventions same state matched paired counterfactual next action causal effect memory read replay controlled ablation memory histories | Forecasting when memory influences decisions agent memory poisoning editing alternate beliefs counterfactuals paired replay trajectory memory content",
+      "status": "limited",
+      "records": [
+        "Notes",
+        "Drift"
+      ],
+      "limits": "Targeted methodological precursors. Restricted to reported interventions and attribution methodology. Did not assess systems experimentally."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "query": "\"hypotheses\" \"notebook\" LLM agent benchmark scientific discovery agent optional notes real benchmark unknown rules sandbox experiments | \"hypotheses\" \"scratchpad\" LLM \"spontaneously\" alternative hypothesis reasoning ambiguous evidence belief revision benchmark",
+      "status": "limited",
+      "records": [],
+      "limits": "The science sandbox item arXiv 2608.30165, p. 5, requires notebook entries. No uncoached example retained."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "arXiv full-text literature search",
+      "query": "\"alternative hypotheses\" \"spontaneously\" large language models considered alternatives confirmatory bias generation updates inference | LLM interactive forecasting binary outcomes change point belief note taking counterfactual forecasting competing hypotheses task",
+      "status": "limited",
+      "records": [
+        "Credit"
+      ],
+      "limits": "The original paper was checked after title screening. Related forecasting benchmarks were not exhaustively audited."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Public web search",
+      "query": "\"Predictive Credit\" \"What Scientific Explanations\" Ning github code cards | \"EvoSCM\" agents intervention forecasting hypothesis memory prompt Github | \"Understanding Human Limits in Pattern Recognition\" rock paper scissors cross code github CCN 2025 paper",
+      "status": "limited",
+      "records": [
+        "Evo",
+        "Credit",
+        "RPS"
+      ],
+      "limits": "Backward search from Predictive Credit §2 and follow-up on model code. Original PDFs checked. No complete implementation verification for these three sources."
+    },
+    {
+      "date": "2026-12-27",
+      "index": "Supplied bibliography.json",
+      "query": "Title screen across 84 records for spontaneous note use, competing hypotheses, updating and matched interventions",
+      "status": "limited",
+      "records": [
+        "S24",
+        "S25",
+        "N02",
+        "S67"
+      ],
+      "limits": "Followed selected primary PDFs. S67 lists an abstract hash, verified on the unversioned abstract page. Its PDF is separately hashed."
+    }
+  ],
+  "gaps": [
+    "I found previous work on eliciting rival predictions, revising stored models and measuring the effect of text on forecasts. I could not verify their conjunction under uncoached storage and matched opportunities in one earlier study.",
+    "The strongest threats depend on how narrowly the proposed contrasts are defined. Removing the matched-opportunity requirement would make EvoSCM a very close precedent for competing predictions. Allowing externally supplied cards would bring Predictive Credit close to the content test.",
+    "The search was bounded to English queries and accessible sources. Unindexed results, omitted code, alternative versions and unpublished traces could change the comparison."
+  ],
+  "challenges": []
+}
