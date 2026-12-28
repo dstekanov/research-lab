@@ -1,8 +1,8 @@
 # Current priorities
 
-## Owner decision · 2026-12-27 UTC
+## Owner decision · 2026-12-28 UTC
 
-Decide whether to seek independent scientific and statistical review of [BR-003B candidate v2](../proposals/br-003b/README.md). [Cost and precision explorer](../proposals/br-003b/report.html) · [Review packets](../proposals/br-003b/REVIEW/README.md). External compute allowance is zero. No experiment, pilot or branch decision has been approved. The [review](../experiments/br-003a/LITERATURE-REVIEW.md) gives RQ11 first priority. Can an agent that receives a task and neutral memory tools selectively revise knowledge through experience?
+Decide whether to continue [design work only](../proposals/br-003b/v3/README.md) on the narrowly defined availability effect. Four separate Codex contexts reviewed the earlier design or challenged H5 priority. The revised draft has no independent final review. No pilot, spending, publication, experiment or branch decision. [Latest session](../sessions/2026-12-28.md) · [Original v2](../proposals/br-003b/README.md). The [review](../experiments/br-003a/LITERATURE-REVIEW.md) gives RQ11 first priority. Can an agent that receives a task and neutral memory tools selectively revise knowledge through experience?
 
 The [proposed comparison](../experiments/br-003a/PROPOSED-BENCHMARK.md) asks what optional persistent notes add over identical ordered evidence. A precise lack of useful advantage, a benefit explained by advice or extra access, or costly changes on stable cases would argue against expansion. An imprecise result leaves the question open.
 
@@ -20,3 +20,10 @@ The [original alternatives](../experiments/br-003a/HYPOTHESES.md) remain availab
 * **H4** · Does old-rule probability persist specifically after genuine change? Keep as a diagnostic. Separate the effect of removing one old entry from wiping the store.
 * **H5** · Do competing accounts survive voluntary writes more often under ambiguity? Defer to a separate annotation study if reliability and event frequency permit.
 * **H6** · Does changing one mapping affect unrelated forecasts differently with persistent notes? Keep a paired diagnostic, including the possibility of protection.
+
+
+## Findings to carry forward · 2026-12-28 UTC
+
+* [Short summaries](../proposals/br-003b/v3/R3/COMPARISON.md) nearly saturate the known-law benchmark. Distinguish earlier evidence for calibration from choosing the more likely bit.
+* [Persistent-path harm](../proposals/br-003b/v3/R2/COMPARISON.md) can hide under mean gain. Check branch losses and state-dependent key returns before interpreting an improvement.
+* [Alternative-content intervention](../proposals/br-003b/h5-review/NOVELTY.md) remains an unapproved methods question. Prior work and rare-event costs constrain it.

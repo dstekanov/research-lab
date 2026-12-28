@@ -134,11 +134,11 @@
       "outcome": "UNTESTED",
       "review": "PENDING",
       "decision": "AWAITING OWNER",
-      "summary": "A local candidate compares optional notes with the same ordered observations and protects unchanged cases. Only planning arithmetic is available. See the area index for the protocol and review packets.",
+      "summary": "The local design review found that average benefit could conceal harm after lasting change. A revised proposal protects that path. Only planning calculations exist. See the area index for both reports.",
       "open": [
         "What advantage, if any, remains after matching the information budget?"
       ],
-      "next": "Decide whether to seek independent review of the proposal. No pilot, spending or model run is approved.",
+      "next": "Decide whether to continue revising the availability comparison. No pilot, spending or model run is approved.",
       "depends": [
         "BR-001"
       ],
