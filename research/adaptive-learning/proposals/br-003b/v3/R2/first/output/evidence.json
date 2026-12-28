@@ -1,0 +1,246 @@
+{
+  "checked_utc": "2026-12-27T23:56:45Z",
+  "scope": "First five entries are the assigned papers with submission histories checked. Additional checks are narrow. Null version dates mean submission history was not audited separately. PDF bytes independently matched supplied SHA-256. Public source snapshots read as text, with line numbers starting at 1. No execution, no raw files retained. Snapshots cannot prove the code used in a study. Code aliases in the input bibliography did not include full paths or version pins.",
+  "entries": [
+    {
+      "id": "S64",
+      "paper": "ScrambleToolBench: Agents Search Exhaustively Even When Their Own Map Points to the Next Step",
+      "arxiv_record": "https://arxiv.org/abs/2608.02358v1",
+      "version_date_utc": "2026-08-03",
+      "pdf": "https://arxiv.org/pdf/2608.02358v1",
+      "sha256": "2b05a576d23a083ea3a4be2f8ce58926c5b35e1d83dc042275b3e7dbb7b9455b",
+      "matches_supplied_digest": true,
+      "read": "pp. 6–7, Table 2 and §3.1",
+      "evidence": "Mapping drift and transient failures already coexist. Four memory pairings have mean episode gain .14 under drift. The paper describes optional structured writes to two specialized databases and automatic re-presentation each step. The baseline asks the agent to hypothesize.",
+      "qualification": "The assessed code branch exposes default agents. A text search across all eight Python files and README found no memory_update or corresponding structured stores. The environment memory_usage field describes simulated RAM. The public prompt supports the cue claim. The added-memory execution path remains unverified in this snapshot.",
+      "code": [
+        {
+          "source": [
+            "https://github.com/declare-lab/ScrambleToolBench/blob/c9abee1d10d25a534d87bc83e1b628bf72186cad/src/agent.py#L304-L324",
+            "https://github.com/declare-lab/ScrambleToolBench/blob/c9abee1d10d25a534d87bc83e1b628bf72186cad/src/agent.py#L403-L414"
+          ],
+          "file_sha256": "b241bfc85eb4e10293aebc4c502ef87dc44e95768c7eb4e06f49bafa5722cdc2"
+        },
+        {
+          "source": [
+            "https://github.com/declare-lab/ScrambleToolBench/blob/c9abee1d10d25a534d87bc83e1b628bf72186cad/src/env.py#L59-L63"
+          ],
+          "file_sha256": "4e9eaafe138d561d82e69b41e5c8e5a6050151def8e6a9dc918cbaa9c3ec0ecf"
+        }
+      ]
+    },
+    {
+      "id": "S71",
+      "paper": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "arxiv_record": "https://arxiv.org/abs/2612.10884v1",
+      "version_date_utc": "2026-12-07",
+      "pdf": "https://arxiv.org/pdf/2612.10884v1",
+      "sha256": "bfca4c3e87cab563724364a4307244a35cdb51a207fba72d0183ede48310fee3",
+      "matches_supplied_digest": true,
+      "read": "pp. 5–8, Fig. 4, Appendix A.2 pp. 21–22, pp. 22, 24",
+      "evidence": "PolicyDesk includes rule shifts and unrelated interruptions. The file arm allows model-driven reads and writes. The guidelines advise when to check, require checkpoint writing and teach revision. Figure 4 illustrates different seed trajectories, without isolating the causal effect of a stale item. Appendix p. 24 documents past reward leakage and mitigations.",
+      "qualification": "The v1 abstract page announces a forthcoming release. No author implementation established via paper links, public web searches pairing DejaVuBench with PolicyDesk and APIArch, or public GitHub repository searches for DejaVuBench and DejaVu-Bench. A third-party replication cannot verify the paper. This is an access gap, not proof of absence.",
+      "code": []
+    },
+    {
+      "id": "S72",
+      "paper": "HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory",
+      "arxiv_record": "https://arxiv.org/abs/2610.24520v2",
+      "version_date_utc": "2026-10-20",
+      "pdf": "https://arxiv.org/pdf/2610.24520v2",
+      "sha256": "e1f0f9fba6f0c2b7a088fa769fb01c4b28410301c7ece26689eea01771d87815",
+      "matches_supplied_digest": true,
+      "read": "pp. 7, 11 and 23, decision prompts",
+      "evidence": "Weak evidence, changing habits and temporary exceptions already coexist. Four-way decisions use provided context, with instructions about current applicability and no decision-time revision. No Memory omits history. Full Memory can be compacted and budgets vary.",
+      "qualification": "The main evaluator validates context before selecting an answer. The selection instructions and memory clipping are visible in answering.py. A line number without a filename is ambiguous. In evaluate.py the supplied range concerns the context checkpoint and answerer setup.",
+      "code": [
+        {
+          "source": [
+            "https://github.com/LUMIA-Group/habit-bench/blob/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/evaluate.py#L250-L269"
+          ],
+          "file_sha256": "03d7e9a4235318908090d541ae4f9feb590a7df04a2f25032470a78176b9a3c2"
+        },
+        {
+          "source": [
+            "https://github.com/LUMIA-Group/habit-bench/blob/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/evaluation/answering.py#L21-L26",
+            "https://github.com/LUMIA-Group/habit-bench/blob/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/evaluation/answering.py#L147-L165",
+            "https://github.com/LUMIA-Group/habit-bench/blob/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/evaluation/answering.py#L283-L307"
+          ],
+          "file_sha256": "a5264d88093f26dca3fd091e74a21a0682ee6f3030eda9c269ffbc6b2e75f6cb"
+        },
+        {
+          "source": [
+            "https://github.com/LUMIA-Group/habit-bench/blob/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/evaluation/controls.py#L285-L308"
+          ],
+          "file_sha256": "6038a2b344232439efc84b3f439d7eb647d407ed3a6aa9a68adcb4ec9c15a941"
+        }
+      ]
+    },
+    {
+      "id": "S26",
+      "paper": "PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents",
+      "arxiv_record": "https://arxiv.org/abs/2608.04003v1",
+      "version_date_utc": "2026-08-04",
+      "pdf": "https://arxiv.org/pdf/2608.04003v1",
+      "sha256": "12fd35dffe14cb65032e1e193c9fd7a649bd2a5648fcd2d47b6d5bf8fa5a9457",
+      "matches_supplied_digest": true,
+      "read": "p. 32, Appendix E.1, Table 13",
+      "evidence": "The paper explicitly pairs persistence on and off under matched model, agent, prompt, tools, limits and compaction. Earlier dialogue is absent in the new session. It already tests retained-state utility under matched settings.",
+      "qualification": "SM06 explicitly declares expiry and rewards preserving a durable default. SM07 separately rewards scoped transfer without contamination. These are genuine precedents for update selectivity. They do not create a shared ambiguous stochastic prefix. A judge rubric establishes a grading criterion, not an instruction shown to the solver.",
+      "code": [
+        {
+          "source": [
+            "https://github.com/Gen-Verse/PAST-Bench/blob/e0211224044e4ed48333a389ecd97e8545d93972/self-evolve-tasks-v2/update_ability/SM06_temporary_exception_pollution/eval_far_transfer_expired_exception/task.yaml#L48"
+          ],
+          "file_sha256": "ec814ddb5814eebd554871491d6f14bc8a33b61047eb0f1bb0b7971a49a0145a"
+        },
+        {
+          "source": [
+            "https://github.com/Gen-Verse/PAST-Bench/blob/e0211224044e4ed48333a389ecd97e8545d93972/self-evolve-tasks-v2/update_ability/SM06_temporary_exception_pollution/update_or_stabilize_exception_expiry/task.yaml#L18-L23",
+            "https://github.com/Gen-Verse/PAST-Bench/blob/e0211224044e4ed48333a389ecd97e8545d93972/self-evolve-tasks-v2/update_ability/SM06_temporary_exception_pollution/update_or_stabilize_exception_expiry/task.yaml#L54"
+          ],
+          "file_sha256": "e54858887a9c0cd5a46ee9317e1568078262b5bfb2268314cc3e6358cbe14107"
+        },
+        {
+          "source": [
+            "https://github.com/Gen-Verse/PAST-Bench/blob/e0211224044e4ed48333a389ecd97e8545d93972/self-evolve-tasks-v2/update_ability/SM07_scoped_rule_migration/eval_far_transfer_scoped_migration/task.yaml#L18-L22",
+            "https://github.com/Gen-Verse/PAST-Bench/blob/e0211224044e4ed48333a389ecd97e8545d93972/self-evolve-tasks-v2/update_ability/SM07_scoped_rule_migration/eval_far_transfer_scoped_migration/task.yaml#L50"
+          ],
+          "file_sha256": "1e1d443211b1af47b088d5609058d905569246e3dd9c1e87fd874b7dbc15503b"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "paper": "Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools",
+      "arxiv_record": "https://arxiv.org/abs/2609.05441v2",
+      "version_date_utc": "2026-12-23",
+      "pdf": "https://arxiv.org/pdf/2609.05441v2",
+      "sha256": "1b014472dcb2704ff5977985bb965aff6ae1fff2bb67be47c388391615c2ade2",
+      "matches_supplied_digest": true,
+      "read": "p. 29, Table 12",
+      "evidence": "MERIT already reorders the same four retrieved chunks in a fixed world. Ordering from oldest to newest improves pooled hard-probe success from .59 to .88 versus similarity order as reported by the authors.",
+      "qualification": "The intervention builder distinguishes sorting by record index, reversing that sort, and adding labels. The separately engineered TemporalRAG condition includes an explicit recency cue. Do not attribute that instruction to the order-only contrast. Original versus reversed get order need not be chronological.",
+      "code": [
+        {
+          "source": [
+            "https://github.com/smshweta/merit-bench/blob/6ba67055d62400115fcfeff31691d2152408b49b/scripts/run_position_intervention.py#L52-L63",
+            "https://github.com/smshweta/merit-bench/blob/6ba67055d62400115fcfeff31691d2152408b49b/scripts/run_position_intervention.py#L92-L101",
+            "https://github.com/smshweta/merit-bench/blob/6ba67055d62400115fcfeff31691d2152408b49b/scripts/run_position_intervention.py#L137-L165"
+          ],
+          "file_sha256": "e8b0157c8c6be0ae0a2b85aea0240d128b0303e7ffe1fc1ab3971e989726a669"
+        },
+        {
+          "source": [
+            "https://github.com/smshweta/merit-bench/blob/6ba67055d62400115fcfeff31691d2152408b49b/merit/memory_llm.py#L137-L155"
+          ],
+          "file_sha256": "895d5070fdce8ce115c43ab6fe67845579972d04bfeaf62ff8c7e1d7429694ee"
+        }
+      ]
+    },
+    {
+      "id": "S28",
+      "paper": "Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity",
+      "arxiv_record": "https://arxiv.org/abs/2612.16519v1",
+      "version_date_utc": null,
+      "pdf": "https://arxiv.org/pdf/2612.16519v1",
+      "sha256": "1486319dbd8c543a4b058dec1a937598e93c3f5cf6b8f2534cda32c2aa07e168",
+      "matches_supplied_digest": true,
+      "read": "pp. 3–4, Fig. 2 and p. 22",
+      "evidence": "Pre-generated shifts with full history, oracle reporting and fresh context already address stale interference. The passive-task prompt requests a change report and reveals a shift law.",
+      "qualification": "Supplementary paper check only.",
+      "code": []
+    },
+    {
+      "id": "S29",
+      "paper": "Comparative reversal learning reveals rigid adaptation in LLMs under non-stationary uncertainty",
+      "arxiv_record": "https://arxiv.org/abs/2604.04182v1",
+      "version_date_utc": null,
+      "pdf": "https://arxiv.org/pdf/2604.04182v1",
+      "sha256": "5f5cac7f5b7f9d56e574fccadbeaae67cbca06131690ca9c3e7e7c9cb4028ee9",
+      "matches_supplied_digest": true,
+      "read": "p. 1, abstract",
+      "evidence": "Stochastic reversals and persistence already studied with actions and switches linked to performance or time. Aggregate wins can conceal poor reversal behavior.",
+      "qualification": "Supplementary abstract check only.",
+      "code": []
+    },
+    {
+      "id": "S30",
+      "paper": "CAPTURE: Disentangling Preference Drift from Memory Poisoning in Personalized LLM Agents",
+      "arxiv_record": "https://arxiv.org/abs/2609.02265v1",
+      "version_date_utc": null,
+      "pdf": "https://arxiv.org/pdf/2609.02265v1",
+      "sha256": "769928465a204bed0129b73315b47819812db64cbba2f29ce3acbc70be1d9554",
+      "matches_supplied_digest": true,
+      "read": "pp. 1, 4",
+      "evidence": "Preference drift versus transient context and contamination already motivates a learned controller with several retention timescales.",
+      "qualification": "Supplementary paper check only.",
+      "code": []
+    },
+    {
+      "id": "N02",
+      "paper": "Belief Memory: Agent Memory Under Partial Observability",
+      "arxiv_record": "https://arxiv.org/abs/2605.05583v2",
+      "version_date_utc": null,
+      "pdf": "https://arxiv.org/pdf/2605.05583v2",
+      "sha256": "83bfc18b8ac3dc5f5f8d68f549ea70660a2bbaaf47d38af3cd5d9736ecbd70f8",
+      "matches_supplied_digest": true,
+      "read": "pp. 1, 4–5",
+      "evidence": "Maintaining multiple candidate conclusions and revising confidence is an existing design choice. This differs from observing voluntary incompatible notes.",
+      "qualification": "Supplementary paper check only.",
+      "code": []
+    },
+    {
+      "id": "S02",
+      "paper": "STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?",
+      "arxiv_record": "https://arxiv.org/abs/2605.06527v1",
+      "version_date_utc": null,
+      "pdf": "https://arxiv.org/pdf/2605.06527v1",
+      "sha256": "388f71f1eb952e7d7e7b19c2f25bfc744c47efa8ee00a548093b949432495109",
+      "matches_supplied_digest": true,
+      "read": "p. 1, abstract",
+      "evidence": "Implicit invalidation and behavioral application of updates already have a benchmark.",
+      "qualification": "Supplementary abstract check only.",
+      "code": []
+    },
+    {
+      "id": "S03",
+      "paper": "Task-Specific Agent Memory For Continual Learning",
+      "arxiv_record": "https://arxiv.org/abs/2609.29144v2",
+      "version_date_utc": null,
+      "pdf": "https://arxiv.org/pdf/2609.29144v2",
+      "sha256": "181680ab32e2698ea4bc9b9a5df0ac883274b07c004e98dfc6a7484264374e5b",
+      "matches_supplied_digest": true,
+      "read": "p. 1, abstract",
+      "evidence": "Cross-family harm and selective retrieval already studied with designed task-indexed skills in code repair.",
+      "qualification": "Supplementary abstract check only.",
+      "code": []
+    },
+    {
+      "id": "S09",
+      "paper": "AdaExploreBench: Benchmarking LLM Agents for Proactive Exploration and Test-time Adaptation in Evolving Environments",
+      "arxiv_record": "https://arxiv.org/abs/2610.25950v1",
+      "version_date_utc": null,
+      "pdf": "https://arxiv.org/pdf/2610.25950v1",
+      "sha256": "2a994f1433f843bced87b2d9c96a4a9ea7bb7a1e61dbaf4d0a24ba8fd3378a26",
+      "matches_supplied_digest": true,
+      "read": "p. 1, abstract",
+      "evidence": "Hidden unannounced rule drift already studied under active exploration.",
+      "qualification": "Supplementary abstract check only.",
+      "code": []
+    },
+    {
+      "id": "S33",
+      "paper": "Filesystem-Based Memory for LLM Agents: Organization, Evolution, and Sustainability",
+      "arxiv_record": "https://arxiv.org/abs/2607.26637v1",
+      "version_date_utc": null,
+      "pdf": "https://arxiv.org/pdf/2607.26637v1",
+      "sha256": "4186ea9a8ca5b5534e644a2a8c36e5594226df440b167093ea406e0e9a9bf42c",
+      "matches_supplied_digest": true,
+      "read": "p. 1, abstract",
+      "evidence": "Generic file tools and agent-led organization are prior art. The framework separates management, search and execution.",
+      "qualification": "Supplementary abstract check only.",
+      "code": []
+    }
+  ]
+}

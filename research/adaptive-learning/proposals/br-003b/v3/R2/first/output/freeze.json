@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-12-27T23:59:28Z",
+  "phase": "Independent pre-launch scientific review before any cross-review comparison",
+  "inputs_sha256": {
+    "SHA256SUMS": "10f31e8a6e462ab3fe36119c0debae5aa5c0e53b30dfe56f6563b95813114c4f",
+    "OBSERVATIONS.md": "3221242e05cce0a6bdf1cb2dae7bcdf00987b6e8f9f0d6aad31ef6ef71b76888",
+    "PROMPTS.md": "f3a2ba8f9497d69f500475a8571bcbb89fb5f03d7599c91775aa85139018c70d",
+    "RUBRIC.md": "f7b1e9b3864cdc27c1ad1b7afe4a8c5ac33304a9cd1e9c5a9cff948396ca0e0b",
+    "TASK.md": "15504c4a8ff8f0cbc597d080e60a79791b52dc6bc67db98df027821e2ec90c42",
+    "bibliography.json": "14a6173a25abc1159e9b9b313687d40b9f7b0c3167984eb83e2e8143cb9a2dd2",
+    "diagnostics.md": "ddb5bc4598959f6b16b873c1d9bf29492822b4e435e1defb0d23b644c6671cf8",
+    "interface/C.json": "7895059d02e15bb6770cc79c0324f615d22e1cb6348cc98c76c8e91ebd5a9092",
+    "interface/CD.diff": "8d6048a02803e02aed9a3390c98236c07e139bbd0199b818d038948cfce4382d",
+    "interface/D.json": "c83cac8d74b5894b013a56557ddb2da0a6e5e8361b67f780fb1ae1bf61a778f2",
+    "law.md": "4668af3490161a1f8b8ca08e1c88c0dfec6f4ab2171e70c37e10cf2ad3aa3465",
+    "question.md": "fbb7fe642d45d6b95277a5e095a503a9fc60fd99fa56e9b4086fb47a445ad514",
+    "rules.md": "aed6f7bedb4da68a672dc13ba23305c1aa484c5fd6c98e14cd3e13097efd9afa"
+  },
+  "outputs_sha256": {
+    "output/report.md": "93370b29c8e85a738c9dfbf366a14de762f79904ccb420b9ed0579370da8fb9e",
+    "output/evidence.json": "531175ae8de187846387b37f4162c2dd9ebed482938803e13dacc56850038fb9"
+  }
+}

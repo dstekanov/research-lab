@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-12-27T23:59:33Z",
+  "role": "Independent statistical review",
+  "input_manifest_sha256": "e9ca308d62a3a568716adb62124613c9f4d30b42409e4d30f3f2696e7d8ff950",
+  "report_sha256": "4e63419f5cc978f4c022b782d17fb2c6bb8c653dfcdc5d5998bf1d2056bbe8ed",
+  "synthetic_cells": 1965,
+  "primary_cells_replayed": 541,
+  "selected_points_checked": 27,
+  "external_compared": false
+}
