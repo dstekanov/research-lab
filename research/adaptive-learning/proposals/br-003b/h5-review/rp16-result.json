@@ -1,0 +1,174 @@
+{
+  "first": "BLOCKED",
+  "second": "BLOCKED",
+  "digests": [
+    "551482c75fa74155dc5d08ffb115ea61098c2977f9ae870c515efa4576dd0446",
+    "e8d62c59933836541ba3e57338c56c857c1a5a6cad4b9037cb5ee4f2f7aed84d"
+  ],
+  "differences": [
+    {
+      "facet": "access",
+      "original": {
+        "same": [],
+        "different": [
+          "N02",
+          "S67",
+          "EVO",
+          "S10",
+          "S24"
+        ],
+        "unknown": [
+          "S25"
+        ],
+        "status": "unknown"
+      },
+      "second": {
+        "same": [
+          "S25"
+        ],
+        "different": [
+          "Evo",
+          "Credit",
+          "RPS",
+          "Notes",
+          "Drift",
+          "Number",
+          "S24",
+          "N02",
+          "World",
+          "S67"
+        ],
+        "unknown": [],
+        "status": "precedent"
+      }
+    },
+    {
+      "facet": "content",
+      "original": {
+        "same": [],
+        "different": [
+          "S67",
+          "EVO",
+          "S25",
+          "S10"
+        ],
+        "unknown": [
+          "N02",
+          "S24"
+        ],
+        "status": "unknown"
+      },
+      "second": {
+        "same": [],
+        "different": [
+          "Evo",
+          "Credit",
+          "RPS",
+          "Notes",
+          "Drift",
+          "Number",
+          "S25",
+          "N02",
+          "World",
+          "S67"
+        ],
+        "unknown": [
+          "S24"
+        ],
+        "status": "unknown"
+      }
+    },
+    {
+      "facet": "pair",
+      "original": {
+        "same": [],
+        "different": [],
+        "unknown": [
+          "N02",
+          "S67",
+          "EVO",
+          "S25",
+          "S10",
+          "S24"
+        ],
+        "status": "unknown"
+      },
+      "second": {
+        "same": [],
+        "different": [
+          "Evo",
+          "Credit",
+          "RPS",
+          "Notes",
+          "Drift",
+          "Number",
+          "S25",
+          "S24",
+          "N02",
+          "World",
+          "S67"
+        ],
+        "unknown": [],
+        "status": "difference in reviewed set"
+      }
+    },
+    {
+      "facet": "revision",
+      "original": {
+        "same": [
+          "N02",
+          "S67",
+          "EVO"
+        ],
+        "different": [],
+        "unknown": [
+          "S25",
+          "S10",
+          "S24"
+        ],
+        "status": "precedent"
+      },
+      "second": {
+        "same": [
+          "Evo",
+          "RPS",
+          "N02",
+          "World",
+          "S67"
+        ],
+        "different": [
+          "Notes",
+          "Drift",
+          "S25"
+        ],
+        "unknown": [
+          "Credit",
+          "Number",
+          "S24"
+        ],
+        "status": "precedent"
+      }
+    }
+  ],
+  "changes": [
+    "challenges",
+    "claim_map",
+    "comparison",
+    "gaps",
+    "rubric",
+    "searches",
+    "sources"
+  ],
+  "blockers": [
+    "OpenReview access incomplete and forward coverage partial.",
+    "Exact neutral runtime prompts, unpublished equivalents and transfer are unresolved.",
+    "Resolve search 1 (limited).",
+    "N02 requires evidence for content, pair",
+    "S67 requires evidence for pair",
+    "EVO requires evidence for pair",
+    "S25 requires evidence for access, pair, revision",
+    "S10 requires evidence for pair, revision",
+    "S24 requires evidence for content, pair, revision",
+    "Resolve challenge on N02 / content."
+  ]
+}

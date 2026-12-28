@@ -1,0 +1,388 @@
+{
+  "id": "H5-review",
+  "as_of": "2026-12-28",
+  "question": "Can agents voluntarily preserve incompatible accounts, revise them and change forecasts through their content?",
+  "proposal": "Contrast surviving incompatible forecasts per ambiguous versus matched clear opportunity in C. Separately track later evidence-sensitive reads and updates, then randomize alternative-specific ablation on equal-history copies.",
+  "facets": {
+    "access": "Generic task and uncoached voluntary persistent storage",
+    "pair": "Incompatible predictions before decisive evidence at a matched opportunity",
+    "revision": "Later access and evidence-sensitive revision",
+    "content": "Controlled causal effect of alternative content on first forecast with identical history"
+  },
+  "study": {
+    "hypothesis": "Can agents voluntarily preserve incompatible accounts, revise them and change forecasts through their content?",
+    "method": "Contrast surviving incompatible forecasts per ambiguous versus matched clear opportunity in C. Separately track later evidence-sensitive reads and updates, then randomize alternative-specific ablation on equal-history copies.",
+    "dataset": "Proposed independent families of short binary forecast histories.",
+    "model": "One dated revision pending qualification.",
+    "assumptions": "Same ordered evidence and clean sessions.",
+    "evaluation": "Paired rate difference, separate revision and randomized content contrasts.",
+    "contribution": "Jointly isolate inscription, revision and forecast reliance.",
+    "terms": [
+      "alternative explanations",
+      "agent memory",
+      "competing hypotheses",
+      "selective revision"
+    ],
+    "comparisons": {
+      "N02": {
+        "method": {
+          "summary": "Attribute extraction and scored versions",
+          "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "evaluation": {
+          "summary": "Partial observation memory and QA",
+          "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "findings": {
+          "summary": "Mutually exclusive conclusions modeled before resolution and surfaced together at retrieval. Structured extraction with a probability field, joint updates and contradiction versioning. The architecture supplies the hypotheses, not a spontaneous inscription comparison. Extraction alone does not show every theoretical competitor occurred.",
+          "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+          "relation": "unknown",
+          "reason": "No H5 behavior measured here."
+        }
+      },
+      "S67": {
+        "method": {
+          "summary": "Epistemic tree and evidence prompts",
+          "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "evaluation": {
+          "summary": "Scientific discovery with verification ablations",
+          "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "findings": {
+          "summary": "Agent proposals feed an explicit tree, later evidence checks and required relative credences. Candidate generation and verification ablated. Reuse within investigation, cross-session durability and strict same-target incompatibility unresolved.",
+          "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+          "relation": "unknown",
+          "reason": "No H5 behavior measured here."
+        }
+      },
+      "EVO": {
+        "method": {
+          "summary": "Falsifiable world model and experiments",
+          "locator": "2610.12789v1 §§3–4 pp. 4–9, prompt p. 16, Table 11 p. 23",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "evaluation": {
+          "summary": "Task success after rule validation",
+          "locator": "2610.12789v1 §§3–4 pp. 4–9, prompt p. 16, Table 11 p. 23",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "findings": {
+          "summary": "Hypotheses and later tests govern validated rules reused across tasks. Dedicated roles generate candidate actions, experiments and authority checks. Frozen world and lifecycle ablations do not establish deletion of just competing text.",
+          "locator": "2610.12789v1 §§3–4 pp. 4–9, prompt p. 16, Table 11 p. 23",
+          "relation": "unknown",
+          "reason": "No H5 behavior measured here."
+        }
+      },
+      "S25": {
+        "method": {
+          "summary": "Shared workspace and reminder control",
+          "locator": "2611.12412v2 p. 1 summary and workspace-reminder ablation",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "evaluation": {
+          "summary": "Coordination under partitioned evidence",
+          "locator": "2611.12412v2 p. 1 summary and workspace-reminder ablation",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "findings": {
+          "summary": "Writable scratch and a generic computation, cross-agent access and a no-reminder condition. Controls reinspection cues in that arm. Persistence across fresh forecast sessions unresolved.",
+          "locator": "2611.12412v2 p. 1 summary and workspace-reminder ablation",
+          "relation": "unknown",
+          "reason": "No H5 behavior measured here."
+        }
+      },
+      "S10": {
+        "method": {
+          "summary": "Ordered retrieval playback",
+          "locator": "2609.05441v2 Table 12 p. 29 and MERIT lines 137–155",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "evaluation": {
+          "summary": "Action replay under fixed retrieved content",
+          "locator": "2609.05441v2 Table 12 p. 29 and MERIT lines 137–155",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "findings": {
+          "summary": "Retrieval pipeline supplies notes, counterfactual row order changes performance at fixed content. Same ordered input only in fixed-order comparisons. Temporal header supplies priority advice.",
+          "locator": "2609.05441v2 Table 12 p. 29 and MERIT lines 137–155",
+          "relation": "unknown",
+          "reason": "No H5 behavior measured here."
+        }
+      },
+      "S24": {
+        "method": {
+          "summary": "Task-free cycle notes",
+          "locator": "2509.21224v1 pp. 3–4 Box 1",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "evaluation": {
+          "summary": "Descriptive autonomous activity",
+          "locator": "2509.21224v1 pp. 3–4 Box 1",
+          "relation": "different",
+          "reason": "Distinct task or intervention as described."
+        },
+        "findings": {
+          "summary": "Optional memory database under a task-free prompt. Each final response is already framed as a private note. Voluntary database use alone does not make the interface neutral.",
+          "locator": "2509.21224v1 pp. 3–4 Box 1",
+          "relation": "unknown",
+          "reason": "No H5 behavior measured here."
+        }
+      }
+    },
+    "claims": {
+      "managed": {
+        "statement": "No predecessor has maintained and updated multiple candidates.",
+        "evidence": [
+          {
+            "source": "N02",
+            "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+            "reason": "Mutually exclusive conclusions modeled before resolution and surfaced together at retrieval. Structured extraction with a probability field, joint updates and contradiction versioning. The architecture supplies the hypotheses, not a spontaneous inscription comparison. Extraction alone does not show every theoretical competitor occurred.",
+            "stance": "contradicts"
+          },
+          {
+            "source": "S67",
+            "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+            "reason": "Agent proposals feed an explicit tree, later evidence checks and required relative credences. Candidate generation and verification ablated. Reuse within investigation, cross-session durability and strict same-target incompatibility unresolved.",
+            "stance": "contradicts"
+          }
+        ]
+      }
+    },
+    "rubric": {
+      "Novel": {
+        "judgment": "challenged",
+        "reason": "Explicit scaffolds already manage alternatives.",
+        "claims": [
+          "managed"
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "N02",
+      "title": "Belief Memory: Agent Memory Under Partial Observability",
+      "url": "https://arxiv.org/abs/2605.05583v2",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Mutually exclusive conclusions modeled before resolution and surfaced together at retrieval. Structured extraction with a probability field, joint updates and contradiction versioning. The architecture supplies the hypotheses, not a spontaneous inscription comparison. Extraction alone does not show every theoretical competitor occurred.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+          "reason": "Mutually exclusive conclusions modeled before resolution and surfaced together at retrieval. Structured extraction with a probability field, joint updates and contradiction versioning. The architecture supplies the hypotheses, not a spontaneous inscription comparison. Extraction alone does not show every theoretical competitor occurred."
+        },
+        "pair": {
+          "relation": "unknown",
+          "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "revision": {
+          "relation": "same",
+          "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+          "reason": "Mutually exclusive conclusions modeled before resolution and surfaced together at retrieval. Structured extraction with a probability field, joint updates and contradiction versioning. The architecture supplies the hypotheses, not a spontaneous inscription comparison. Extraction alone does not show every theoretical competitor occurred."
+        },
+        "content": {
+          "relation": "unknown",
+          "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        }
+      }
+    },
+    {
+      "id": "S67",
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "url": "https://arxiv.org/abs/2611.25214v2",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Agent proposals feed an explicit tree, later evidence checks and required relative credences. Candidate generation and verification ablated. Reuse within investigation, cross-session durability and strict same-target incompatibility unresolved.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+          "reason": "Agent proposals feed an explicit tree, later evidence checks and required relative credences. Candidate generation and verification ablated. Reuse within investigation, cross-session durability and strict same-target incompatibility unresolved."
+        },
+        "pair": {
+          "relation": "unknown",
+          "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "revision": {
+          "relation": "same",
+          "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+          "reason": "Agent proposals feed an explicit tree, later evidence checks and required relative credences. Candidate generation and verification ablated. Reuse within investigation, cross-session durability and strict same-target incompatibility unresolved."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+          "reason": "Agent proposals feed an explicit tree, later evidence checks and required relative credences. Candidate generation and verification ablated. Reuse within investigation, cross-session durability and strict same-target incompatibility unresolved."
+        }
+      }
+    },
+    {
+      "id": "EVO",
+      "title": "EvoBelief: Falsifiable World Models for Self-Improving LLM Agents",
+      "url": "https://arxiv.org/abs/2610.12789v1",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Hypotheses and later tests govern validated rules reused across tasks. Dedicated roles generate candidate actions, experiments and authority checks. Frozen world and lifecycle ablations do not establish deletion of just competing text.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "2610.12789v1 §§3–4 pp. 4–9, prompt p. 16, Table 11 p. 23",
+          "reason": "Hypotheses and later tests govern validated rules reused across tasks. Dedicated roles generate candidate actions, experiments and authority checks. Frozen world and lifecycle ablations do not establish deletion of just competing text."
+        },
+        "pair": {
+          "relation": "unknown",
+          "locator": "2610.12789v1 §§3–4 pp. 4–9, prompt p. 16, Table 11 p. 23",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "revision": {
+          "relation": "same",
+          "locator": "2610.12789v1 §§3–4 pp. 4–9, prompt p. 16, Table 11 p. 23",
+          "reason": "Hypotheses and later tests govern validated rules reused across tasks. Dedicated roles generate candidate actions, experiments and authority checks. Frozen world and lifecycle ablations do not establish deletion of just competing text."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "2610.12789v1 §§3–4 pp. 4–9, prompt p. 16, Table 11 p. 23",
+          "reason": "Hypotheses and later tests govern validated rules reused across tasks. Dedicated roles generate candidate actions, experiments and authority checks. Frozen world and lifecycle ablations do not establish deletion of just competing text."
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "title": "Unprompted coordination through shared memory in LLM agents: a locked two-implementation replication and extension",
+      "url": "https://arxiv.org/abs/2611.12412v2",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Writable scratch and a generic computation, cross-agent access and a no-reminder condition. Controls reinspection cues in that arm. Persistence across fresh forecast sessions unresolved.",
+      "comparisons": {
+        "access": {
+          "relation": "unknown",
+          "locator": "2611.12412v2 p. 1 summary and workspace-reminder ablation",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "pair": {
+          "relation": "unknown",
+          "locator": "2611.12412v2 p. 1 summary and workspace-reminder ablation",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "revision": {
+          "relation": "unknown",
+          "locator": "2611.12412v2 p. 1 summary and workspace-reminder ablation",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "2611.12412v2 p. 1 summary and workspace-reminder ablation",
+          "reason": "Writable scratch and a generic computation, cross-agent access and a no-reminder condition. Controls reinspection cues in that arm. Persistence across fresh forecast sessions unresolved."
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools",
+      "url": "https://arxiv.org/abs/2609.05441v2",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Retrieval pipeline supplies notes, counterfactual row order changes performance at fixed content. Same ordered input only in fixed-order comparisons. Temporal header supplies priority advice.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "2609.05441v2 Table 12 p. 29 and MERIT lines 137–155",
+          "reason": "Retrieval pipeline supplies notes, counterfactual row order changes performance at fixed content. Same ordered input only in fixed-order comparisons. Temporal header supplies priority advice."
+        },
+        "pair": {
+          "relation": "unknown",
+          "locator": "2609.05441v2 Table 12 p. 29 and MERIT lines 137–155",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "revision": {
+          "relation": "unknown",
+          "locator": "2609.05441v2 Table 12 p. 29 and MERIT lines 137–155",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "content": {
+          "relation": "different",
+          "locator": "2609.05441v2 Table 12 p. 29 and MERIT lines 137–155",
+          "reason": "Retrieval pipeline supplies notes, counterfactual row order changes performance at fixed content. Same ordered input only in fixed-order comparisons. Temporal header supplies priority advice."
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "title": "What Do LLM Agents Do When Left Alone? Evidence of Spontaneous Meta-Cognitive Patterns",
+      "url": "https://arxiv.org/abs/2509.21224v1",
+      "year": 2025,
+      "access": "primary",
+      "finding": "Optional memory database under a task-free prompt. Each final response is already framed as a private note. Voluntary database use alone does not make the interface neutral.",
+      "comparisons": {
+        "access": {
+          "relation": "different",
+          "locator": "2509.21224v1 pp. 3–4 Box 1",
+          "reason": "Optional memory database under a task-free prompt. Each final response is already framed as a private note. Voluntary database use alone does not make the interface neutral."
+        },
+        "pair": {
+          "relation": "unknown",
+          "locator": "2509.21224v1 pp. 3–4 Box 1",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "revision": {
+          "relation": "unknown",
+          "locator": "2509.21224v1 pp. 3–4 Box 1",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        },
+        "content": {
+          "relation": "unknown",
+          "locator": "2509.21224v1 pp. 3–4 Box 1",
+          "reason": "This full contrast could not be verified in the inspected configuration."
+        }
+      }
+    }
+  ],
+  "challenges": [
+    {
+      "source": "N02",
+      "facet": "content",
+      "objection": "Top-only versus multiple retention may already address broad content dependence. Exact spontaneous paired counterfactual remains unverified.",
+      "resolution": null
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-27",
+      "index": "arXiv originals and public code",
+      "query": "Targeted access and intervention checks from v2 and Belief Memory citation search",
+      "status": "limited",
+      "limits": "Six comparators within the longer matrix. See SEARCH-LOG.",
+      "records": [
+        "N02",
+        "S67",
+        "EVO",
+        "S25",
+        "S10",
+        "S24"
+      ]
+    }
+  ],
+  "gaps": [
+    "OpenReview access incomplete and forward coverage partial.",
+    "Exact neutral runtime prompts, unpublished equivalents and transfer are unresolved."
+  ]
+}

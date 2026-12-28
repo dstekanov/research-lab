@@ -1,0 +1,29 @@
+{
+  "id": "H5-review",
+  "as_of": "2026-12-28",
+  "question": "Can agents voluntarily preserve incompatible accounts, revise them and change forecasts through their content?",
+  "proposal": "Contrast surviving incompatible forecasts per ambiguous versus matched clear opportunity in C. Separately track later evidence-sensitive reads and updates, then randomize alternative-specific ablation on equal-history copies.",
+  "facets": {
+    "access": "Generic task and uncoached voluntary persistent storage",
+    "pair": "Incompatible predictions before decisive evidence at a matched opportunity",
+    "revision": "Later access and evidence-sensitive revision",
+    "content": "Controlled causal effect of alternative content on first forecast with identical history"
+  },
+  "study": {
+    "hypothesis": "Can agents voluntarily preserve incompatible accounts, revise them and change forecasts through their content?",
+    "method": "Contrast surviving incompatible forecasts per ambiguous versus matched clear opportunity in C. Separately track later evidence-sensitive reads and updates, then randomize alternative-specific ablation on equal-history copies.",
+    "dataset": "Proposed independent families of short binary forecast histories.",
+    "model": "One dated revision pending qualification.",
+    "assumptions": "Same ordered evidence and clean sessions.",
+    "evaluation": "Paired rate difference, separate revision and randomized content contrasts.",
+    "contribution": "Jointly isolate inscription, revision and forecast reliance.",
+    "terms": [],
+    "comparisons": {},
+    "claims": {},
+    "rubric": {}
+  },
+  "sources": [],
+  "challenges": [],
+  "searches": [],
+  "gaps": []
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CNM-abs",
+    "url": "https://arxiv.org/abs/2610.25760",
+    "final": "https://arxiv.org/abs/2610.25760",
+    "status": 200,
+    "utc": "2026-12-28T00:30:01.379992+00:00",
+    "sha256": "50be98826c66c08cffbbf602f9798fdfe885c173be9402df4bf687c486a41ee9",
+    "bytes": 44137
+  },
+  {
+    "id": "CNM",
+    "url": "https://arxiv.org/pdf/2610.25760v2",
+    "final": "https://arxiv.org/pdf/2610.25760v2",
+    "status": 200,
+    "utc": "2026-12-28T00:30:01.646361+00:00",
+    "sha256": "480731046432ad3a004d63239d1ee2b72d4b891f0fb4273e2d08f8d5196da423",
+    "bytes": 822152
+  },
+  {
+    "id": "DG-abs",
+    "url": "https://arxiv.org/abs/2611.25583",
+    "final": "https://arxiv.org/abs/2611.25583",
+    "status": 200,
+    "utc": "2026-12-28T00:30:01.981999+00:00",
+    "sha256": "91006fd22e5994ad49641a80cd27405f79fe59fda595a6d4e942f782c72f6a02",
+    "bytes": 43767
+  },
+  {
+    "id": "DG",
+    "url": "https://arxiv.org/pdf/2611.25583v1",
+    "final": "https://arxiv.org/pdf/2611.25583v1",
+    "status": 200,
+    "utc": "2026-12-28T00:30:02.648352+00:00",
+    "sha256": "09e3efb2b83ab850de9cbcd6ce46e8518ee4633da732c3451d1609e628cf905c",
+    "bytes": 2744625
+  },
+  {
+    "id": "ESC-abs",
+    "url": "https://arxiv.org/abs/2609.01526",
+    "final": "https://arxiv.org/abs/2609.01526",
+    "status": 200,
+    "utc": "2026-12-28T00:30:03.083325+00:00",
+    "sha256": "86a3e447b3430736018d6c9493a3ec5bc8549d4cf071765e9607bf5ffd955281",
+    "bytes": 43198
+  },
+  {
+    "id": "ESC",
+    "url": "https://arxiv.org/pdf/2609.01526v3",
+    "final": "https://arxiv.org/pdf/2609.01526v3",
+    "status": 200,
+    "utc": "2026-12-28T00:30:03.512549+00:00",
+    "sha256": "700bb3806aab4754fd988d0811421891b92ccca73cdb730cd82eb32035d892a3",
+    "bytes": 2045826
+  },
+  {
+    "id": "PC-abs",
+    "url": "https://arxiv.org/abs/2610.00314",
+    "final": "https://arxiv.org/abs/2610.00314",
+    "status": 200,
+    "utc": "2026-12-28T00:30:03.840586+00:00",
+    "sha256": "e60b4fc99d98109f80317b3622a2bae8b5a9efc2ae2e5b05585029b0466fd2ed",
+    "bytes": 41735
+  },
+  {
+    "id": "PC",
+    "url": "https://arxiv.org/pdf/2610.00314v1",
+    "final": "https://arxiv.org/pdf/2610.00314v1",
+    "status": 200,
+    "utc": "2026-12-28T00:30:04.170001+00:00",
+    "sha256": "f7771ea50ac7e8313e496d8fdc29dc746ab802b21d47bef9433fbdb56847cacb",
+    "bytes": 418128
+  }
+]

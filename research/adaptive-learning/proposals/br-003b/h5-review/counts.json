@@ -1,0 +1,16 @@
+{
+  "inherited": 84,
+  "by_depth": {
+    "primary passages": 24,
+    "parent methods and results extraction only": 16,
+    "parent abstract extraction only": 43,
+    "abstract via PMC XML": 1
+  },
+  "facet": 41,
+  "reopened": 15,
+  "added": 1,
+  "reviewed": 16,
+  "challenge_new": 7,
+  "screen_only": 69,
+  "all_facets": 0
+}

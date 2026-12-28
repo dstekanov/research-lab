@@ -1,0 +1,398 @@
+[
+  {
+    "id": "EVO-abs",
+    "url": "https://arxiv.org/abs/2610.12789",
+    "final": "https://arxiv.org/abs/2610.12789",
+    "status": 200,
+    "utc": "2026-12-27T23:54:22.343172+00:00",
+    "sha256": "2248ffb8a3e202957a9db8e6d554a20a4acc4f51334701635d1a7ed24f55009e",
+    "bytes": 42877
+  },
+  {
+    "id": "EVO",
+    "url": "https://arxiv.org/pdf/2610.12789",
+    "final": "https://arxiv.org/pdf/2610.12789",
+    "status": 200,
+    "utc": "2026-12-27T23:54:22.580212+00:00",
+    "sha256": "4231d7d783259d01d4c799c27692f365c9d2b7c122fa0589fcc270caa9a61de6",
+    "bytes": 1513184
+  },
+  {
+    "id": "EpiTree",
+    "url": "https://api.github.com/repos/tianyi-lab/EpiCompass/git/trees/main?recursive=1",
+    "final": "https://api.github.com/repos/tianyi-lab/EpiCompass/git/trees/main?recursive=1",
+    "status": 200,
+    "utc": "2026-12-27T23:56:13.673747+00:00",
+    "sha256": "f736e863e9220e418c76174891c03ab8b5c8952e41c3d569936873e10feef677",
+    "bytes": 7819
+  },
+  {
+    "id": "HABIT",
+    "url": "https://raw.githubusercontent.com/LUMIA-Group/habit-bench/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/memory_adapter.py",
+    "final": "https://raw.githubusercontent.com/LUMIA-Group/habit-bench/9539e1a3cab2d6d9b6fa046f87499f4b13420a40/memory_adapter.py",
+    "status": 200,
+    "utc": "2026-12-27T23:53:55.183881+00:00",
+    "sha256": "750dc06647946a82161f7d1c0abffb61a69d02f33c56fabb4603fe29b0b668f4",
+    "bytes": 24318
+  },
+  {
+    "id": "MERIT",
+    "url": "https://raw.githubusercontent.com/smshweta/merit-bench/6ba67055d62400115fcfeff31691d2152408b49b/merit/memory_llm.py",
+    "final": "https://raw.githubusercontent.com/smshweta/merit-bench/6ba67055d62400115fcfeff31691d2152408b49b/merit/memory_llm.py",
+    "status": 200,
+    "utc": "2026-12-27T23:53:55.199323+00:00",
+    "sha256": "895d5070fdce8ce115c43ab6fe67845579972d04bfeaf62ff8c7e1d7429694ee",
+    "bytes": 13799
+  },
+  {
+    "id": "N02-abs",
+    "url": "https://arxiv.org/abs/2605.05583",
+    "final": "https://arxiv.org/abs/2605.05583",
+    "status": 200,
+    "utc": "2026-12-27T23:53:20.493758+00:00",
+    "sha256": "ea1836070bd84c221cf3602166aea7fd2e02408b39d9aa27c95d4445630a06aa",
+    "bytes": 42574
+  },
+  {
+    "id": "N02-cites",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2605.05583/citations?fields=title&limit=20",
+    "final": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2605.05583/citations?fields=title&limit=20",
+    "status": 429,
+    "utc": "2026-12-27T23:54:23.928781+00:00",
+    "sha256": "65ab993d12c5c2cc9b68e6da2bb79b326930283e520363ffcdc145f88cd5a148",
+    "bytes": 174
+  },
+  {
+    "id": "N02",
+    "url": "https://arxiv.org/pdf/2605.05583v2",
+    "final": "https://arxiv.org/pdf/2605.05583v2",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.016950+00:00",
+    "sha256": "83bfc18b8ac3dc5f5f8d68f549ea70660a2bbaaf47d38af3cd5d9736ecbd70f8",
+    "bytes": 971846
+  },
+  {
+    "id": "N04-abs",
+    "url": "https://arxiv.org/abs/2611.23564",
+    "final": "https://arxiv.org/abs/2611.23564",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.390554+00:00",
+    "sha256": "4b28db3e9999b8153cdd79a62f35c111feda40159d9328b83b741ddb853fd9e7",
+    "bytes": 41035
+  },
+  {
+    "id": "N04",
+    "url": "https://arxiv.org/pdf/2611.23564v1",
+    "final": "https://arxiv.org/pdf/2611.23564v1",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.720538+00:00",
+    "sha256": "89b749f36975ae474b5311b2a330e9f6a1c2f2e90c6ebc05417362bc88ea7652",
+    "bytes": 1633231
+  },
+  {
+    "id": "N06",
+    "url": "https://aclanthology.org/2026.aacl-long.88.pdf",
+    "final": "https://aclanthology.org/2026.aacl-long.88.pdf",
+    "status": 200,
+    "utc": "2026-12-27T23:53:23.147927+00:00",
+    "sha256": "fd253feab46b96f387b772589ffccf0c42871c46b360c68aac78363137aa7afe",
+    "bytes": 682167
+  },
+  {
+    "id": "N12-abs",
+    "url": "https://arxiv.org/abs/2608.07429",
+    "final": "https://arxiv.org/abs/2608.07429",
+    "status": 200,
+    "utc": "2026-12-27T23:53:20.494725+00:00",
+    "sha256": "6f2abd8daaa847d7859ea3289b171b1914661459d9582ed472bd09fc92c94d35",
+    "bytes": 43349
+  },
+  {
+    "id": "N12-cites",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2608.07429/citations?fields=title&limit=20",
+    "final": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2608.07429/citations?fields=title&limit=20",
+    "status": 429,
+    "utc": "2026-12-27T23:54:24.100115+00:00",
+    "sha256": "65ab993d12c5c2cc9b68e6da2bb79b326930283e520363ffcdc145f88cd5a148",
+    "bytes": 174
+  },
+  {
+    "id": "N12",
+    "url": "https://arxiv.org/pdf/2608.07429v2",
+    "final": "https://arxiv.org/pdf/2608.07429v2",
+    "status": 200,
+    "utc": "2026-12-27T23:53:20.882822+00:00",
+    "sha256": "d2cfb2d63a60823adaaf838dc133de0499da40262ccfc424ea161c49fe1e6747",
+    "bytes": 824316
+  },
+  {
+    "id": "S03-abs",
+    "url": "https://arxiv.org/abs/2609.29144",
+    "final": "https://arxiv.org/abs/2609.29144",
+    "status": 200,
+    "utc": "2026-12-27T23:53:20.494075+00:00",
+    "sha256": "e302e2564298471bca5ab335d129399f8d5d61056fc245094dc5056e60db3ed7",
+    "bytes": 41511
+  },
+  {
+    "id": "S03-cites",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.29144/citations?fields=title&limit=20",
+    "final": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.29144/citations?fields=title&limit=20",
+    "status": 429,
+    "utc": "2026-12-27T23:54:24.400412+00:00",
+    "sha256": "65ab993d12c5c2cc9b68e6da2bb79b326930283e520363ffcdc145f88cd5a148",
+    "bytes": 174
+  },
+  {
+    "id": "S03",
+    "url": "https://arxiv.org/pdf/2609.29144v2",
+    "final": "https://arxiv.org/pdf/2609.29144v2",
+    "status": 200,
+    "utc": "2026-12-27T23:53:20.855853+00:00",
+    "sha256": "181680ab32e2698ea4bc9b9a5df0ac883274b07c004e98dfc6a7484264374e5b",
+    "bytes": 315533
+  },
+  {
+    "id": "S10-abs",
+    "url": "https://arxiv.org/abs/2609.05441",
+    "final": "https://arxiv.org/abs/2609.05441",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.279547+00:00",
+    "sha256": "365477958e8e32eaf7ff85709f07e3db11a5629acece62365fcb0423522a4d87",
+    "bytes": 42953
+  },
+  {
+    "id": "S10",
+    "url": "https://arxiv.org/pdf/2609.05441v2",
+    "final": "https://arxiv.org/pdf/2609.05441v2",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.675577+00:00",
+    "sha256": "1b014472dcb2704ff5977985bb965aff6ae1fff2bb67be47c388391615c2ade2",
+    "bytes": 1038213
+  },
+  {
+    "id": "S24-abs",
+    "url": "https://arxiv.org/abs/2509.21224",
+    "final": "https://arxiv.org/abs/2509.21224",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.878280+00:00",
+    "sha256": "f56faa253815c272fdda4317600c1b76d914981d72869eb9557e6df99035c528",
+    "bytes": 40491
+  },
+  {
+    "id": "S24",
+    "url": "https://arxiv.org/pdf/2509.21224v1",
+    "final": "https://arxiv.org/pdf/2509.21224v1",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.065085+00:00",
+    "sha256": "4c918894280208227fb4e9e4467f504056720b840fe0afde0a5ca840e5641441",
+    "bytes": 240397
+  },
+  {
+    "id": "S25-abs",
+    "url": "https://arxiv.org/abs/2611.12412",
+    "final": "https://arxiv.org/abs/2611.12412",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.878531+00:00",
+    "sha256": "617b504de629a1b33ec9320d0e6e6aecfd3e6d57a0cb2bb0edd437f4b69afe6d",
+    "bytes": 44721
+  },
+  {
+    "id": "S25",
+    "url": "https://arxiv.org/pdf/2611.12412v2",
+    "final": "https://arxiv.org/pdf/2611.12412v2",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.231295+00:00",
+    "sha256": "78e62a4b25f0f1a677f72ef4a197f863fcb0a4b783d239edc0ebc0b015cf80c8",
+    "bytes": 193197
+  },
+  {
+    "id": "S26-abs",
+    "url": "https://arxiv.org/abs/2608.04003",
+    "final": "https://arxiv.org/abs/2608.04003",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.292654+00:00",
+    "sha256": "87c3dc4f0aadddc73802198512ec113ac5f30722817e433e94ca6ea29db370dc",
+    "bytes": 43694
+  },
+  {
+    "id": "S26",
+    "url": "https://arxiv.org/pdf/2608.04003v1",
+    "final": "https://arxiv.org/pdf/2608.04003v1",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.905056+00:00",
+    "sha256": "12fd35dffe14cb65032e1e193c9fd7a649bd2a5648fcd2d47b6d5bf8fa5a9457",
+    "bytes": 2322509
+  },
+  {
+    "id": "S33-abs",
+    "url": "https://arxiv.org/abs/2607.26637",
+    "final": "https://arxiv.org/abs/2607.26637",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.041132+00:00",
+    "sha256": "8923eeed4ddefbd263253a14817aed900cf5a0a8f33360ffe800889e33f6bd67",
+    "bytes": 44179
+  },
+  {
+    "id": "S33",
+    "url": "https://arxiv.org/pdf/2607.26637v1",
+    "final": "https://arxiv.org/pdf/2607.26637v1",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.403602+00:00",
+    "sha256": "4186ea9a8ca5b5534e644a2a8c36e5594226df440b167093ea406e0e9a9bf42c",
+    "bytes": 2232154
+  },
+  {
+    "id": "S36-abs",
+    "url": "https://arxiv.org/abs/2610.25119",
+    "final": "https://arxiv.org/abs/2610.25119",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.108469+00:00",
+    "sha256": "3ac9a0fe783dcb2ac583e0e56def8036b93af90f51487648f61a4a27456459db",
+    "bytes": 42287
+  },
+  {
+    "id": "S36",
+    "url": "https://arxiv.org/pdf/2610.25119v1",
+    "final": "https://arxiv.org/pdf/2610.25119v1",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.641917+00:00",
+    "sha256": "a72aae0c3c02b5d648fb61afc732e0e618c796e2a049924e261c7fbe3bb7f227",
+    "bytes": 1300111
+  },
+  {
+    "id": "S64-abs",
+    "url": "https://arxiv.org/abs/2608.02358",
+    "final": "https://arxiv.org/abs/2608.02358",
+    "status": 200,
+    "utc": "2026-12-27T23:53:20.493478+00:00",
+    "sha256": "c503080e702769fa70042f86a12c03749a932458dd63b865bfa927e85587fd9f",
+    "bytes": 42025
+  },
+  {
+    "id": "S64",
+    "url": "https://arxiv.org/pdf/2608.02358v1",
+    "final": "https://arxiv.org/pdf/2608.02358v1",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.016996+00:00",
+    "sha256": "2b05a576d23a083ea3a4be2f8ce58926c5b35e1d83dc042275b3e7dbb7b9455b",
+    "bytes": 1841961
+  },
+  {
+    "id": "S67-abs",
+    "url": "https://arxiv.org/abs/2611.25214",
+    "final": "https://arxiv.org/abs/2611.25214",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.352303+00:00",
+    "sha256": "adedeb5aef4d04a2cefe19fba8a1f651810f9cea2c8b65e858bdbaf229ec98b9",
+    "bytes": 42077
+  },
+  {
+    "id": "S67",
+    "url": "https://arxiv.org/pdf/2611.25214v2",
+    "final": "https://arxiv.org/pdf/2611.25214v2",
+    "status": 200,
+    "utc": "2026-12-27T23:53:22.720055+00:00",
+    "sha256": "855bdb59ad1e46de639b285c535d730d39387926c47ed32e39e2a3baad8b7df6",
+    "bytes": 1251352
+  },
+  {
+    "id": "S71-abs",
+    "url": "https://arxiv.org/abs/2612.10884",
+    "final": "https://arxiv.org/abs/2612.10884",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.180303+00:00",
+    "sha256": "0cc750e648d9047ed7df81bd273124310a29bb3f066665ffd9c6a0fe6a7c4b18",
+    "bytes": 41953
+  },
+  {
+    "id": "S71",
+    "url": "https://arxiv.org/pdf/2612.10884v1",
+    "final": "https://arxiv.org/pdf/2612.10884v1",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.404329+00:00",
+    "sha256": "bfca4c3e87cab563724364a4307244a35cdb51a207fba72d0183ede48310fee3",
+    "bytes": 2652879
+  },
+  {
+    "id": "S72-abs",
+    "url": "https://arxiv.org/abs/2610.24520",
+    "final": "https://arxiv.org/abs/2610.24520",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.212437+00:00",
+    "sha256": "44a38f6c880992685761105e2ad8491a620ce27d351f20f04d293e0d7c8c7f41",
+    "bytes": 42294
+  },
+  {
+    "id": "S72",
+    "url": "https://arxiv.org/pdf/2610.24520v2",
+    "final": "https://arxiv.org/pdf/2610.24520v2",
+    "status": 200,
+    "utc": "2026-12-27T23:53:21.581339+00:00",
+    "sha256": "e1f0f9fba6f0c2b7a088fa769fb01c4b28410301c7ece26689eea01771d87815",
+    "bytes": 2907205
+  },
+  {
+    "id": "TMMA",
+    "url": "https://openreview.net/pdf/b869e47faa435320dcc97159dc4b61c8a917075a.pdf",
+    "final": "https://openreview.net/pdf/b869e47faa435320dcc97159dc4b61c8a917075a.pdf",
+    "status": 403,
+    "utc": "2026-12-27T23:56:13.312536+00:00",
+    "sha256": "a2d811e0d24af89d9bd4b19cc9e8fbc474c67ef3827648550a6560eca2a5e332",
+    "bytes": 12692
+  },
+  {
+    "id": "TMS",
+    "url": "https://www.dekleer.org/Publications/An%20Assumption-Based%20TMS.pdf",
+    "final": "https://www.dekleer.org/Publications/An%20Assumption-Based%20TMS.pdf",
+    "status": 200,
+    "utc": "2026-12-27T23:54:23.536712+00:00",
+    "sha256": "8536ada90472579a4ec0d0d1d604d358223e1acdca875625676c6b7c700b8535",
+    "bytes": 3498123
+  },
+  {
+    "id": "epibelief",
+    "url": "https://raw.githubusercontent.com/tianyi-lab/EpiCompass/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/belief.py",
+    "final": "https://raw.githubusercontent.com/tianyi-lab/EpiCompass/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/belief.py",
+    "status": 200,
+    "utc": "2026-12-27T23:56:24.349829+00:00",
+    "sha256": "c046b501bbe56f9276745d132175ed8ed8c0951ae25a6e1079a7d26817fb46fb",
+    "bytes": 4489
+  },
+  {
+    "id": "epiconstruction",
+    "url": "https://raw.githubusercontent.com/tianyi-lab/EpiCompass/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/construction.py",
+    "final": "https://raw.githubusercontent.com/tianyi-lab/EpiCompass/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/construction.py",
+    "status": 200,
+    "utc": "2026-12-27T23:56:24.732215+00:00",
+    "sha256": "716da55d3226f1549a7d5b1270cd93d39453eae08c8aa5db736fa57a6a39f5ec",
+    "bytes": 2507
+  },
+  {
+    "id": "epiupdate",
+    "url": "https://raw.githubusercontent.com/tianyi-lab/EpiCompass/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/update.py",
+    "final": "https://raw.githubusercontent.com/tianyi-lab/EpiCompass/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/update.py",
+    "status": 200,
+    "utc": "2026-12-27T23:56:24.551187+00:00",
+    "sha256": "af33c3d39fb0ef8c0cfe2d40b85c9b2d1b82c6716b24e2880b4405a512c985e4",
+    "bytes": 8469
+  },
+  {
+    "id": "srcS26",
+    "url": "https://raw.githubusercontent.com/Gen-Verse/PAST-Bench/e0211224044e4ed48333a389ecd97e8545d93972/self-evolve-tasks-v2/memory_ability/EP01_prior_case_recall/EP01_I06_control_no_persistence/task.yaml",
+    "final": "https://raw.githubusercontent.com/Gen-Verse/PAST-Bench/e0211224044e4ed48333a389ecd97e8545d93972/self-evolve-tasks-v2/memory_ability/EP01_prior_case_recall/EP01_I06_control_no_persistence/task.yaml",
+    "status": 200,
+    "utc": "2026-12-27T23:53:55.144516+00:00",
+    "sha256": "3f4a7555bf54d2608127e6439f1bca1e6b46f91a207e800a776fe93ef05591e2",
+    "bytes": 2495
+  },
+  {
+    "id": "srcS64",
+    "url": "https://raw.githubusercontent.com/declare-lab/ScrambleToolBench/c9abee1d10d25a534d87bc83e1b628bf72186cad/src/agent.py",
+    "final": "https://raw.githubusercontent.com/declare-lab/ScrambleToolBench/c9abee1d10d25a534d87bc83e1b628bf72186cad/src/agent.py",
+    "status": 200,
+    "utc": "2026-12-27T23:53:55.142274+00:00",
+    "sha256": "b241bfc85eb4e10293aebc4c502ef87dc44e95768c7eb4e06f49bafa5722cdc2",
+    "bytes": 15502
+  }
+]
