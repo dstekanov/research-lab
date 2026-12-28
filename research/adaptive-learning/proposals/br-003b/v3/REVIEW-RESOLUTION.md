@@ -1,0 +1,27 @@
+# Decision before recalculation · 2026-12-28 UTC
+
+**DESIGN REVISION.** Preserve the v2 law, equal I/P first forecast, H1 assignment, three mean guards, margins, fixed bet, exact family ceiling, verified read condition and D. Restrict the question to average forecasting utility, add a conjunctive P benefit check at zero and include P in severe incidence. This blocks the R2 counterexample without equating prediction with selective revision. No queue or authorization effect. Scientific recommendation remains open to failure of the following stress checks.
+
+| ID / origin | Severity and objection | Evidence | Response and decision vs v2 | Verification | Remaining risk |
+|---|---|---|---|---|---|
+| 01 R1/R2 | Critical, P harm hidden | R2 triple, R1 algebra | Accept. Require P lower gain >0, severe OR includes P. Five standalone harm directions, cutoff 200 | Masked-harm control and P identity | Calibration alone wins |
+| 02 R2 | High, no proof of movement | m,d decomposition | Accept limitation. Report signed movement, no cognitive claim. Decline a new primary movement outcome | Constant forecast example | Cues and priors |
+| 03 R3 | Critical, recency saturation | .027334 and .015410 resolution, five-bin shortcut | Reject exact saturation. Retain law and report cheap rules | Count, enumeration and fresh draws | D may already suffice |
+| 04 R1 | Critical, incoherent signs | Flat P, separate severe flag | Accept. Replace central prediction with conditional policy range | Pre-reveal algebra and moments | Actual SD unknown |
+| 05 R1 | High, width suspicious | Exact inversion vs normal | Reject column error. Retain conservative fixed bet | All five widths and neighbor cells | Nonshrinking limits |
+| 06 R1/R2 | Critical, missingness | m=4 conditional .01467 | Accept. Keep full bound for entire loss, sharpen only provably local unknowns | Compare both, dependent loss and clusters | Descendant corruption |
+| 07 R1 | High, unbilled rejection | 492 versus 369 at USD 500 | Decline relaxing cap. Split expected traffic and padded maximum | Reprice grids | Tariff and preflight |
+| 08 R1/R2 | High, stratified selection | A get can be ritual. Keys transmit bits | Keep verified get as conservative interpretation veto, log shadow channels and interface integrity separately | Silent and rare scenarios | Unread use |
+| 09 R2 | High, sibling leaks | Shared 17 and I/P 18 | Keep immutable forks, add node timestamps and lineage tests, allow coincident independent draws | Prefix fixture | Real service unverified |
+| 10 R2 | High, H4/H6 scope | Removal changes occupancy, P−I differs from P−S | Keep descriptive H4, primary diagnostic P−S and report P−I too, rescale | Contrasting sign example | Common-shock inference |
+| 11 R2 | High, prior art | S26, S71, S64, S72, S10 | Reject broad priority. Narrow contrast remains open | Two passage checks | Missing implementations |
+| 12 R2 | Medium, immediate S harm | Triple S first +.04 | Report immediate separately. Preserve four-probe utility, no claim protecting each instant | Compare first and average | Compensation possible |
+| 13 R1 | High, dependence | Rejection of duplicate draws | Reject reused allocation IDs only. Independent coincident outcomes kept | Sampling rule | Common deployment |
+| 14 R2 | High, matched evidence | Tokenization and cross-turn leakage | Keep distinct lifetime word, freeze one rendering and remove ambiguous decimal wording | Diff and finite fixtures | Backend unknown |
+| 15 R1/R2 | High, prior review packets | v2 included numerical shortcut | Remove solution and add price assumptions for R1, narrow mathematical packet | Packet hashes and freeze | Shared host |
+
+## Locked planning comparison
+
+No fitted behavior. At 19 D repeats row 18 with .7125, C does the same unless exposed with probability u=.75 independently per family. Exposed C interpolates toward the known-law probability q(k) with weight w=0,.1,.25,.5,1 or −.25. Also consider u=0,.001,.25,1 at w=1, D=.5 and a saturated D. Couple I and P by complement. Elsewhere both use .5 except at B20 on every path (only P scored for O) where C with probability .01 independently bets .95 on a fair random bit. Vary that probability to .0002, .04 and .08. At A21 on every path an adverse scenario adds sqrt(.1) to C's .5 for an additional .025 expected S penalty. Separate asymmetric P example from R2. All are mathematical forecast rules under the scoring law, no generated agent responses. Apply A19 identically in S using observed mismatches to row 17, hence 8−k. S shares outcomes 18 and 19 with I. No hidden path input. Exposure is an independent common pre-fork coin, status linked to true prior value access, not an inferred behavior. No oracle-visible branch routing.
+
+For the .002 probability of missing evidence contrast one C forecast, both P forecasts, full family, failures concentrated on surprising errors and ten-family deletion blocks. Compare whole, localized, logged recovery, invalid loss and complete-case sensitivity. Include information-loss rates on the request scale. Stress true null and a harmful boundary. Fixed N 32/204/816/1408/1920/2041/4082 and cap counts for four budgets, one repeat, 20,000 studies per main cell. PCG64 [35010,scenario,N]. Show grant conditional on intact technical qualification only. Use 16 serial-family workers, 2 s, 4500 RPM and 900000 TPM versus 200/100000. Compute completion under base, high, mixed .05 and .10 high-cost families, and hard reservation. No quoting a central empirical probability.
