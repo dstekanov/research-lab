@@ -38,7 +38,7 @@ def width(n,b):
             high=(n-k)*wealth(a,t)+k*wealth(z,t)>math.log(40)
             left=np.where(high,t,left)
             right=np.where(high,right,t)
-        expected-=left@binom.pmf(k,n,.5)
+        expected-=left @ binom.pmf(k,n,.5)
     return expected
 def main():
     rows=[]
