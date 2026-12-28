@@ -1,0 +1,7 @@
+# Scope and revision history
+
+[Earlier chronology](../REVIEW/CHANGES.md). v1 e32c9c6 assumed perfect separation, v2 13a2c61 introduced hidden reliability and fallible evidence. No prior evidence rewritten. The review plan 4ebe037 preceded new calculations. The first-pass R3 and R1/R2 verdicts are in 8a6db51 and d1c3023. H5 was frozen separately in 4e1ac32. Review ethics and packet limitations are recorded [here](ISOLATION.md).
+
+Decision 016ec52 retained Δ>.01, I/S/O<.01, severe <.02, bet .95, evidence >40, fixed timetable, family denominator, equal paths, first A19, and four-probe diagnostics. New P benefit lower limit >0, severe incidence over ten instead of nine comparisons and standalone harm cutoff 200 instead of 160 because five directions share .025. No cost-driven relaxation. Replace full-family uncertainty only where exact localization is proved. Add state-channel and version checks. Clarify numeric formatting in both templates. Fix duplicate-ID versus coincident-draw distinction. Add P−S alongside P−I. Separate H5 from H1. [Amendment](AMENDMENT.md) preserves the first planning calculation in b9cda67.
+
+Still unresolved are real use and D quality, joint dispersion and outages, acceptable risk and value, auditability of service isolation, snapshot and tokenizer qualification, retention, independent review of these changes, fixed N and cost approval. A positive technical review alone would leave the owner's scientific decision open.

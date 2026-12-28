@@ -1,0 +1,14 @@
+# Provenance and separation
+
+Verified local be4fd246bf0089d818f9d3025de756fd8a84b1e1, nine descendants of fetched main 3694bc169cb0813b785f87ce8a705f41e93821da. Ancestors e0c6efa8f5f7191d4e95c692fa644abec8ada36a, e32c9c6ee8d57f9d10ce33fe27c2f064f78c3734 and 13a2c61a38c789f0ae97119cf7247ff1b2ac5a52 present. No v2 dossier change between candidate and tip. All 89 original digest entries verified.
+
+v2 analysis/packets.py rebuilds both REVIEW folders from v2, not v1. PROTOCOL supplied the privileged solution, pooled agreement and an implementation shortcut, and the planning narrative suggested prior conclusions. The statistics copy stripped all tariff, budget and usage values. Git history, test assertions, default sized derivatives, report templates, HTML, scenario tables, crosschecks, bibliographic assessments and metadata can disclose target counts or earlier interpretations. Excluded them. Generated plain file copies outside the checkout with [packets.py](packets.py) at 2026-12-27 23:52:45 UTC. No symlinks or Git data. Restored numerical usage and tariff inputs without specifying solved sample sizes or charge assumptions about rejected traffic. R1 and R2 received shortened rules under rules.md, with an inherited reference to DECISION-RULES.md in diagnostics. The intended counterpart was present. R3 received law only, clarified equal I/P at first eligible A and single-coordinate Brier, no numeric solution. R2 received a paraphrase of RQ11. Literature reviewers had a bibliography containing locations, not author assessments. Reviewer H5 planned independently before opening that list.
+
+Four separate built-in Codex contexts without inherited chat, assigned one writer and directory each. Ordinary subscription allowance verified, no paid credits in use. Same platform, common model family and host, default working directory capability and repository access technically possible. Separation was procedural, not OS enforced. None reported author outcome access. No human evaluation, private prompts, shared reviewer discussion, external messages or experimental serving. Coordinator alone saw v2 checks beforehand, read frozen results and performed comparison. No reviewer was given the attachment, v3 results or other ratings. No claim of independent v3 endorsement.
+
+| Role | Dispatch UTC (minute) | Frozen UTC | Exact input manifest | Original files |
+|---|---|---|---|---|
+| R1 | Dec 27 23:52–53 | 23:59:33 | [Manifest](R1/INPUT.sha256) | [Report](R1/first/REPORT.md) · [Hashes](R1/first/SHA256SUMS) |
+| R2 | Dec 27 23:52–53 | 23:59:28 | [Manifest](R2/INPUT.sha256) | [Report](R2/first/output/report.md) · [Hashes](R2/first/SHA256SUMS) |
+| R3 | Dec 27 23:52–53 | 23:56:36 | [Manifest](R3/INPUT.sha256) | [Report](R3/first/report.md) · [Hashes](R3/first/SHA256SUMS) |
+| H5 | Dec 27 23:56–57 | Dec 28 00:28:38 | [Manifest](../h5-review/INPUT.sha256) | [Report](../h5-review/first/output/report.md) · [Hashes](../h5-review/first/SHA256SUMS) |

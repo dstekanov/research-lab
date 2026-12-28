@@ -5,6 +5,8 @@ from scipy.stats import binom
 from itertools import product
 import numpy as np
 import time
+import resource
+resource.setrlimit(resource.RLIMIT_CPU,(420,420))
 start=time.process_time()
 R=20000
 def support(w=1,u=.75,d=.7125,stress=False):
@@ -59,19 +61,19 @@ def simulate(i,name,n,w=1,u=.75,d=.7125,shock=.01,loss='none',stress=False):
         return a,b
     a,b=other(n-missing)
     e,f=other(missing)
-    srng=rng.binomial(n,.5,R) if stress else None
+
+    if stress: rng.binomial(n,.5,R)  # retain the unused draw from the first frozen stream
     frac=(missing>0).mean()
     def decision(mode):
         omit=mode in ['whole','delete']
         counts=good if omit else total
         size=n-missing if mode=='delete' else np.full(R,n)
-        cnt=size-missing if mode=='whole' else size
         read=counts@use>0
         av,bv=(a,b) if omit else (a+e,b+f)
         # E can only occur on the independent B20 shock in the complete law.
         upper_e=av.copy()
         if mode=='whole':upper_e+=missing
-        if mode=='local':
+        if mode in ('local','invalid'):
             # E unknown on affected required comparison, overlap with known B events once.
             upper_e=a+missing
         if mode=='local' and loss=='Ppair':
@@ -84,7 +86,6 @@ def simulate(i,name,n,w=1,u=.75,d=.7125,shock=.01,loss='none',stress=False):
             # B20 is the sole nonzero term in O. D known at .5.
             lower[:,4]=-.25/4;upper[:,4]=.75/4
             av,bv=a,b
-            cnt=n-missing
         else:
             lower=raw.copy();upper=raw.copy()
             lower[:,0]=(x+ld-1)/2;upper[:,0]=(x+ld)/2
@@ -95,8 +96,11 @@ def simulate(i,name,n,w=1,u=.75,d=.7125,shock=.01,loss='none',stress=False):
             m=np.asarray(m)
             l=counts@wealth(sign*z,m)
             if mode=='whole':l+=missing[:,None]*np.log(.05)
-            if mode=='local':
+            if mode in ('local','invalid'):
                 v=np.where(sign>0,lower,upper)
+                if mode=='invalid':
+                    v[:,0]=(x+ld-1)/2
+                    v[:,2]=1-ld
                 l+=bad@(wealth(sign*v,m)-wealth(sign*z,m))
             # Replace fourth guard's zero with observed B20 events.
             for number,v in [(av,.6525/4),(bv,-.2475/4)]:
@@ -133,6 +137,7 @@ def simulate(i,name,n,w=1,u=.75,d=.7125,shock=.01,loss='none',stress=False):
     if stress:pos=rng.binomial(total,.5)
     modes=['complete'] if loss=='none' else ['recovered','whole','delete']
     if loss in ['C','Ppair','B','difficult','cluster']:modes+=['local']
+    if loss=='C':modes+=['invalid']
     return [decision(m) for m in modes]
 def main():
     scenarios=dict(negative=dict(w=-.25),null=dict(w=0),small=dict(w=.1),partial=dict(w=.25),
