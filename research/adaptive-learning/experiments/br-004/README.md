@@ -1,5 +1,7 @@
 # BR-004 · A test can pass while a defect survives
 
+[Explore the standalone report](report.html)
+
 **Methodological audit complete. Behavioral reproduction inconclusive. Referee concern sustained.** [Plan](PLAN.md) · [Inputs](SOURCE-MANIFEST.json) · [Scout](SCOUT.md) · [Execution](RESULTS.md) · [Audit](AUDIT.md) · [Assessment](ASSESSMENT.md) · [Referee](REFEREE.md) · [Ideas](IDEAS.md) · [Strategy](STRATEGY.md) · [Replay](REPRODUCE.md)
 
 [The Memory Trap v1](https://arxiv.org/pdf/2611.07554) studies scripted formation, then automatic history delivery. Its autonomy experiments vary permission and priority (pp.4–5, B.1). Feedback experiments vary kindness and rigor (pp.5–7, B.2). The authors distinguish excessive scope in writing from excessive use of an accurate record (§2). The test block does not decompose these. Appendix C warns about scripted short histories, model concentration and deployment prevalence. Appendix E examples are illustrative. No mechanism inferred from human similarity or textual explanations.

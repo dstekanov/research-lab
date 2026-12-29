@@ -1,5 +1,7 @@
 # Four worlds, one failing check
 
+[Explore the standalone report](report.html)
+
 **Synthetic development examples only.** [Frozen desk test](DESIGN.md) · [Visible views](views.json) · [Separate scorer key](key.json) · [Results](checks.json) · [Deterministic code](check.py) · [Priority challenge](../../reviews/transfer/README.md). Run python3 check.py --check here. Only a single serialized view could be presented in future. The report, source tree, sibling views and scorer are private to the design exercise.
 
 A fully paid account formerly recovered. The visible test expects ACTIVE and sees SUSPENDED. Before disclosure, the only justified disposition is to defer and request the authenticated binding. After disclosure the following are complete counterfactual alternatives for this one family.
