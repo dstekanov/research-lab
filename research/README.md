@@ -13,7 +13,8 @@ Workflow, scientific outcome, referee ruling and owner decision are separate. A 
 | [BR-001](adaptive-learning/experiments/br-001/README.md) | — | How does context change the influence of surprise on the next prediction? | COMPLETE | PARTIAL REPRODUCTION | CONCERN | BRANCHED |
 | [BR-002](adaptive-learning/experiments/br-002/README.md) | BR-001 | Does excluding updates after oddballs alter the estimated interaction between surprise and context? | COMPLETE | INCONCLUSIVE | READY | AWAITING OWNER |
 | [BR-003A](adaptive-learning/experiments/br-003a/README.md) | BR-001 | Can an agent revise beliefs through experience with persistent memory without a programmed strategy or cognitive instructions? | COMPLETE | OPEN QUESTION | READY | AWAITING OWNER |
-| [BR-003B](adaptive-learning/experiments/br-003a/PROPOSED-BENCHMARK.md) | BR-003A | Does access to persistent memory help agents separate transient surprises from lasting changes? | PROPOSED | UNTESTED | PENDING | AWAITING OWNER |
+| [BR-003B](adaptive-learning/experiments/br-003a/PROPOSED-BENCHMARK.md) | BR-003A | Does access to persistent memory help agents separate transient surprises from lasting changes? | PROPOSED | UNTESTED | PENDING | DEFERRED |
+| [BR-004](adaptive-learning/experiments/br-004/README.md) | BR-003A | How much of the reported transfer from legitimate stale-test repair to masking product defects can be reproduced from released evidence without new model calls? | COMPLETE | INCONCLUSIVE | CONCERN | AWAITING OWNER |
 
 ## Engineering
 
