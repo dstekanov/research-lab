@@ -42,3 +42,4 @@
 - 2026-12-27T22:46:41Z · Local proposal verification · BR-003B replay at b5f9899 passed offline with 103 tests passed and three live checks skipped. [Details](sessions/2026-12-27.md). No queue change. Independent reviews pending.
 
 - 2026-12-28T01:57:50Z · BR-003B · [Independent design review](sessions/2026-12-28.md) and [H5 priority challenge](proposals/br-003b/h5-review/NOVELTY.md). DESIGN REVISION. PROPOSED / UNTESTED / PENDING / AWAITING OWNER. Local preparation only.
+- 2026-12-29T18:13:47Z · BR-003B · Owner deferred the untested proposal. [Review and findings](reviews/2026-12-29/README.md). No queue transition.

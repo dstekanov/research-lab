@@ -1,0 +1,3180 @@
+[
+  {
+    "work_id": "W001",
+    "canonical": "https://arxiv.org/abs/2605.12978",
+    "title": "Useful Memories Become Faulty When Continuously Updated by LLMs",
+    "evidence": {
+      "parent": {
+        "id": "S01",
+        "identifier": "arXiv:2605.12978v2",
+        "url": "https://arxiv.org/abs/2605.12978v2",
+        "sha256": "625564a6dcf7fa672cfaca5e004e7a19caeaf43a5a02a2b66ac12cb142867770",
+        "location": "PDF pp. 5, 7, 9–10 and 12, §4.2 and Fig. 5, memory ablations",
+        "verification": "methods and results",
+        "publication_type": "NeurIPS 2026 poster, conference listing confirmed"
+      },
+      "v2": {
+        "id": "S01",
+        "url": "https://arxiv.org/abs/2605.12978v2",
+        "sha256": "625564a6dcf7fa672cfaca5e004e7a19caeaf43a5a02a2b66ac12cb142867770",
+        "locator": "pp. 4–5, Tables 2–4, App. B",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S01",
+        "url": "https://arxiv.org/abs/2605.12978v2",
+        "sha256": "625564a6dcf7fa672cfaca5e004e7a19caeaf43a5a02a2b66ac12cb142867770",
+        "locator": "pp. 4–5, Tables 2–4, App. B",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      },
+      "patch": {
+        "id": "2605.12978",
+        "key": "Workflow",
+        "url": "https://arxiv.org/abs/2605.12978",
+        "locator": "App. I.1, Tables 15–16",
+        "depth": "methods and results / preprint",
+        "boundary": "Demonstration-derived consolidation. Single run. No spontaneous rival pair."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W002",
+    "canonical": "https://arxiv.org/abs/2605.06527",
+    "title": "STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?",
+    "evidence": {
+      "parent": {
+        "id": "S02",
+        "identifier": "arXiv:2605.06527v1",
+        "url": "https://arxiv.org/abs/2605.06527v1",
+        "sha256": "388f71f1eb952e7d7e7b19c2f25bfc744c47efa8ee00a548093b949432495109",
+        "location": "PDF pp. 6–7 Table 2, §5, App. E.1 pp. 27–28 and F pp. 35–37",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint, CoRR listing confirmed"
+      },
+      "v2": {
+        "id": "S02",
+        "url": "https://arxiv.org/abs/2605.06527v1",
+        "sha256": "388f71f1eb952e7d7e7b19c2f25bfc744c47efa8ee00a548093b949432495109",
+        "locator": "pp. 6–7 Table 2, App. E.1 and F. srcS02 lines 184–198",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S02",
+        "url": "https://arxiv.org/abs/2605.06527v1",
+        "sha256": "388f71f1eb952e7d7e7b19c2f25bfc744c47efa8ee00a548093b949432495109",
+        "locator": "pp. 6–7 Table 2, App. E.1 and F. srcS02 lines 184–198",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W003",
+    "canonical": "https://arxiv.org/abs/2609.29144",
+    "title": "Task-Specific Agent Memory For Continual Learning",
+    "evidence": {
+      "parent": {
+        "id": "S03",
+        "identifier": "arXiv:2609.29144v2",
+        "url": "https://arxiv.org/abs/2609.29144v2",
+        "sha256": "181680ab32e2698ea4bc9b9a5df0ac883274b07c004e98dfc6a7484264374e5b",
+        "location": "PDF Fig. 1, §§5.3–5.4 and Tables 3–4, 7",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S03",
+        "url": "https://arxiv.org/abs/2609.29144v2",
+        "sha256": "181680ab32e2698ea4bc9b9a5df0ac883274b07c004e98dfc6a7484264374e5b",
+        "locator": "pp. 3, 8–9 Table 3 and adjoining paragraph",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S03",
+        "url": "https://arxiv.org/abs/2609.29144v2",
+        "sha256": "181680ab32e2698ea4bc9b9a5df0ac883274b07c004e98dfc6a7484264374e5b",
+        "locator": "2609.29144v2 Fig. 1 p. 2, pp. 3, 8–9 Table 3",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W004",
+    "canonical": "https://arxiv.org/abs/2610.09008",
+    "title": "Whose Memory Is It? Scope-Aware Commit Rules for Long-Term LLM Memory",
+    "evidence": {
+      "parent": {
+        "id": "S04",
+        "identifier": "arXiv:2610.09008v1",
+        "url": "https://arxiv.org/abs/2610.09008v1",
+        "sha256": "e7c1d791803c92507039cba8994d335109abc29ac1be3c9bfc52d4d84891eee0",
+        "location": "PDF §3 pp. 4–5, Fig. 2 and Tables 2–3, 5",
+        "verification": "methods and results",
+        "publication_type": "NeurIPS 2026 LP4FM workshop poster confirmed"
+      },
+      "v2": {
+        "id": "S04",
+        "url": "https://arxiv.org/abs/2610.09008v1",
+        "sha256": "e7c1d791803c92507039cba8994d335109abc29ac1be3c9bfc52d4d84891eee0",
+        "locator": "pp. 4, 7–8 Tables 1–2",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S04",
+        "url": "https://arxiv.org/abs/2610.09008v1",
+        "sha256": "e7c1d791803c92507039cba8994d335109abc29ac1be3c9bfc52d4d84891eee0",
+        "locator": "pp. 4, 7–8 Tables 1–2",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W005",
+    "canonical": "https://doi.org/10.1038/s41467-026-74357-6",
+    "title": "Hippocampo-neocortical interaction as compressive retrieval-augmented generation",
+    "evidence": {
+      "parent": {
+        "id": "S05",
+        "identifier": "10.1038/s41467-026-74357-6",
+        "url": "https://doi.org/10.1038/s41467-026-74357-6",
+        "sha256": "c73a8580891b724a78eae73836cee93a94b57e160f61035ca8058316555cc3d3",
+        "location": "Results, Modelling consolidation and forgetting and Fig. 5. Methods, Consolidation of reconstructed episodes",
+        "verification": "methods and results",
+        "publication_type": "Journal article, Nature communications"
+      },
+      "v2": {
+        "id": "S05",
+        "url": "https://doi.org/10.1038/s41467-026-74357-6",
+        "sha256": "c73a8580891b724a78eae73836cee93a94b57e160f61035ca8058316555cc3d3",
+        "locator": "Results, Modelling consolidation and forgetting and Fig. 5. Methods, Consolidation of reconstructed episodes",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S05",
+        "url": "https://doi.org/10.1038/s41467-026-74357-6",
+        "sha256": "c73a8580891b724a78eae73836cee93a94b57e160f61035ca8058316555cc3d3",
+        "locator": "Results, Modelling consolidation and forgetting and Fig. 5. Methods, Consolidation of reconstructed episodes",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W006",
+    "canonical": "https://doi.org/10.1016/j.neuroimage.2026.121898",
+    "title": "To update or to separate: Neural signatures and consequences of latent cause inference in episodic memory",
+    "evidence": {
+      "parent": {
+        "id": "S06",
+        "identifier": "10.1016/j.neuroimage.2026.121898",
+        "url": "https://doi.org/10.1016/j.neuroimage.2026.121898",
+        "sha256": "7adaba9cc423db1e0f5debc38c74fe529c32fdcc6ae2eb2d18b51affd9fad0e3",
+        "location": "Abstract (PMID 41933851)",
+        "verification": "abstract",
+        "publication_type": "Journal article, NeuroImage"
+      },
+      "v2": {
+        "id": "S06",
+        "url": "https://doi.org/10.1016/j.neuroimage.2026.121898",
+        "sha256": "7adaba9cc423db1e0f5debc38c74fe529c32fdcc6ae2eb2d18b51affd9fad0e3",
+        "locator": "Abstract (PMID 41933851)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S06",
+        "url": "https://doi.org/10.1016/j.neuroimage.2026.121898",
+        "sha256": "7adaba9cc423db1e0f5debc38c74fe529c32fdcc6ae2eb2d18b51affd9fad0e3",
+        "locator": "Abstract (PMID 41933851)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W007",
+    "canonical": "https://doi.org/10.1038/s41562-026-02533-1",
+    "title": "Fluctuations in arousal reflect latent state transitions that facilitate behavioural optimization",
+    "evidence": {
+      "parent": {
+        "id": "S07",
+        "identifier": "10.1038/s41562-026-02533-1",
+        "url": "https://doi.org/10.1038/s41562-026-02533-1",
+        "sha256": "47eb46a602dffeef9354b5160bd88bd060945e395e4cc2122ea6f85d27295013",
+        "location": "Methods, Task design (blocks 3–4). Results, Participants bidirectionally modulated learning and its EEG and pupil figure",
+        "verification": "methods and results",
+        "publication_type": "Journal article, Nature human behaviour"
+      },
+      "v2": {
+        "id": "S07",
+        "url": "https://doi.org/10.1038/s41562-026-02533-1",
+        "sha256": "47eb46a602dffeef9354b5160bd88bd060945e395e4cc2122ea6f85d27295013",
+        "locator": "Methods, Task design (blocks 3–4). Results, Participants bidirectionally modulated learning and its EEG and pupil figure",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S07",
+        "url": "https://doi.org/10.1038/s41562-026-02533-1",
+        "sha256": "47eb46a602dffeef9354b5160bd88bd060945e395e4cc2122ea6f85d27295013",
+        "locator": "Methods, Task design (blocks 3–4). Results, Participants bidirectionally modulated learning and its EEG and pupil figure",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W008",
+    "canonical": "https://arxiv.org/abs/2604.16988",
+    "title": "In-Context Learning Under Regime Change",
+    "evidence": {
+      "parent": {
+        "id": "S08",
+        "identifier": "arXiv:2604.16988v1",
+        "url": "https://arxiv.org/abs/2604.16988v1",
+        "sha256": "4941cec462779054d6af29039007ddf0515fd9db5497d043a13e10f66baacf72",
+        "location": "PDF pp. 7–8 synthetic tasks, p. 13 limitations",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S08",
+        "url": "https://arxiv.org/abs/2604.16988v1",
+        "sha256": "4941cec462779054d6af29039007ddf0515fd9db5497d043a13e10f66baacf72",
+        "locator": "PDF pp. 7–8 synthetic tasks, p. 13 limitations",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S08",
+        "url": "https://arxiv.org/abs/2604.16988v1",
+        "sha256": "4941cec462779054d6af29039007ddf0515fd9db5497d043a13e10f66baacf72",
+        "locator": "PDF pp. 7–8 synthetic tasks, p. 13 limitations",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W009",
+    "canonical": "https://arxiv.org/abs/2610.25950",
+    "title": "AdaExploreBench: Benchmarking LLM Agents for Proactive Exploration and Test-time Adaptation in Evolving Environments",
+    "evidence": {
+      "parent": {
+        "id": "S09",
+        "identifier": "arXiv:2610.25950v1",
+        "url": "https://arxiv.org/abs/2610.25950v1",
+        "sha256": "2a994f1433f843bced87b2d9c96a4a9ea7bb7a1e61dbaf4d0a24ba8fd3378a26",
+        "location": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S09",
+        "url": "https://arxiv.org/abs/2610.25950v1",
+        "sha256": "2a994f1433f843bced87b2d9c96a4a9ea7bb7a1e61dbaf4d0a24ba8fd3378a26",
+        "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S09",
+        "url": "https://arxiv.org/abs/2610.25950v1",
+        "sha256": "2a994f1433f843bced87b2d9c96a4a9ea7bb7a1e61dbaf4d0a24ba8fd3378a26",
+        "locator": "PDF Tables 2, 10–11 and 16, Fig. 16 pp. 37–40 default runtime prompt",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W010",
+    "canonical": "https://arxiv.org/abs/2609.05441",
+    "title": "Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools",
+    "evidence": {
+      "parent": {
+        "id": "S10",
+        "identifier": "arXiv:2609.05441v2",
+        "url": "https://arxiv.org/abs/2609.05441v2",
+        "sha256": "1b014472dcb2704ff5977985bb965aff6ae1fff2bb67be47c388391615c2ade2",
+        "location": "PDF pp. 6–10, Tables 10–12, App. A p. 34",
+        "verification": "methods and results",
+        "publication_type": "preprint, under review per authors"
+      },
+      "v2": {
+        "id": "S10",
+        "url": "https://arxiv.org/abs/2609.05441v2",
+        "sha256": "1b014472dcb2704ff5977985bb965aff6ae1fff2bb67be47c388391615c2ade2",
+        "locator": "p. 29 Table 12, MERIT lines 137–155",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S10",
+        "url": "https://arxiv.org/abs/2609.05441v2",
+        "sha256": "1b014472dcb2704ff5977985bb965aff6ae1fff2bb67be47c388391615c2ade2",
+        "locator": "2609.05441v2 Table 12 p. 29 and MERIT lines 137–155",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      },
+      "patch": {
+        "id": "2609.05441",
+        "key": "Order",
+        "url": "https://arxiv.org/abs/2609.05441",
+        "locator": "§6.4, Table 12",
+        "depth": "methods and results / preprint",
+        "boundary": "Presentation control, no intervention on self-generated alternatives."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W011",
+    "canonical": "https://doi.org/10.7554/elife.46975",
+    "title": "Statistical context dictates the relationship between feedback-related EEG signals and learning",
+    "evidence": {
+      "parent": {
+        "id": "S11",
+        "identifier": "10.7554/elife.46975",
+        "url": "https://doi.org/10.7554/elife.46975",
+        "sha256": "9ca896e64fb1384923ac8ca960326e4d465627e8702b16d1d9fe6180894c33b4",
+        "location": "Methods, Cannon task and Behavioral analysis. Results, Fig. 2 and its first supplement",
+        "verification": "methods and results",
+        "publication_type": "Journal article, eLife"
+      },
+      "v2": {
+        "id": "S11",
+        "url": "https://doi.org/10.7554/elife.46975",
+        "sha256": "9ca896e64fb1384923ac8ca960326e4d465627e8702b16d1d9fe6180894c33b4",
+        "locator": "Methods, Cannon task and Behavioral analysis. Results, Fig. 2 and its first supplement",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S11",
+        "url": "https://doi.org/10.7554/elife.46975",
+        "sha256": "9ca896e64fb1384923ac8ca960326e4d465627e8702b16d1d9fe6180894c33b4",
+        "locator": "Methods, Cannon task and Behavioral analysis. Results, Fig. 2 and its first supplement",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W012",
+    "canonical": "https://arxiv.org/abs/0710.3742",
+    "title": "Bayesian Online Changepoint Detection",
+    "evidence": {
+      "parent": {
+        "id": "S12",
+        "identifier": "arXiv:0710.3742v1",
+        "url": "https://arxiv.org/abs/0710.3742v1",
+        "sha256": "b88ebb53033d361fe4b1feeca819a1b39a17dfb29f694d6ac2b71ed6a9fcde6f",
+        "location": "PDF Fig. 1, Algorithm 1 p. 3 and Figs. 2–3",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S12",
+        "url": "https://arxiv.org/abs/0710.3742v1",
+        "sha256": "b88ebb53033d361fe4b1feeca819a1b39a17dfb29f694d6ac2b71ed6a9fcde6f",
+        "locator": "PDF Fig. 1, Algorithm 1 p. 3 and Figs. 2–3",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S12",
+        "url": "https://arxiv.org/abs/0710.3742v1",
+        "sha256": "b88ebb53033d361fe4b1feeca819a1b39a17dfb29f694d6ac2b71ed6a9fcde6f",
+        "locator": "PDF Fig. 1, Algorithm 1 p. 3 and Figs. 2–3",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W013",
+    "canonical": "https://doi.org/10.1162/neco_a_00007",
+    "title": "Bayesian online learning of the hazard rate in change-point problems",
+    "evidence": {
+      "parent": {
+        "id": "S13",
+        "identifier": "10.1162/neco_a_00007",
+        "url": "https://doi.org/10.1162/neco_a_00007",
+        "sha256": "97fe336070ec1c9db2b7614a4d0ed14737766254203773af2e605446e59fda63",
+        "location": "Abstract (PMID 20569174)",
+        "verification": "abstract",
+        "publication_type": "Journal article, Neural computation"
+      },
+      "v2": {
+        "id": "S13",
+        "url": "https://doi.org/10.1162/neco_a_00007",
+        "sha256": "97fe336070ec1c9db2b7614a4d0ed14737766254203773af2e605446e59fda63",
+        "locator": "Abstract (PMID 20569174)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S13",
+        "url": "https://doi.org/10.1162/neco_a_00007",
+        "sha256": "97fe336070ec1c9db2b7614a4d0ed14737766254203773af2e605446e59fda63",
+        "locator": "Abstract (PMID 20569174)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W014",
+    "canonical": "https://doi.org/10.1371/journal.pcbi.1003150",
+    "title": "A mixture of delta-rules approximation to bayesian inference in change-point problems",
+    "evidence": {
+      "parent": {
+        "id": "S14",
+        "identifier": "10.1371/journal.pcbi.1003150",
+        "url": "https://doi.org/10.1371/journal.pcbi.1003150",
+        "sha256": "97fe336070ec1c9db2b7614a4d0ed14737766254203773af2e605446e59fda63",
+        "location": "Abstract (PMID 23935472)",
+        "verification": "abstract",
+        "publication_type": "Journal article, PLoS computational biology"
+      },
+      "v2": {
+        "id": "S14",
+        "url": "https://doi.org/10.1371/journal.pcbi.1003150",
+        "sha256": "97fe336070ec1c9db2b7614a4d0ed14737766254203773af2e605446e59fda63",
+        "locator": "Abstract (PMID 23935472)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S14",
+        "url": "https://doi.org/10.1371/journal.pcbi.1003150",
+        "sha256": "97fe336070ec1c9db2b7614a4d0ed14737766254203773af2e605446e59fda63",
+        "locator": "Abstract (PMID 23935472)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W015",
+    "canonical": "https://doi.org/10.1038/nn1954",
+    "title": "Learning the value of information in an uncertain world",
+    "evidence": {
+      "parent": {
+        "id": "S15",
+        "identifier": "10.1038/nn1954",
+        "url": "https://doi.org/10.1038/nn1954",
+        "sha256": "d1dab211444317d7355299937dc8acc032c7e933a10e714d4a743e3466d5ec0e",
+        "location": "Abstract (PMID 17676057)",
+        "verification": "abstract",
+        "publication_type": "Journal article, Nature neuroscience"
+      },
+      "v2": {
+        "id": "S15",
+        "url": "https://doi.org/10.1038/nn1954",
+        "sha256": "d1dab211444317d7355299937dc8acc032c7e933a10e714d4a743e3466d5ec0e",
+        "locator": "Abstract (PMID 17676057)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S15",
+        "url": "https://doi.org/10.1038/nn1954",
+        "sha256": "d1dab211444317d7355299937dc8acc032c7e933a10e714d4a743e3466d5ec0e",
+        "locator": "Abstract (PMID 17676057)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W016",
+    "canonical": "https://doi.org/10.1098/rstb.2016.0049",
+    "title": "Complementary learning systems within the hippocampus: a neural network modelling approach to reconciling episodic memory with statistical learning",
+    "evidence": {
+      "parent": {
+        "id": "S16",
+        "identifier": "10.1098/rstb.2016.0049",
+        "url": "https://doi.org/10.1098/rstb.2016.0049",
+        "sha256": "b7a27ec48fd826afe66ca944b4038d1628eaf1fe6f5d43557a1416cb0e24c166",
+        "location": "Abstract (PMID 27872368)",
+        "verification": "abstract",
+        "publication_type": "Journal article, Philosophical transactions of the Royal Society of London. Series B, Biological sciences"
+      },
+      "v2": {
+        "id": "S16",
+        "url": "https://doi.org/10.1098/rstb.2016.0049",
+        "sha256": "b7a27ec48fd826afe66ca944b4038d1628eaf1fe6f5d43557a1416cb0e24c166",
+        "locator": "Abstract (PMID 27872368)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S16",
+        "url": "https://doi.org/10.1098/rstb.2016.0049",
+        "sha256": "b7a27ec48fd826afe66ca944b4038d1628eaf1fe6f5d43557a1416cb0e24c166",
+        "locator": "Abstract (PMID 27872368)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W017",
+    "canonical": "https://doi.org/10.1073/pnas.1611835114",
+    "title": "Overcoming catastrophic forgetting in neural networks",
+    "evidence": {
+      "parent": {
+        "id": "S17",
+        "identifier": "10.1073/pnas.1611835114",
+        "url": "https://doi.org/10.1073/pnas.1611835114",
+        "sha256": "8aef04c9e942c94800712f21967b89e59af7a94b4d3b786e676ada3e9017b4ea",
+        "location": "Abstract (PMID 28292907)",
+        "verification": "abstract",
+        "publication_type": "Journal article, Proceedings of the National Academy of Sciences of the United States of America"
+      },
+      "v2": {
+        "id": "S17",
+        "url": "https://doi.org/10.1073/pnas.1611835114",
+        "sha256": "8aef04c9e942c94800712f21967b89e59af7a94b4d3b786e676ada3e9017b4ea",
+        "locator": "Abstract (PMID 28292907)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S17",
+        "url": "https://doi.org/10.1073/pnas.1611835114",
+        "sha256": "8aef04c9e942c94800712f21967b89e59af7a94b4d3b786e676ada3e9017b4ea",
+        "locator": "Abstract (PMID 28292907)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W018",
+    "canonical": "https://doi.org/10.1038/35021052",
+    "title": "Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval",
+    "evidence": {
+      "parent": {
+        "id": "S18",
+        "identifier": "10.1038/35021052",
+        "url": "https://doi.org/10.1038/35021052",
+        "sha256": "cf1dfab73192f867e5775875763b6acdafca22b02d2900e207e967271fd492cf",
+        "location": "Abstract (PMID 10963596)",
+        "verification": "abstract",
+        "publication_type": "Journal article, Nature"
+      },
+      "v2": {
+        "id": "S18",
+        "url": "https://doi.org/10.1038/35021052",
+        "sha256": "cf1dfab73192f867e5775875763b6acdafca22b02d2900e207e967271fd492cf",
+        "locator": "Abstract (PMID 10963596)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S18",
+        "url": "https://doi.org/10.1038/35021052",
+        "sha256": "cf1dfab73192f867e5775875763b6acdafca22b02d2900e207e967271fd492cf",
+        "locator": "Abstract (PMID 10963596)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W019",
+    "canonical": "https://doi.org/10.1038/s41586-021-04129-3",
+    "title": "Contextual inference underlies the learning of sensorimotor repertoires",
+    "evidence": {
+      "parent": {
+        "id": "S19",
+        "identifier": "10.1038/s41586-021-04129-3",
+        "url": "https://doi.org/10.1038/s41586-021-04129-3",
+        "sha256": "66001efa602cdf3c4f82e88a4e6ec77cde7328f26e1f6111efb8fbf43feb12b4",
+        "location": "Abstract (PMID 34819674)",
+        "verification": "abstract",
+        "publication_type": "Journal article, Nature"
+      },
+      "v2": {
+        "id": "S19",
+        "url": "https://doi.org/10.1038/s41586-021-04129-3",
+        "sha256": "66001efa602cdf3c4f82e88a4e6ec77cde7328f26e1f6111efb8fbf43feb12b4",
+        "locator": "Abstract (PMID 34819674)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S19",
+        "url": "https://doi.org/10.1038/s41586-021-04129-3",
+        "sha256": "66001efa602cdf3c4f82e88a4e6ec77cde7328f26e1f6111efb8fbf43feb12b4",
+        "locator": "Abstract (PMID 34819674)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W020",
+    "canonical": "https://doi.org/10.7554/elife.23763",
+    "title": "The computational nature of memory modification",
+    "evidence": {
+      "parent": {
+        "id": "S20",
+        "identifier": "10.7554/elife.23763",
+        "url": "https://doi.org/10.7554/elife.23763",
+        "sha256": "51f98f64bd82d5e75ff4e6a5cf93c2c65cb908128981890b13a8d52b41660099",
+        "location": "Results, A latent cause theory and Understanding extinction and recovery. Methods, Simulation parameters",
+        "verification": "methods and results",
+        "publication_type": "Journal article, eLife"
+      },
+      "v2": {
+        "id": "S20",
+        "url": "https://doi.org/10.7554/elife.23763",
+        "sha256": "51f98f64bd82d5e75ff4e6a5cf93c2c65cb908128981890b13a8d52b41660099",
+        "locator": "Results, A latent cause theory and Understanding extinction and recovery. Methods, Simulation parameters",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S20",
+        "url": "https://doi.org/10.7554/elife.23763",
+        "sha256": "51f98f64bd82d5e75ff4e6a5cf93c2c65cb908128981890b13a8d52b41660099",
+        "locator": "Results, A latent cause theory and Understanding extinction and recovery. Methods, Simulation parameters",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W021",
+    "canonical": "https://doi.org/10.64898/2026.09.09.750332",
+    "title": "The Reuse-and-Append Memory Principle: Application to Latent Cause Inference",
+    "evidence": {
+      "parent": {
+        "id": "S21",
+        "identifier": "10.64898/2026.09.09.750332",
+        "url": "https://doi.org/10.64898/2026.09.09.750332",
+        "sha256": "6eb4491cfda1865cb25c8a4943531eb538e23f5d1246e7dd054b035a307487a7",
+        "location": "Abstract (Europe PMC PPR1319965)",
+        "verification": "abstract",
+        "publication_type": "preprint, indexed in Europe PMC"
+      },
+      "v2": {
+        "id": "S21",
+        "url": "https://doi.org/10.64898/2026.09.09.750332",
+        "sha256": "6eb4491cfda1865cb25c8a4943531eb538e23f5d1246e7dd054b035a307487a7",
+        "locator": "Abstract (Europe PMC PPR1319965)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S21",
+        "url": "https://doi.org/10.64898/2026.09.09.750332",
+        "sha256": "6eb4491cfda1865cb25c8a4943531eb538e23f5d1246e7dd054b035a307487a7",
+        "locator": "Abstract (Europe PMC PPR1319965)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W022",
+    "canonical": "https://doi.org/10.1038/s41562-023-01799-z",
+    "title": "A generative model of memory construction and consolidation",
+    "evidence": {
+      "parent": {
+        "id": "S22",
+        "identifier": "10.1038/s41562-023-01799-z",
+        "url": "https://doi.org/10.1038/s41562-023-01799-z",
+        "sha256": "c2d920b813a69f44e2259437838e62343c597a7be341b15d5c115f90b260208f",
+        "location": "Abstract (PMID 38242925)",
+        "verification": "abstract",
+        "publication_type": "Journal article, Nature human behaviour"
+      },
+      "v2": {
+        "id": "S22",
+        "url": "https://doi.org/10.1038/s41562-023-01799-z",
+        "sha256": "c2d920b813a69f44e2259437838e62343c597a7be341b15d5c115f90b260208f",
+        "locator": "Abstract (PMID 38242925)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S22",
+        "url": "https://doi.org/10.1038/s41562-023-01799-z",
+        "sha256": "c2d920b813a69f44e2259437838e62343c597a7be341b15d5c115f90b260208f",
+        "locator": "Abstract (PMID 38242925)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W023",
+    "canonical": "https://doi.org/10.1016/j.neubiorev.2021.06.024",
+    "title": "Adaptive learning is structure learning in time",
+    "evidence": {
+      "parent": {
+        "id": "S23",
+        "identifier": "10.1016/j.neubiorev.2021.06.024",
+        "url": "https://doi.org/10.1016/j.neubiorev.2021.06.024",
+        "sha256": "cc52fe1d02de9166df470543bab143f27b679424e1105b9d9f25290de927c9fc",
+        "location": "Abstract (PMID 34144114)",
+        "verification": "abstract",
+        "publication_type": "Journal article, Neuroscience and biobehavioral reviews"
+      },
+      "v2": {
+        "id": "S23",
+        "url": "https://doi.org/10.1016/j.neubiorev.2021.06.024",
+        "sha256": "cc52fe1d02de9166df470543bab143f27b679424e1105b9d9f25290de927c9fc",
+        "locator": "Abstract (PMID 34144114)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S23",
+        "url": "https://doi.org/10.1016/j.neubiorev.2021.06.024",
+        "sha256": "cc52fe1d02de9166df470543bab143f27b679424e1105b9d9f25290de927c9fc",
+        "locator": "Abstract (PMID 34144114)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W024",
+    "canonical": "https://arxiv.org/abs/2509.21224",
+    "title": "What Do LLM Agents Do When Left Alone? Evidence of Spontaneous Meta-Cognitive Patterns",
+    "evidence": {
+      "parent": {
+        "id": "S24",
+        "identifier": "arXiv:2509.21224v1",
+        "url": "https://arxiv.org/abs/2509.21224v1",
+        "sha256": "4c918894280208227fb4e9e4467f504056720b840fe0afde0a5ca840e5641441",
+        "location": "PDF Fig. 1, Box 1 p. 4, Table 1 and pp. 7–8 case descriptions",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint, ICLR 2026 submission withdrawn on OpenReview"
+      },
+      "v2": {
+        "id": "S24",
+        "url": "https://arxiv.org/abs/2509.21224v1",
+        "sha256": "4c918894280208227fb4e9e4467f504056720b840fe0afde0a5ca840e5641441",
+        "locator": "PDF Fig. 1, Box 1 p. 4, Table 1 and pp. 7–8 case descriptions",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S24",
+        "url": "https://arxiv.org/abs/2509.21224v1",
+        "sha256": "4c918894280208227fb4e9e4467f504056720b840fe0afde0a5ca840e5641441",
+        "locator": "2509.21224v1 pp. 3–4 Box 1",
+        "depth": "parent methods and results extraction only",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W025",
+    "canonical": "https://arxiv.org/abs/2611.12412",
+    "title": "Unprompted coordination through shared memory in LLM agents: a locked two-implementation replication and extension",
+    "evidence": {
+      "parent": {
+        "id": "S25",
+        "identifier": "arXiv:2611.12412v2",
+        "url": "https://arxiv.org/abs/2611.12412v2",
+        "sha256": "78e62a4b25f0f1a677f72ef4a197f863fcb0a4b783d239edc0ebc0b015cf80c8",
+        "location": "PDF pp. 3, 5 store and prompt, Table 2 and §7 pp. 9–13 clause ablation",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S25",
+        "url": "https://arxiv.org/abs/2611.12412v2",
+        "sha256": "78e62a4b25f0f1a677f72ef4a197f863fcb0a4b783d239edc0ebc0b015cf80c8",
+        "locator": "PDF pp. 3, 5 store and prompt, Table 2 and §7 pp. 9–13 clause ablation",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S25",
+        "url": "https://arxiv.org/abs/2611.12412v2",
+        "sha256": "78e62a4b25f0f1a677f72ef4a197f863fcb0a4b783d239edc0ebc0b015cf80c8",
+        "locator": "2611.12412v2 p. 1 summary and workspace-reminder ablation",
+        "depth": "parent methods and results extraction only",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W026",
+    "canonical": "https://arxiv.org/abs/2608.04003",
+    "title": "PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents",
+    "evidence": {
+      "parent": {
+        "id": "S26",
+        "identifier": "arXiv:2608.04003v1",
+        "url": "https://arxiv.org/abs/2608.04003v1",
+        "sha256": "12fd35dffe14cb65032e1e193c9fd7a649bd2a5648fcd2d47b6d5bf8fa5a9457",
+        "location": "PDF Tables 2–3 and 10, p. 10 interventions and App. E.1 p. 32",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint, ICLR 2027 submission on OpenReview"
+      },
+      "v2": {
+        "id": "S26",
+        "url": "https://arxiv.org/abs/2608.04003v1",
+        "sha256": "12fd35dffe14cb65032e1e193c9fd7a649bd2a5648fcd2d47b6d5bf8fa5a9457",
+        "locator": "p. 32 App. E.1, srcS26 task.yaml last judge_rubric",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S26",
+        "url": "https://arxiv.org/abs/2608.04003v1",
+        "sha256": "12fd35dffe14cb65032e1e193c9fd7a649bd2a5648fcd2d47b6d5bf8fa5a9457",
+        "locator": "2608.04003v1 E.1 p. 32 and srcS26 task fixture end",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W027",
+    "canonical": "https://arxiv.org/abs/2611.34400",
+    "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
+    "evidence": {
+      "parent": {
+        "id": "S27",
+        "identifier": "arXiv:2611.34400v2",
+        "url": "https://arxiv.org/abs/2611.34400v2",
+        "sha256": "695ef9d11d48fa22f06eb64a4d6ae3b4e6f4b2ddc777502211c6c3dbe1ce3464",
+        "location": "PDF pp. 9–11 Tables 2–5 and Table 6 p. 20",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S27",
+        "url": "https://arxiv.org/abs/2611.34400v2",
+        "sha256": "695ef9d11d48fa22f06eb64a4d6ae3b4e6f4b2ddc777502211c6c3dbe1ce3464",
+        "locator": "PDF pp. 9–11 Tables 2–5 and Table 6 p. 20",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S27",
+        "url": "https://arxiv.org/abs/2611.34400v2",
+        "sha256": "695ef9d11d48fa22f06eb64a4d6ae3b4e6f4b2ddc777502211c6c3dbe1ce3464",
+        "locator": "PDF pp. 9–11 Tables 2–5 and Table 6 p. 20",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W028",
+    "canonical": "https://arxiv.org/abs/2612.16519",
+    "title": "Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity",
+    "evidence": {
+      "parent": {
+        "id": "S28",
+        "identifier": "arXiv:2612.16519v1",
+        "url": "https://arxiv.org/abs/2612.16519v1",
+        "sha256": "1486319dbd8c543a4b058dec1a937598e93c3f5cf6b8f2534cda32c2aa07e168",
+        "location": "PDF pp. 2–4 counterfactuals and pp. 22–24 instructions",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S28",
+        "url": "https://arxiv.org/abs/2612.16519v1",
+        "sha256": "1486319dbd8c543a4b058dec1a937598e93c3f5cf6b8f2534cda32c2aa07e168",
+        "locator": "PDF pp. 2–4 counterfactuals and pp. 22–24 instructions",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S28",
+        "url": "https://arxiv.org/abs/2612.16519v1",
+        "sha256": "1486319dbd8c543a4b058dec1a937598e93c3f5cf6b8f2534cda32c2aa07e168",
+        "locator": "PDF pp. 2–4 counterfactuals and pp. 22–24 instructions",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W029",
+    "canonical": "https://arxiv.org/abs/2604.04182",
+    "title": "Comparative reversal learning reveals rigid adaptation in LLMs under non-stationary uncertainty",
+    "evidence": {
+      "parent": {
+        "id": "S29",
+        "identifier": "arXiv:2604.04182v1",
+        "url": "https://arxiv.org/abs/2604.04182v1",
+        "sha256": "5f5cac7f5b7f9d56e574fccadbeaae67cbca06131690ca9c3e7e7c9cb4028ee9",
+        "location": "PDF p. 4 example prompt, p. 7 limitations and Table 2 p. 9",
+        "verification": "methods and results",
+        "publication_type": "IPMU 2026 acceptance reported on arXiv"
+      },
+      "v2": {
+        "id": "S29",
+        "url": "https://arxiv.org/abs/2604.04182v1",
+        "sha256": "5f5cac7f5b7f9d56e574fccadbeaae67cbca06131690ca9c3e7e7c9cb4028ee9",
+        "locator": "pp. 4–5 example prompt and §2.5",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S29",
+        "url": "https://arxiv.org/abs/2604.04182v1",
+        "sha256": "5f5cac7f5b7f9d56e574fccadbeaae67cbca06131690ca9c3e7e7c9cb4028ee9",
+        "locator": "pp. 4–5 example prompt and §2.5",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W030",
+    "canonical": "https://arxiv.org/abs/2609.02265",
+    "title": "CAPTURE: Disentangling Preference Drift from Memory Poisoning in Personalized LLM Agents",
+    "evidence": {
+      "parent": {
+        "id": "S30",
+        "identifier": "arXiv:2609.02265v1",
+        "url": "https://arxiv.org/abs/2609.02265v1",
+        "sha256": "769928465a204bed0129b73315b47819812db64cbba2f29ce3acbc70be1d9554",
+        "location": "PDF pp. 2–3 and 20 gate targets, Tables 1 and 5–7 and App. D",
+        "verification": "methods and results",
+        "publication_type": "preprint, under review per authors"
+      },
+      "v2": {
+        "id": "S30",
+        "url": "https://arxiv.org/abs/2609.02265v1",
+        "sha256": "769928465a204bed0129b73315b47819812db64cbba2f29ce3acbc70be1d9554",
+        "locator": "pp. 2, 4 §3.3",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S30",
+        "url": "https://arxiv.org/abs/2609.02265v1",
+        "sha256": "769928465a204bed0129b73315b47819812db64cbba2f29ce3acbc70be1d9554",
+        "locator": "pp. 2, 4 §3.3",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W031",
+    "canonical": "https://aclanthology.org/2026.nora-1.2/",
+    "title": "Remember, Verify, or Ask? Evaluating Memory Decisions at Reuse Time",
+    "evidence": {
+      "parent": {
+        "id": "S31",
+        "identifier": "ACL:2026.nora-1.2",
+        "url": "https://aclanthology.org/2026.nora-1.2/",
+        "sha256": "70c1f3c4bb811448067befd6419c8b8f200915b94b6d8a2786124dba3e807622",
+        "location": "PDF pp. 3–4 Tables 1 and 3, §6.4, pp. 6–8 and Table 10",
+        "verification": "methods and results",
+        "publication_type": "NORA 2026 workshop paper, ACL Anthology"
+      },
+      "v2": {
+        "id": "S31",
+        "url": "https://aclanthology.org/2026.nora-1.2/",
+        "sha256": "70c1f3c4bb811448067befd6419c8b8f200915b94b6d8a2786124dba3e807622",
+        "locator": "PDF pp. 3–4 Tables 1 and 3, §6.4, pp. 6–8 and Table 10",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S31",
+        "url": "https://aclanthology.org/2026.nora-1.2/",
+        "sha256": "70c1f3c4bb811448067befd6419c8b8f200915b94b6d8a2786124dba3e807622",
+        "locator": "PDF pp. 3–4 Tables 1 and 3, §6.4, pp. 6–8 and Table 10",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W032",
+    "canonical": "https://arxiv.org/abs/2603.23848",
+    "title": "BeliefShift: Benchmarking Temporal Belief Consistency and Opinion Drift in LLM Agents",
+    "evidence": {
+      "parent": {
+        "id": "S32",
+        "identifier": "arXiv:2603.23848v1",
+        "url": "https://arxiv.org/abs/2603.23848v1",
+        "sha256": "4b747a20e5c9b4509486215748c2236cc58b1f1be0688ebe3077d56d1a7da047",
+        "location": "PDF §§4.4, 5.2 and Table 5 pp. 8–10",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S32",
+        "url": "https://arxiv.org/abs/2603.23848v1",
+        "sha256": "4b747a20e5c9b4509486215748c2236cc58b1f1be0688ebe3077d56d1a7da047",
+        "locator": "pp. 7–8 BRA, CRR and Table 4",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S32",
+        "url": "https://arxiv.org/abs/2603.23848v1",
+        "sha256": "4b747a20e5c9b4509486215748c2236cc58b1f1be0688ebe3077d56d1a7da047",
+        "locator": "pp. 7–8 BRA, CRR and Table 4",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W033",
+    "canonical": "https://arxiv.org/abs/2607.26637",
+    "title": "Filesystem-Based Memory for LLM Agents: Organization, Evolution, and Sustainability",
+    "evidence": {
+      "parent": {
+        "id": "S33",
+        "identifier": "arXiv:2607.26637v1",
+        "url": "https://arxiv.org/abs/2607.26637v1",
+        "sha256": "4186ea9a8ca5b5534e644a2a8c36e5594226df440b167093ea406e0e9a9bf42c",
+        "location": "PDF Tables 1–3 pp. 9–11, Fig. 9, App. A pp. 25–26 and 32",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S33",
+        "url": "https://arxiv.org/abs/2607.26637v1",
+        "sha256": "4186ea9a8ca5b5534e644a2a8c36e5594226df440b167093ea406e0e9a9bf42c",
+        "locator": "PDF Tables 1–3 pp. 9–11, Fig. 9, App. A pp. 25–26 and 32",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S33",
+        "url": "https://arxiv.org/abs/2607.26637v1",
+        "sha256": "4186ea9a8ca5b5534e644a2a8c36e5594226df440b167093ea406e0e9a9bf42c",
+        "locator": "2607.26637v1 pp. 5–6 Eq. 2, Apps. A.1/A.5",
+        "depth": "parent methods and results extraction only",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W034",
+    "canonical": "https://arxiv.org/abs/2604.20039",
+    "title": "Separable Pathways for Causal Reasoning: How Architectural Scaffolding Enables Hypothesis-Space Restructuring in LLM Agents",
+    "evidence": {
+      "parent": {
+        "id": "S34",
+        "identifier": "arXiv:2604.20039v1",
+        "url": "https://arxiv.org/abs/2604.20039v1",
+        "sha256": "3ea4bfcee6ac1409232645e47fc5797cda13754a605caf7553b77e77511220c6",
+        "location": "PDF Tables 1, 5–7, App. A.1–A.3 pp. 20–21",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S34",
+        "url": "https://arxiv.org/abs/2604.20039v1",
+        "sha256": "3ea4bfcee6ac1409232645e47fc5797cda13754a605caf7553b77e77511220c6",
+        "locator": "PDF Tables 1, 5–7, App. A.1–A.3 pp. 20–21",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S34",
+        "url": "https://arxiv.org/abs/2604.20039v1",
+        "sha256": "3ea4bfcee6ac1409232645e47fc5797cda13754a605caf7553b77e77511220c6",
+        "locator": "PDF Tables 1, 5–7, App. A.1–A.3 pp. 20–21",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W035",
+    "canonical": "https://arxiv.org/abs/2604.17283",
+    "title": "HorizonBench: Long-Horizon Personalization with Evolving Preferences",
+    "evidence": {
+      "parent": {
+        "id": "S35",
+        "identifier": "arXiv:2604.17283v2",
+        "url": "https://arxiv.org/abs/2604.17283v2",
+        "sha256": "cb0011d801a8a1ec16da721e816e2e47b41ba8164e0abea52c48d0c6eb033f80",
+        "location": "PDF pp. 7–9 Tables 3–4, App. I",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint, LLA 2026 poster and ICLR 2027 submission listed on OpenReview"
+      },
+      "v2": {
+        "id": "S35",
+        "url": "https://arxiv.org/abs/2604.17283v2",
+        "sha256": "cb0011d801a8a1ec16da721e816e2e47b41ba8164e0abea52c48d0c6eb033f80",
+        "locator": "PDF pp. 7–9 Tables 3–4, App. I",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S35",
+        "url": "https://arxiv.org/abs/2604.17283v2",
+        "sha256": "cb0011d801a8a1ec16da721e816e2e47b41ba8164e0abea52c48d0c6eb033f80",
+        "locator": "PDF pp. 7–9 Tables 3–4, App. I",
+        "depth": "parent methods and results extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W036",
+    "canonical": "https://arxiv.org/abs/2610.25119",
+    "title": "Memory as Belief: Bayesian Evolution of Memory for Self-Evolving LLM Agents",
+    "evidence": {
+      "parent": {
+        "id": "S36",
+        "identifier": "arXiv:2610.25119v1",
+        "url": "https://arxiv.org/abs/2610.25119v1",
+        "sha256": "a72aae0c3c02b5d648fb61afc732e0e618c796e2a049924e261c7fbe3bb7f227",
+        "location": "PDF pp. 3, 5–7, Fig. 3 and appendix pp. 10–11",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S36",
+        "url": "https://arxiv.org/abs/2610.25119v1",
+        "sha256": "a72aae0c3c02b5d648fb61afc732e0e618c796e2a049924e261c7fbe3bb7f227",
+        "locator": "PDF pp. 3, 5–7, Fig. 3 and appendix pp. 10–11",
+        "depth": "parent methods and results extraction only"
+      },
+      "H5": {
+        "id": "S36",
+        "url": "https://arxiv.org/abs/2610.25119v1",
+        "sha256": "a72aae0c3c02b5d648fb61afc732e0e618c796e2a049924e261c7fbe3bb7f227",
+        "locator": "2610.25119v1 p. 3 memory bank diagram",
+        "depth": "parent methods and results extraction only",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W037",
+    "canonical": "https://arxiv.org/abs/1707.07821",
+    "title": "Concept Drift Detection and Adaptation with Hierarchical Hypothesis Testing",
+    "evidence": {
+      "parent": {
+        "id": "S37",
+        "identifier": "arXiv:1707.07821v6",
+        "url": "https://arxiv.org/abs/1707.07821v6",
+        "sha256": "a665144ccfa4e5830a5de273b2b86d6c63c6c2de46654b1bb20a78dbb47b3126",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "Journal of the Franklin Institute acceptance reported on arXiv"
+      },
+      "v2": {
+        "id": "S37",
+        "url": "https://arxiv.org/abs/1707.07821v6",
+        "sha256": "a665144ccfa4e5830a5de273b2b86d6c63c6c2de46654b1bb20a78dbb47b3126",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S37",
+        "url": "https://arxiv.org/abs/1707.07821v6",
+        "sha256": "a665144ccfa4e5830a5de273b2b86d6c63c6c2de46654b1bb20a78dbb47b3126",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W038",
+    "canonical": "https://arxiv.org/abs/2207.05742",
+    "title": "Reactive Exploration to Cope with Non-Stationarity in Lifelong Reinforcement Learning",
+    "evidence": {
+      "parent": {
+        "id": "S38",
+        "identifier": "arXiv:2207.05742v2",
+        "url": "https://arxiv.org/abs/2207.05742v2",
+        "sha256": "b01e1e1b46507319fa43782051211f0e0b6aa2cb6062ff379795ba2faaeeecc0",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "CoLLAs 2022 conference proceedings confirmed"
+      },
+      "v2": {
+        "id": "S38",
+        "url": "https://arxiv.org/abs/2207.05742v2",
+        "sha256": "b01e1e1b46507319fa43782051211f0e0b6aa2cb6062ff379795ba2faaeeecc0",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S38",
+        "url": "https://arxiv.org/abs/2207.05742v2",
+        "sha256": "b01e1e1b46507319fa43782051211f0e0b6aa2cb6062ff379795ba2faaeeecc0",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W039",
+    "canonical": "https://arxiv.org/abs/2108.06325",
+    "title": "Continual Backprop: Stochastic Gradient Descent with Persistent Randomness",
+    "evidence": {
+      "parent": {
+        "id": "S39",
+        "identifier": "arXiv:2108.06325v3",
+        "url": "https://arxiv.org/abs/2108.06325v3",
+        "sha256": "bde666ac43666c64bca9fa3e7b9da18ab1093d2dc60a926587eade94c918c3a6",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S39",
+        "url": "https://arxiv.org/abs/2108.06325v3",
+        "sha256": "bde666ac43666c64bca9fa3e7b9da18ab1093d2dc60a926587eade94c918c3a6",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S39",
+        "url": "https://arxiv.org/abs/2108.06325v3",
+        "sha256": "bde666ac43666c64bca9fa3e7b9da18ab1093d2dc60a926587eade94c918c3a6",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W040",
+    "canonical": "https://arxiv.org/abs/2610.29357",
+    "title": "Memory-Centric Continual Learning for AI Agents",
+    "evidence": {
+      "parent": {
+        "id": "S40",
+        "identifier": "arXiv:2610.29357v1",
+        "url": "https://arxiv.org/abs/2610.29357v1",
+        "sha256": "2cb694e9ef96a2935f22808cf9f79a2965dfc8ccfb25c8a96c87eb0aedae0c15",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S40",
+        "url": "https://arxiv.org/abs/2610.29357v1",
+        "sha256": "2cb694e9ef96a2935f22808cf9f79a2965dfc8ccfb25c8a96c87eb0aedae0c15",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S40",
+        "url": "https://arxiv.org/abs/2610.29357v1",
+        "sha256": "2cb694e9ef96a2935f22808cf9f79a2965dfc8ccfb25c8a96c87eb0aedae0c15",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W041",
+    "canonical": "https://arxiv.org/abs/2601.19935",
+    "title": "Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents",
+    "evidence": {
+      "parent": {
+        "id": "S41",
+        "identifier": "arXiv:2601.19935v1",
+        "url": "https://arxiv.org/abs/2601.19935v1",
+        "sha256": "c3901845afa60e74853d6e93686062da6a349cd828eb504d13fec287bdb46b91",
+        "location": "Abstract, arXiv and ACL Anthology",
+        "verification": "abstract",
+        "publication_type": "ACL 2026 conference proceedings confirmed"
+      },
+      "v2": {
+        "id": "S41",
+        "url": "https://arxiv.org/abs/2601.19935v1",
+        "sha256": "c3901845afa60e74853d6e93686062da6a349cd828eb504d13fec287bdb46b91",
+        "locator": "Abstract, arXiv and ACL Anthology",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S41",
+        "url": "https://arxiv.org/abs/2601.19935v1",
+        "sha256": "c3901845afa60e74853d6e93686062da6a349cd828eb504d13fec287bdb46b91",
+        "locator": "Abstract, arXiv and ACL Anthology",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W042",
+    "canonical": "https://arxiv.org/abs/2310.17623",
+    "title": "Proving Test Set Contamination in Black Box Language Models",
+    "evidence": {
+      "parent": {
+        "id": "S42",
+        "identifier": "arXiv:2310.17623v2",
+        "url": "https://arxiv.org/abs/2310.17623v2",
+        "sha256": "865a689b43f6cc0fa79e7ad97db958189cc0ca1c55089b114d9d1dfb0ccfdfc9",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "ICLR 2024 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S42",
+        "url": "https://arxiv.org/abs/2310.17623v2",
+        "sha256": "865a689b43f6cc0fa79e7ad97db958189cc0ca1c55089b114d9d1dfb0ccfdfc9",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S42",
+        "url": "https://arxiv.org/abs/2310.17623v2",
+        "sha256": "865a689b43f6cc0fa79e7ad97db958189cc0ca1c55089b114d9d1dfb0ccfdfc9",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W043",
+    "canonical": "https://arxiv.org/abs/2304.15004",
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "evidence": {
+      "parent": {
+        "id": "S43",
+        "identifier": "arXiv:2304.15004v2",
+        "url": "https://arxiv.org/abs/2304.15004v2",
+        "sha256": "cbe103e1352bd823269d767c8f257efb42d19f38c9f17c7c1cd843f0700f1e5f",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "NeurIPS 2023 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S43",
+        "url": "https://arxiv.org/abs/2304.15004v2",
+        "sha256": "cbe103e1352bd823269d767c8f257efb42d19f38c9f17c7c1cd843f0700f1e5f",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S43",
+        "url": "https://arxiv.org/abs/2304.15004v2",
+        "sha256": "cbe103e1352bd823269d767c8f257efb42d19f38c9f17c7c1cd843f0700f1e5f",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W044",
+    "canonical": "https://arxiv.org/abs/2511.20857",
+    "title": "Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory",
+    "evidence": {
+      "parent": {
+        "id": "S44",
+        "identifier": "arXiv:2511.20857v2",
+        "url": "https://arxiv.org/abs/2511.20857v2",
+        "sha256": "9e661320868992fdc071b37fce13e188bc8970bc9e439b2ab5c3722dbd4d4d27",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S44",
+        "url": "https://arxiv.org/abs/2511.20857v2",
+        "sha256": "9e661320868992fdc071b37fce13e188bc8970bc9e439b2ab5c3722dbd4d4d27",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S44",
+        "url": "https://arxiv.org/abs/2511.20857v2",
+        "sha256": "9e661320868992fdc071b37fce13e188bc8970bc9e439b2ab5c3722dbd4d4d27",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W045",
+    "canonical": "https://arxiv.org/abs/2410.10813",
+    "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+    "evidence": {
+      "parent": {
+        "id": "S45",
+        "identifier": "arXiv:2410.10813v2",
+        "url": "https://arxiv.org/abs/2410.10813v2",
+        "sha256": "ca85151e7848aea0a7e54d52cfe4375ad6c00e48afe1935f5d24732136454f90",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "ICLR 2025 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S45",
+        "url": "https://arxiv.org/abs/2410.10813v2",
+        "sha256": "ca85151e7848aea0a7e54d52cfe4375ad6c00e48afe1935f5d24732136454f90",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S45",
+        "url": "https://arxiv.org/abs/2410.10813v2",
+        "sha256": "ca85151e7848aea0a7e54d52cfe4375ad6c00e48afe1935f5d24732136454f90",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W046",
+    "canonical": "https://arxiv.org/abs/2310.08560",
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "evidence": {
+      "parent": {
+        "id": "S46",
+        "identifier": "arXiv:2310.08560v2",
+        "url": "https://arxiv.org/abs/2310.08560v2",
+        "sha256": "fa7328c6c6b801fa1b9b6a5dd76fb1d2a8afddfc6e33bb2dd58978462bc6906f",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S46",
+        "url": "https://arxiv.org/abs/2310.08560v2",
+        "sha256": "fa7328c6c6b801fa1b9b6a5dd76fb1d2a8afddfc6e33bb2dd58978462bc6906f",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S46",
+        "url": "https://arxiv.org/abs/2310.08560v2",
+        "sha256": "fa7328c6c6b801fa1b9b6a5dd76fb1d2a8afddfc6e33bb2dd58978462bc6906f",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W047",
+    "canonical": "https://arxiv.org/abs/2303.11366",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "evidence": {
+      "parent": {
+        "id": "S47",
+        "identifier": "arXiv:2303.11366v4",
+        "url": "https://arxiv.org/abs/2303.11366v4",
+        "sha256": "3e603a9b007a656c3a0f28f1b618cf972c186d7ac7d2e0c5be3dcb11c565bf1a",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "NeurIPS 2023 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S47",
+        "url": "https://arxiv.org/abs/2303.11366v4",
+        "sha256": "3e603a9b007a656c3a0f28f1b618cf972c186d7ac7d2e0c5be3dcb11c565bf1a",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S47",
+        "url": "https://arxiv.org/abs/2303.11366v4",
+        "sha256": "3e603a9b007a656c3a0f28f1b618cf972c186d7ac7d2e0c5be3dcb11c565bf1a",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      },
+      "patch": {
+        "id": "2303.11366",
+        "key": "Reflect",
+        "url": "https://arxiv.org/abs/2303.11366",
+        "locator": "Fig. 4c, App. D.4",
+        "depth": "methods and results / paper via arXiv",
+        "boundary": "Explicit reflection. A component contrast changes the process."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W048",
+    "canonical": "https://arxiv.org/abs/2302.04761",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "evidence": {
+      "parent": {
+        "id": "S48",
+        "identifier": "arXiv:2302.04761v1",
+        "url": "https://arxiv.org/abs/2302.04761v1",
+        "sha256": "8145d37d33f6eaf0e29aff744f106da1abeee6e1a4b3aac166fad85d7bb092c3",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "NeurIPS 2023 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S48",
+        "url": "https://arxiv.org/abs/2302.04761v1",
+        "sha256": "8145d37d33f6eaf0e29aff744f106da1abeee6e1a4b3aac166fad85d7bb092c3",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S48",
+        "url": "https://arxiv.org/abs/2302.04761v1",
+        "sha256": "8145d37d33f6eaf0e29aff744f106da1abeee6e1a4b3aac166fad85d7bb092c3",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W049",
+    "canonical": "https://arxiv.org/abs/2303.17651",
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "evidence": {
+      "parent": {
+        "id": "S49",
+        "identifier": "arXiv:2303.17651v2",
+        "url": "https://arxiv.org/abs/2303.17651v2",
+        "sha256": "af2af6bfb638fd8dc612bc8078ed23978b3dbc61224cf1eaa69e6522a27e4eeb",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "NeurIPS 2023 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S49",
+        "url": "https://arxiv.org/abs/2303.17651v2",
+        "sha256": "af2af6bfb638fd8dc612bc8078ed23978b3dbc61224cf1eaa69e6522a27e4eeb",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S49",
+        "url": "https://arxiv.org/abs/2303.17651v2",
+        "sha256": "af2af6bfb638fd8dc612bc8078ed23978b3dbc61224cf1eaa69e6522a27e4eeb",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W050",
+    "canonical": "https://arxiv.org/abs/2304.03442",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "evidence": {
+      "parent": {
+        "id": "S50",
+        "identifier": "arXiv:2304.03442v2",
+        "url": "https://arxiv.org/abs/2304.03442v2",
+        "sha256": "c8d75b6bc96f872232c11b99ef01c5301afafe62066b204e5bc9b1db6db31a2f",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "UIST 2023 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S50",
+        "url": "https://arxiv.org/abs/2304.03442v2",
+        "sha256": "c8d75b6bc96f872232c11b99ef01c5301afafe62066b204e5bc9b1db6db31a2f",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S50",
+        "url": "https://arxiv.org/abs/2304.03442v2",
+        "sha256": "c8d75b6bc96f872232c11b99ef01c5301afafe62066b204e5bc9b1db6db31a2f",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W051",
+    "canonical": "https://arxiv.org/abs/2502.12110",
+    "title": "A-MEM: Agentic Memory for LLM Agents",
+    "evidence": {
+      "parent": {
+        "id": "S51",
+        "identifier": "arXiv:2502.12110v11",
+        "url": "https://arxiv.org/abs/2502.12110v11",
+        "sha256": "50dc7e37e201f44798c0c14fc2ed80172645364c085398d1ed382662d5ae07ac",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "NeurIPS 2025 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S51",
+        "url": "https://arxiv.org/abs/2502.12110v11",
+        "sha256": "50dc7e37e201f44798c0c14fc2ed80172645364c085398d1ed382662d5ae07ac",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S51",
+        "url": "https://arxiv.org/abs/2502.12110v11",
+        "sha256": "50dc7e37e201f44798c0c14fc2ed80172645364c085398d1ed382662d5ae07ac",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W052",
+    "canonical": "https://arxiv.org/abs/2207.05221",
+    "title": "Language Models (Mostly) Know What They Know",
+    "evidence": {
+      "parent": {
+        "id": "S52",
+        "identifier": "arXiv:2207.05221v4",
+        "url": "https://arxiv.org/abs/2207.05221v4",
+        "sha256": "7a21cae047283b9a91526640980a9a6d151c0c4d5dad80edc546432d395b498b",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S52",
+        "url": "https://arxiv.org/abs/2207.05221v4",
+        "sha256": "7a21cae047283b9a91526640980a9a6d151c0c4d5dad80edc546432d395b498b",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S52",
+        "url": "https://arxiv.org/abs/2207.05221v4",
+        "sha256": "7a21cae047283b9a91526640980a9a6d151c0c4d5dad80edc546432d395b498b",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W053",
+    "canonical": "https://arxiv.org/abs/2305.16291",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "evidence": {
+      "parent": {
+        "id": "S53",
+        "identifier": "arXiv:2305.16291v2",
+        "url": "https://arxiv.org/abs/2305.16291v2",
+        "sha256": "92e5b80920776ab028c6e7f5e00d8c41e16631665bc22b56739118cbf43d71ea",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "Journal article, accepted by TMLR per OpenReview"
+      },
+      "v2": {
+        "id": "S53",
+        "url": "https://arxiv.org/abs/2305.16291v2",
+        "sha256": "92e5b80920776ab028c6e7f5e00d8c41e16631665bc22b56739118cbf43d71ea",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S53",
+        "url": "https://arxiv.org/abs/2305.16291v2",
+        "sha256": "92e5b80920776ab028c6e7f5e00d8c41e16631665bc22b56739118cbf43d71ea",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W054",
+    "canonical": "https://arxiv.org/abs/2310.01798",
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "evidence": {
+      "parent": {
+        "id": "S54",
+        "identifier": "arXiv:2310.01798v2",
+        "url": "https://arxiv.org/abs/2310.01798v2",
+        "sha256": "b9a6cee520360f2c1b86754737bf469c7d9110545b158f1c59a3197a731e78fa",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "ICLR 2024 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S54",
+        "url": "https://arxiv.org/abs/2310.01798v2",
+        "sha256": "b9a6cee520360f2c1b86754737bf469c7d9110545b158f1c59a3197a731e78fa",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S54",
+        "url": "https://arxiv.org/abs/2310.01798v2",
+        "sha256": "b9a6cee520360f2c1b86754737bf469c7d9110545b158f1c59a3197a731e78fa",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W055",
+    "canonical": "https://arxiv.org/abs/2406.19764",
+    "title": "Belief Revision: The Adaptability of Large Language Models Reasoning",
+    "evidence": {
+      "parent": {
+        "id": "S55",
+        "identifier": "arXiv:2406.19764v2",
+        "url": "https://arxiv.org/abs/2406.19764v2",
+        "sha256": "3cb5a4d8b149d944bcd54e7382fbb76c95f3eeb63c3e239d7c5277b35f9faa5e",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S55",
+        "url": "https://arxiv.org/abs/2406.19764v2",
+        "sha256": "98586f1c1285056bacd8112a19da99effb1bf2886b0840a35272caff308950c4",
+        "locator": "pp. 4–5 Table 2 and Belief Maintain definition, srcS55 lines 3–7",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S55",
+        "url": "https://arxiv.org/abs/2406.19764v2",
+        "sha256": "98586f1c1285056bacd8112a19da99effb1bf2886b0840a35272caff308950c4",
+        "locator": "pp. 4–5 Table 2 and Belief Maintain definition, srcS55 lines 3–7",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W056",
+    "canonical": "https://arxiv.org/abs/2505.22648",
+    "title": "WebDancer: Towards Autonomous Information Seeking Agency",
+    "evidence": {
+      "parent": {
+        "id": "S56",
+        "identifier": "arXiv:2505.22648v3",
+        "url": "https://arxiv.org/abs/2505.22648v3",
+        "sha256": "a86af639338fad61bf13b823dc181a1bcbe3ddab9271c4284e9ab141f8d792be",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "NeurIPS 2025 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S56",
+        "url": "https://arxiv.org/abs/2505.22648v3",
+        "sha256": "a86af639338fad61bf13b823dc181a1bcbe3ddab9271c4284e9ab141f8d792be",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S56",
+        "url": "https://arxiv.org/abs/2505.22648v3",
+        "sha256": "a86af639338fad61bf13b823dc181a1bcbe3ddab9271c4284e9ab141f8d792be",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W057",
+    "canonical": "https://arxiv.org/abs/2610.40227",
+    "title": "EpiAgent: Epistemic Self-Play for LLM Agents",
+    "evidence": {
+      "parent": {
+        "id": "S57",
+        "identifier": "arXiv:2610.40227v1",
+        "url": "https://arxiv.org/abs/2610.40227v1",
+        "sha256": "67fb43d9e06ddd200763571de3c4283ed0c6df4ee29662dbbcd59c66a66c9bff",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S57",
+        "url": "https://arxiv.org/abs/2610.40227v1",
+        "sha256": "67fb43d9e06ddd200763571de3c4283ed0c6df4ee29662dbbcd59c66a66c9bff",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S57",
+        "url": "https://arxiv.org/abs/2610.40227v1",
+        "sha256": "67fb43d9e06ddd200763571de3c4283ed0c6df4ee29662dbbcd59c66a66c9bff",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W058",
+    "canonical": "https://arxiv.org/abs/2208.11349",
+    "title": "Dynamic Memory-based Curiosity: A Bootstrap Approach for Exploration",
+    "evidence": {
+      "parent": {
+        "id": "S58",
+        "identifier": "arXiv:2208.11349v2",
+        "url": "https://arxiv.org/abs/2208.11349v2",
+        "sha256": "f01c64554063832970d7b76a7dd9488bac8c92dd995c40269559833e78066a97",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S58",
+        "url": "https://arxiv.org/abs/2208.11349v2",
+        "sha256": "f01c64554063832970d7b76a7dd9488bac8c92dd995c40269559833e78066a97",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S58",
+        "url": "https://arxiv.org/abs/2208.11349v2",
+        "sha256": "f01c64554063832970d7b76a7dd9488bac8c92dd995c40269559833e78066a97",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W059",
+    "canonical": "https://arxiv.org/abs/2409.01524",
+    "title": "S^3cMath: Spontaneous Step-level Self-correction Makes Large Language Models Better Mathematical Reasoners",
+    "evidence": {
+      "parent": {
+        "id": "S59",
+        "identifier": "arXiv:2409.01524v3",
+        "url": "https://arxiv.org/abs/2409.01524v3",
+        "sha256": "6ced0cea7a0b4c51e5b5bcca38987542c71e61279f3c2e95773780409996e878",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "AAAI 2025 reported on arXiv"
+      },
+      "v2": {
+        "id": "S59",
+        "url": "https://arxiv.org/abs/2409.01524v3",
+        "sha256": "6ced0cea7a0b4c51e5b5bcca38987542c71e61279f3c2e95773780409996e878",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S59",
+        "url": "https://arxiv.org/abs/2409.01524v3",
+        "sha256": "6ced0cea7a0b4c51e5b5bcca38987542c71e61279f3c2e95773780409996e878",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W060",
+    "canonical": "https://arxiv.org/abs/2606.08656",
+    "title": "From Player to Master: Enhancing Test-Time Learning of LLM Agents via Reinforcement Learning over Memory",
+    "evidence": {
+      "parent": {
+        "id": "S60",
+        "identifier": "arXiv:2606.08656v1",
+        "url": "https://arxiv.org/abs/2606.08656v1",
+        "sha256": "5da35b77861c8eb2624f2d3e48041db5bb7d0719b8f6139e631ee662f0c69c0f",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "ICML 2026 conference listing confirmed"
+      },
+      "v2": {
+        "id": "S60",
+        "url": "https://arxiv.org/abs/2606.08656v1",
+        "sha256": "5da35b77861c8eb2624f2d3e48041db5bb7d0719b8f6139e631ee662f0c69c0f",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S60",
+        "url": "https://arxiv.org/abs/2606.08656v1",
+        "sha256": "5da35b77861c8eb2624f2d3e48041db5bb7d0719b8f6139e631ee662f0c69c0f",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W061",
+    "canonical": "https://arxiv.org/abs/2612.10724",
+    "title": "Uniformity Masks Inconsistency: Stated vs. Logprob-Revealed Dissociation in Multi-Turn Elimination",
+    "evidence": {
+      "parent": {
+        "id": "S61",
+        "identifier": "arXiv:2612.10724v1",
+        "url": "https://arxiv.org/abs/2612.10724v1",
+        "sha256": "ae9e9bed31e99b745917475c7fc7a9e5a26782b9a4e07ef62ae90a6fb59ac57d",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S61",
+        "url": "https://arxiv.org/abs/2612.10724v1",
+        "sha256": "ae9e9bed31e99b745917475c7fc7a9e5a26782b9a4e07ef62ae90a6fb59ac57d",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S61",
+        "url": "https://arxiv.org/abs/2612.10724v1",
+        "sha256": "ae9e9bed31e99b745917475c7fc7a9e5a26782b9a4e07ef62ae90a6fb59ac57d",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W062",
+    "canonical": "https://arxiv.org/abs/2501.12948",
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "evidence": {
+      "parent": {
+        "id": "S62",
+        "identifier": "arXiv:2501.12948v2",
+        "url": "https://arxiv.org/abs/2501.12948v2",
+        "sha256": "6dda5a280d3ea97c487505c8869d23a3831ad661e0be81cf74b862569bc66b84",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "Nature 2025 journal reference reported on arXiv"
+      },
+      "v2": {
+        "id": "S62",
+        "url": "https://arxiv.org/abs/2501.12948v2",
+        "sha256": "6dda5a280d3ea97c487505c8869d23a3831ad661e0be81cf74b862569bc66b84",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S62",
+        "url": "https://arxiv.org/abs/2501.12948v2",
+        "sha256": "6dda5a280d3ea97c487505c8869d23a3831ad661e0be81cf74b862569bc66b84",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W063",
+    "canonical": "https://arxiv.org/abs/2406.01297",
+    "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+    "evidence": {
+      "parent": {
+        "id": "S63",
+        "identifier": "arXiv:2406.01297v3",
+        "url": "https://arxiv.org/abs/2406.01297v3",
+        "sha256": "36216cdad46a3863ebcbc0fca84f2e3fdd15672bf9efc7cf1e1c3ef924258a8d",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "TACL 2024 journal reference reported on arXiv"
+      },
+      "v2": {
+        "id": "S63",
+        "url": "https://arxiv.org/abs/2406.01297v3",
+        "sha256": "36216cdad46a3863ebcbc0fca84f2e3fdd15672bf9efc7cf1e1c3ef924258a8d",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S63",
+        "url": "https://arxiv.org/abs/2406.01297v3",
+        "sha256": "36216cdad46a3863ebcbc0fca84f2e3fdd15672bf9efc7cf1e1c3ef924258a8d",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W064",
+    "canonical": "https://arxiv.org/abs/2608.02358",
+    "title": "ScrambleToolBench: Agents Search Exhaustively Even When Their Own Map Points to the Next Step",
+    "evidence": {
+      "parent": {
+        "id": "S64",
+        "identifier": "arXiv:2608.02358v1",
+        "url": "https://arxiv.org/abs/2608.02358v1",
+        "sha256": "2b05a576d23a083ea3a4be2f8ce58926c5b35e1d83dc042275b3e7dbb7b9455b",
+        "location": "PDF pp. 5–7 Mapping Drift, Stochastic Action Failure and memory baseline, Tables 2, 3 and 5, App. A p. 19",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S64",
+        "url": "https://arxiv.org/abs/2608.02358v1",
+        "sha256": "2b05a576d23a083ea3a4be2f8ce58926c5b35e1d83dc042275b3e7dbb7b9455b",
+        "locator": "pp. 6–7 Table 2 and Memory-Enhanced Baseline, srcS64 lines 304–324",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S64",
+        "url": "https://arxiv.org/abs/2608.02358v1",
+        "sha256": "2b05a576d23a083ea3a4be2f8ce58926c5b35e1d83dc042275b3e7dbb7b9455b",
+        "locator": "2608.02358v1 pp. 6–7 enhanced condition and srcS64 lines 304–324",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W065",
+    "canonical": "https://arxiv.org/abs/2503.10248",
+    "title": "LLM Agents Display Human Biases but Exhibit Distinct Learning Patterns",
+    "evidence": {
+      "parent": {
+        "id": "S65",
+        "identifier": "arXiv:2503.10248v1",
+        "url": "https://arxiv.org/abs/2503.10248v1",
+        "sha256": "1e17c2bc47a86f7409df0ad4154317349f8a72cb42a826cf8f2417b98ecda561",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S65",
+        "url": "https://arxiv.org/abs/2503.10248v1",
+        "sha256": "1e17c2bc47a86f7409df0ad4154317349f8a72cb42a826cf8f2417b98ecda561",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S65",
+        "url": "https://arxiv.org/abs/2503.10248v1",
+        "sha256": "1e17c2bc47a86f7409df0ad4154317349f8a72cb42a826cf8f2417b98ecda561",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W066",
+    "canonical": "https://arxiv.org/abs/2611.14326",
+    "title": "When Should Agents Remember? Falsification-Gated Self-Evolution for LLM Agents",
+    "evidence": {
+      "parent": {
+        "id": "S66",
+        "identifier": "arXiv:2611.14326v1",
+        "url": "https://arxiv.org/abs/2611.14326v1",
+        "sha256": "0def5cf3f1c49bf235775466f8c6872e4c8ef8cfd24afac2478406bc4fb6c5cb",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S66",
+        "url": "https://arxiv.org/abs/2611.14326v1",
+        "sha256": "0def5cf3f1c49bf235775466f8c6872e4c8ef8cfd24afac2478406bc4fb6c5cb",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S66",
+        "url": "https://arxiv.org/abs/2611.14326v1",
+        "sha256": "0def5cf3f1c49bf235775466f8c6872e4c8ef8cfd24afac2478406bc4fb6c5cb",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W067",
+    "canonical": "https://arxiv.org/abs/2611.25214",
+    "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+    "evidence": {
+      "parent": {
+        "id": "S67",
+        "identifier": "arXiv:2611.25214v2",
+        "url": "https://arxiv.org/abs/2611.25214v2",
+        "sha256": "adedeb5aef4d04a2cefe19fba8a1f651810f9cea2c8b65e858bdbaf229ec98b9",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "Technical report, arXiv"
+      },
+      "v2": {
+        "id": "S67",
+        "url": "https://arxiv.org/abs/2611.25214v2",
+        "sha256": "adedeb5aef4d04a2cefe19fba8a1f651810f9cea2c8b65e858bdbaf229ec98b9",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S67",
+        "url": "https://arxiv.org/abs/2611.25214v2",
+        "sha256": "adedeb5aef4d04a2cefe19fba8a1f651810f9cea2c8b65e858bdbaf229ec98b9",
+        "locator": "2611.25214v2 pp. 4–5, 8, App. D p. 16, epibelief lines 14–30",
+        "depth": "parent abstract extraction only",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W068",
+    "canonical": "https://arxiv.org/abs/2611.03743",
+    "title": "EvoMemState: Evolving Memory State for Personal Agents",
+    "evidence": {
+      "parent": {
+        "id": "S68",
+        "identifier": "arXiv:2611.03743v2",
+        "url": "https://arxiv.org/abs/2611.03743v2",
+        "sha256": "048dbd9f27a62c276c54e0c297f02e8f14e7e27bd356b439504bafbde359745e",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S68",
+        "url": "https://arxiv.org/abs/2611.03743v2",
+        "sha256": "048dbd9f27a62c276c54e0c297f02e8f14e7e27bd356b439504bafbde359745e",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S68",
+        "url": "https://arxiv.org/abs/2611.03743v2",
+        "sha256": "048dbd9f27a62c276c54e0c297f02e8f14e7e27bd356b439504bafbde359745e",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W069",
+    "canonical": "https://arxiv.org/abs/2611.05731",
+    "title": "Prospective Memory for Proactive LLM Agents",
+    "evidence": {
+      "parent": {
+        "id": "S69",
+        "identifier": "arXiv:2611.05731v1",
+        "url": "https://arxiv.org/abs/2611.05731v1",
+        "sha256": "a356e98070a81983f624ae093f03428ec450158e33b0a17325fb1c60a1ac912d",
+        "location": "Abstract",
+        "verification": "abstract",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S69",
+        "url": "https://arxiv.org/abs/2611.05731v1",
+        "sha256": "a356e98070a81983f624ae093f03428ec450158e33b0a17325fb1c60a1ac912d",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S69",
+        "url": "https://arxiv.org/abs/2611.05731v1",
+        "sha256": "a356e98070a81983f624ae093f03428ec450158e33b0a17325fb1c60a1ac912d",
+        "locator": "Abstract",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W070",
+    "canonical": "https://doi.org/10.1101/2025.07.10.664201",
+    "title": "A gradient of complementary learning systems emerges through meta-learning",
+    "evidence": {
+      "parent": {
+        "id": "S70",
+        "identifier": "10.1101/2025.07.10.664201",
+        "url": "https://doi.org/10.1101/2025.07.10.664201",
+        "sha256": "b7a27ec48fd826afe66ca944b4038d1628eaf1fe6f5d43557a1416cb0e24c166",
+        "location": "Abstract (Europe PMC PPR1060079)",
+        "verification": "abstract",
+        "publication_type": "Preprint, indexed in Europe PMC"
+      },
+      "v2": {
+        "id": "S70",
+        "url": "https://doi.org/10.1101/2025.07.10.664201",
+        "sha256": "b7a27ec48fd826afe66ca944b4038d1628eaf1fe6f5d43557a1416cb0e24c166",
+        "locator": "Abstract (Europe PMC PPR1060079)",
+        "depth": "parent abstract extraction only"
+      },
+      "H5": {
+        "id": "S70",
+        "url": "https://doi.org/10.1101/2025.07.10.664201",
+        "sha256": "b7a27ec48fd826afe66ca944b4038d1628eaf1fe6f5d43557a1416cb0e24c166",
+        "locator": "Abstract (Europe PMC PPR1060079)",
+        "depth": "parent abstract extraction only",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W071",
+    "canonical": "https://arxiv.org/abs/2612.10884",
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "evidence": {
+      "parent": {
+        "id": "S71",
+        "identifier": "arXiv:2612.10884v1",
+        "url": "https://arxiv.org/abs/2612.10884v1",
+        "sha256": "bfca4c3e87cab563724364a4307244a35cdb51a207fba72d0183ede48310fee3",
+        "location": "PDF §§3.1–3.2 pp. 5–6, pp. 7–9 cross-task results, App. A.2 and B.1 pp. 21–23",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S71",
+        "url": "https://arxiv.org/abs/2612.10884v1",
+        "sha256": "bfca4c3e87cab563724364a4307244a35cdb51a207fba72d0183ede48310fee3",
+        "locator": "pp. 5–8 Fig. 4, App. A.2 pp. 21–22",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S71",
+        "url": "https://arxiv.org/abs/2612.10884v1",
+        "sha256": "bfca4c3e87cab563724364a4307244a35cdb51a207fba72d0183ede48310fee3",
+        "locator": "2612.10884v1 pp. 2–3 and App. A.2 pp. 21–22",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W072",
+    "canonical": "https://arxiv.org/abs/2610.24520",
+    "title": "HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory",
+    "evidence": {
+      "parent": {
+        "id": "S72",
+        "identifier": "arXiv:2610.24520v2",
+        "url": "https://arxiv.org/abs/2610.24520v2",
+        "sha256": "e1f0f9fba6f0c2b7a088fa769fb01c4b28410301c7ece26689eea01771d87815",
+        "location": "PDF pp. 5–8, §4.2 Table 3 and App. E",
+        "verification": "methods and results",
+        "publication_type": "arXiv preprint"
+      },
+      "v2": {
+        "id": "S72",
+        "url": "https://arxiv.org/abs/2610.24520v2",
+        "sha256": "e1f0f9fba6f0c2b7a088fa769fb01c4b28410301c7ece26689eea01771d87815",
+        "locator": "pp. 7, 11 and 23 decision prompt, HABIT lines 250–269",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "S72",
+        "url": "https://arxiv.org/abs/2610.24520v2",
+        "sha256": "e1f0f9fba6f0c2b7a088fa769fb01c4b28410301c7ece26689eea01771d87815",
+        "locator": "2610.24520v2 p. 23 response selector and HABIT lines 250–269",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W073",
+    "canonical": "https://arxiv.org/abs/2608.07429",
+    "title": "TEPA: Revoking Stale Memories for Conflict-Robust Language Agents",
+    "evidence": {
+      "v2": {
+        "id": "N12",
+        "url": "https://arxiv.org/abs/2608.07429v2",
+        "sha256": "d2cfb2d63a60823adaaf838dc133de0499da40262ccfc424ea161c49fe1e6747",
+        "locator": "pp. 3–6 Algorithm 1, implementation details, Table 2 and Fig. 2",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N12",
+        "url": "https://arxiv.org/abs/2608.07429v2",
+        "sha256": "d2cfb2d63a60823adaaf838dc133de0499da40262ccfc424ea161c49fe1e6747",
+        "locator": "2608.07429v2 Fig. 1 p. 1, Fig. 2 p. 6, App. A p. 9",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W074",
+    "canonical": "https://lavaei.ieor.berkeley.edu/CICM_2026_1.pdf",
+    "title": "When Context Changes: Understanding Update Failures in LLMs",
+    "evidence": {
+      "v2": {
+        "id": "N13",
+        "url": "https://lavaei.ieor.berkeley.edu/CICM_2026_1.pdf",
+        "sha256": "07a45008120994416369d7893e7e2947b364542d7f4325f96fc1aa448a6551d4",
+        "locator": "Author PDF pp. 1–2 Fig. 1 and p. 7 Table 1",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N13",
+        "url": "https://lavaei.ieor.berkeley.edu/CICM_2026_1.pdf",
+        "sha256": "07a45008120994416369d7893e7e2947b364542d7f4325f96fc1aa448a6551d4",
+        "locator": "Author PDF pp. 1–2 Fig. 1 and p. 7 Table 1",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W075",
+    "canonical": "https://arxiv.org/abs/2608.01619",
+    "title": "When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses",
+    "evidence": {
+      "v2": {
+        "id": "N01",
+        "url": "https://arxiv.org/abs/2608.01619v1",
+        "sha256": "a9633df706453b0ae82658a4add4791325c3afea0a70230fa1cef34b7174521b",
+        "locator": "pp. 3, 6 Table 1",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N01",
+        "url": "https://arxiv.org/abs/2608.01619v1",
+        "sha256": "a9633df706453b0ae82658a4add4791325c3afea0a70230fa1cef34b7174521b",
+        "locator": "pp. 3, 6 Table 1",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W076",
+    "canonical": "https://arxiv.org/abs/2605.05583",
+    "title": "Belief Memory: Agent Memory Under Partial Observability",
+    "evidence": {
+      "v2": {
+        "id": "N02",
+        "url": "https://arxiv.org/abs/2605.05583v2",
+        "sha256": "83bfc18b8ac3dc5f5f8d68f549ea70660a2bbaaf47d38af3cd5d9736ecbd70f8",
+        "locator": "pp. 2, 4–6 candidate construction and update",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N02",
+        "url": "https://arxiv.org/abs/2605.05583v2",
+        "sha256": "83bfc18b8ac3dc5f5f8d68f549ea70660a2bbaaf47d38af3cd5d9736ecbd70f8",
+        "locator": "2605.05583v2 pp. 4–6 Eq. 9, App. A.1–2 p. 12, Fig. 6 p. 18",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      },
+      "patch": {
+        "id": "2605.05583",
+        "key": "Belief",
+        "url": "https://arxiv.org/abs/2605.05583",
+        "locator": "§4.2, Table 3, App. C.2",
+        "depth": "methods and results / preprint",
+        "boundary": "Engineered update and storage rule. Whole trajectory, no selective edit to a voluntary note."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W077",
+    "canonical": "https://arxiv.org/abs/2505.16067",
+    "title": "How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Following Behavior",
+    "evidence": {
+      "v2": {
+        "id": "N03",
+        "url": "https://arxiv.org/abs/2505.16067v2",
+        "sha256": "6a7c81e54088b0e50a4e24fc7a9c48b1765290c1b2edef110483dcf3ea06c964",
+        "locator": "pp. 4, 7 Tables 1–2, p. 19 Table 4",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N03",
+        "url": "https://arxiv.org/abs/2505.16067v2",
+        "sha256": "6a7c81e54088b0e50a4e24fc7a9c48b1765290c1b2edef110483dcf3ea06c964",
+        "locator": "pp. 4, 7 Tables 1–2, p. 19 Table 4",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W078",
+    "canonical": "https://arxiv.org/abs/2611.23564",
+    "title": "LProp: Propagating Latent Uncertainty through Evidence-Conditioned Belief Revision in LLM Agents",
+    "evidence": {
+      "v2": {
+        "id": "N04",
+        "url": "https://arxiv.org/abs/2611.23564v1",
+        "sha256": "89b749f36975ae474b5311b2a330e9f6a1c2f2e90c6ebc05417362bc88ea7652",
+        "locator": "pp. 3–4, 7 Table 1",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N04",
+        "url": "https://arxiv.org/abs/2611.23564v1",
+        "sha256": "89b749f36975ae474b5311b2a330e9f6a1c2f2e90c6ebc05417362bc88ea7652",
+        "locator": "2611.23564v1 pp. 3–4 candidate construction and p. 13 answer support",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W079",
+    "canonical": "https://arxiv.org/abs/2612.27839",
+    "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+    "evidence": {
+      "v2": {
+        "id": "N05",
+        "url": "https://arxiv.org/abs/2612.27839v2",
+        "sha256": "c886cd072b8a43bba57fe4804918cd068991b93b7773a80ae6f8601eaf39fc5d",
+        "locator": "pp. 4, 6–9 Algorithm 1 reference and Tables 1–3",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N05",
+        "url": "https://arxiv.org/abs/2612.27839v2",
+        "sha256": "c886cd072b8a43bba57fe4804918cd068991b93b7773a80ae6f8601eaf39fc5d",
+        "locator": "pp. 4, 6–9 Algorithm 1 reference and Tables 1–3",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      },
+      "patch": {
+        "id": "2612.27839",
+        "key": "Verge",
+        "url": "https://arxiv.org/abs/2612.27839",
+        "locator": "Abstract, §1",
+        "depth": "abstract and introduction",
+        "boundary": "Adjacent only. No evidence here of a voluntary pair."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W080",
+    "canonical": "https://aclanthology.org/2026.aacl-long.88.pdf",
+    "title": "CoMMA: Conflict-Aware Read-Time Control for Conversational Memory QA",
+    "evidence": {
+      "v2": {
+        "id": "N06",
+        "url": "https://aclanthology.org/2026.aacl-long.88.pdf",
+        "sha256": "fd253feab46b96f387b772589ffccf0c42871c46b360c68aac78363137aa7afe",
+        "locator": "pp. 6, 8–9 Tables 1, 2 and 4",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N06",
+        "url": "https://aclanthology.org/2026.aacl-long.88.pdf",
+        "sha256": "fd253feab46b96f387b772589ffccf0c42871c46b360c68aac78363137aa7afe",
+        "locator": "AACL 2026 long 88 pp. 1–3 read-time controller",
+        "depth": "primary passages",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "AACL 2026 proceedings"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W081",
+    "canonical": "https://aclanthology.org/2024.findings-acl.902.pdf",
+    "title": "Model Editing at Scale leads to Gradual and Catastrophic Forgetting",
+    "evidence": {
+      "v2": {
+        "id": "N07",
+        "url": "https://aclanthology.org/2024.findings-acl.902.pdf",
+        "sha256": "f9142a57c476b6a63f40e6efa1b4c954a7f2d7752902b4b1a6d355dd48bf4d81",
+        "locator": "pp. 1, 4 and Table 3",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N07",
+        "url": "https://aclanthology.org/2024.findings-acl.902.pdf",
+        "sha256": "f9142a57c476b6a63f40e6efa1b4c954a7f2d7752902b4b1a6d355dd48bf4d81",
+        "locator": "pp. 1, 4 and Table 3",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W082",
+    "canonical": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6cc6c2be42c838827d2f1d12baa05539-Paper-Datasets_and_Benchmarks_Track.pdf",
+    "title": "UniEdit: A Unified Knowledge Editing Benchmark for Large Language Models",
+    "evidence": {
+      "v2": {
+        "id": "N09",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6cc6c2be42c838827d2f1d12baa05539-Paper-Datasets_and_Benchmarks_Track.pdf",
+        "sha256": "40718f18720d3fa59ec30eaee014ed8f9bfdebbd769be1a1aded46469bcf10b9",
+        "locator": "pp. 2–4 locality samples and definition",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N09",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6cc6c2be42c838827d2f1d12baa05539-Paper-Datasets_and_Benchmarks_Track.pdf",
+        "sha256": "40718f18720d3fa59ec30eaee014ed8f9bfdebbd769be1a1aded46469bcf10b9",
+        "locator": "pp. 2–4 locality samples and definition",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W083",
+    "canonical": "https://doi.org/10.1038/s41539-022-00143-w",
+    "title": "Behavioural reconsolidation interference not observed in a within-subjects design",
+    "evidence": {
+      "v2": {
+        "id": "N10",
+        "url": "https://doi.org/10.1038/s41539-022-00143-w",
+        "sha256": "398f75ee36ebf4960cfffcdd9211754076b60ad1f1f11851cdb841a1a7cbc126",
+        "locator": "Europe PMC abstract, final two sentences, DOI 10.1038/s41539-022-00143-w",
+        "depth": "abstract via PMC XML"
+      },
+      "H5": {
+        "id": "N10",
+        "url": "https://doi.org/10.1038/s41539-022-00143-w",
+        "sha256": "398f75ee36ebf4960cfffcdd9211754076b60ad1f1f11851cdb841a1a7cbc126",
+        "locator": "Europe PMC abstract, final two sentences, DOI 10.1038/s41539-022-00143-w",
+        "depth": "abstract via PMC XML",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "not reverified"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W084",
+    "canonical": "https://arxiv.org/abs/2604.27003",
+    "title": "When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents",
+    "evidence": {
+      "v2": {
+        "id": "N11",
+        "url": "https://arxiv.org/abs/2604.27003v1",
+        "sha256": "0c8699b4646388d415e812177e107520b932aa7863897871b4be4169ab387fe4",
+        "locator": "pp. 3, 5 Fig. 5, p. 6 Fig. 7",
+        "depth": "primary passages"
+      },
+      "H5": {
+        "id": "N11",
+        "url": "https://arxiv.org/abs/2604.27003v1",
+        "sha256": "0c8699b4646388d415e812177e107520b932aa7863897871b4be4169ab387fe4",
+        "locator": "pp. 3, 5 Fig. 5, p. 6 Fig. 7",
+        "depth": "primary passages",
+        "review": "screen only",
+        "methods": "not rechecked",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W085",
+    "canonical": "https://arxiv.org/abs/2610.12789",
+    "title": "EvoBelief: Falsifiable World Models for Self-Improving LLM Agents",
+    "evidence": {
+      "H5": {
+        "id": "EVO",
+        "url": "https://arxiv.org/abs/2610.12789v1",
+        "sha256": "4231d7d783259d01d4c799c27692f365c9d2b7c122fa0589fcc270caa9a61de6",
+        "locator": "2610.12789v1 §§3–4 pp. 4–9, prompt p. 16, Table 11 p. 23",
+        "depth": "new",
+        "review": "passages",
+        "methods": "selected passages, complete runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W086",
+    "canonical": "https://arxiv.org/abs/2609.01526",
+    "title": "EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation",
+    "evidence": {
+      "H5": {
+        "id": "Evo",
+        "url": "https://arxiv.org/abs/2609.01526v3",
+        "sha256": "700bb3806aab4754fd988d0811421891b92ccca73cdb730cd82eb32035d892a3",
+        "locator": "2609.01526v3 §3.2 p. 4, pp. 5, 8, 14, Listing B.1",
+        "review": "challenge",
+        "methods": "reviewer passages, runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W087",
+    "canonical": "https://arxiv.org/abs/2610.00314",
+    "title": "Predictive Credit: Measuring What Scientific Explanations Add to Experimental Forecasts",
+    "evidence": {
+      "H5": {
+        "id": "Credit",
+        "url": "https://arxiv.org/abs/2610.00314v1",
+        "sha256": "f7771ea50ac7e8313e496d8fdc29dc746ab802b21d47bef9433fbdb56847cacb",
+        "locator": "2610.00314v1 Fig. 2 p. 4, pp. 22–23",
+        "review": "challenge",
+        "methods": "reviewer passages, runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W088",
+    "canonical": "https://arxiv.org/abs/2508.06503",
+    "title": "Understanding Human Limits in Pattern Recognition: A Computational Model of Sequential Reasoning in Rock, Paper, Scissors",
+    "evidence": {
+      "H5": {
+        "id": "RPS",
+        "url": "https://arxiv.org/abs/2508.06503v1",
+        "sha256": "bf46c6a6c15c21699d15bd6572fb1f54f0bc1dbd7974e46f60ddde82a62c1f5e",
+        "locator": "2508.06503v1 pp. 3–4 Fig. 1 and p. 15 prompt",
+        "review": "challenge",
+        "methods": "reviewer passages, runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W089",
+    "canonical": "https://arxiv.org/abs/2610.25760",
+    "title": "Computation, Not Memory: Chain-of-Thought and State Tracking in LLM Agents",
+    "evidence": {
+      "H5": {
+        "id": "Notes",
+        "url": "https://arxiv.org/abs/2610.25760v2",
+        "sha256": "480731046432ad3a004d63239d1ee2b72d4b891f0fb4273e2d08f8d5196da423",
+        "locator": "2610.25760v2 pp. 3, 7–8 Fig. 4, App. G",
+        "review": "challenge",
+        "methods": "reviewer passages, runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W090",
+    "canonical": "https://arxiv.org/abs/2611.25583",
+    "title": "DriftGuard: Online Memory-Drift Detection via Causal Attribution for LLM Agents",
+    "evidence": {
+      "H5": {
+        "id": "Drift",
+        "url": "https://arxiv.org/abs/2611.25583v1",
+        "sha256": "09e3efb2b83ab850de9cbcd6ce46e8518ee4633da732c3451d1609e628cf905c",
+        "locator": "2611.25583v1 pp. 5–6 Eqs. 1–4, p. 22",
+        "review": "challenge",
+        "methods": "reviewer passages, runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      },
+      "patch": {
+        "id": "2611.25583",
+        "key": "Drift",
+        "url": "https://arxiv.org/abs/2611.25583",
+        "locator": "§4.1 eqs. 1–3, §5.1, App. B.3.2",
+        "depth": "methods and results / preprint",
+        "boundary": "Poisoning setting. Provenance of the targeted content differs. Later suffixes may diverge."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W091",
+    "canonical": "https://arxiv.org/abs/2605.05851",
+    "title": "Language models lack systematicity in generating and updating hypotheses",
+    "evidence": {
+      "H5": {
+        "id": "Number",
+        "url": "https://arxiv.org/abs/2605.05851v2",
+        "sha256": "03b88cf3cc58b7968fab65ce1e43d07dce0662026158f608cc9feaeb6653e9e2",
+        "locator": "2605.05851v2 pp. 4–5 Figs. 1–2",
+        "review": "challenge",
+        "methods": "reviewer passages, runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W092",
+    "canonical": "https://arxiv.org/abs/2609.00455",
+    "title": "Towards a Belief-Based World Model for LLM Agents",
+    "evidence": {
+      "H5": {
+        "id": "World",
+        "url": "https://arxiv.org/abs/2609.00455v2",
+        "sha256": "e48a25febdfc390149586fc5e132d36ebddaca7ac7c8c1b013e4c5753252b4b3",
+        "locator": "2609.00455v2 pp. 5–6, 17",
+        "review": "challenge",
+        "methods": "reviewer passages, runtime unknown",
+        "publication": "arXiv preprint, venue unchecked"
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W093",
+    "canonical": "https://doi.org/10.1016/j.aiopen.2026.11.001",
+    "title": "AI Open · Causal state binding",
+    "evidence": {
+      "patch": {
+        "id": "S2666651026000215",
+        "key": "Jia",
+        "url": "https://doi.org/10.1016/j.aiopen.2026.11.001",
+        "locator": "§§3.2–3.3, 4.2–4.4, 5.2, Fig. 5",
+        "depth": "methods and results / journal",
+        "boundary": "Defeats broad priority. No voluntary pair predating disambiguation. Software outcome is diagnostic accuracy."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W094",
+    "canonical": "https://arxiv.org/abs/2610.33029",
+    "title": "Lessons from Luck",
+    "evidence": {
+      "patch": {
+        "id": "2610.33029",
+        "key": "Luck",
+        "url": "https://arxiv.org/abs/2610.33029",
+        "locator": "§§2–4, Tables 1–2, App. A",
+        "depth": "methods and results / preprint",
+        "boundary": "Defeats same-evidence first-choice novelty in isolation. Writing and exposure assigned. Advice and salience bundled."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W095",
+    "canonical": "https://arxiv.org/abs/2601.22436",
+    "title": "Large Language Model Agents Are Not Always Faithful Self-Evolvers",
+    "evidence": {
+      "patch": {
+        "id": "2601.22436",
+        "key": "Evolve",
+        "url": "https://arxiv.org/abs/2601.22436",
+        "locator": "§§3.3, 4.1, Figs. 2–3, Apps. A, C, D.2",
+        "depth": "methods and results / preprint",
+        "boundary": "Programmed retrieval. Identical full history across evolving trajectories not established."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W096",
+    "canonical": "https://arxiv.org/abs/2611.07554",
+    "title": "The Memory Trap",
+    "evidence": {
+      "patch": {
+        "id": "2611.07554",
+        "key": "Trap",
+        "url": "https://arxiv.org/abs/2611.07554",
+        "locator": "§§2.2, 5, Fig. 9",
+        "depth": "methods and results / preprint",
+        "boundary": "Automatic loading, whole-note comparison. Does not establish intent."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W097",
+    "canonical": "https://arxiv.org/abs/2611.15600",
+    "title": "MemCredit",
+    "evidence": {
+      "patch": {
+        "id": "2611.15600",
+        "key": "Credit",
+        "url": "https://arxiv.org/abs/2611.15600",
+        "locator": "§§3.1–3.2, p. 5",
+        "depth": "methods and results / preprint",
+        "boundary": "Repeated decisions within task. Voluntary hypothesis formation not shown."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W098",
+    "canonical": "https://arxiv.org/abs/2612.36782",
+    "title": "A Lesson Is a Hypothesis",
+    "evidence": {
+      "patch": {
+        "id": "2612.36782",
+        "key": "Hyp",
+        "url": "https://arxiv.org/abs/2612.36782",
+        "locator": "§§3.2–3.3, Algorithm 1",
+        "depth": "methods and results / preprint",
+        "boundary": "Controller schedules failure reflection. Test precedes persistent admission."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W099",
+    "canonical": "https://arxiv.org/abs/2611.05108",
+    "title": "From AutoResearch to Continual AutoResearch",
+    "evidence": {
+      "patch": {
+        "id": "2611.05108",
+        "key": "Cards",
+        "url": "https://arxiv.org/abs/2611.05108",
+        "locator": "§5.5, Apps. B.5, C.2–3, Figs. 13–14",
+        "depth": "methods and results / preprint",
+        "boundary": "Card sets vary as a whole. Individual trace examples are illustrative."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": true
+  },
+  {
+    "work_id": "W100",
+    "canonical": "https://arxiv.org/abs/2605.17641",
+    "title": "Causal Intervention-Based Memory Selection",
+    "evidence": {
+      "patch": {
+        "id": "2605.17641",
+        "key": "CMI",
+        "url": "https://arxiv.org/abs/2605.17641",
+        "locator": "Abstract",
+        "depth": "abstract",
+        "boundary": "Adjacent only. No inference from methods here."
+      }
+    },
+    "resolution": "Keep separate source pins and depth. Match by work, never by local ID.",
+    "explicit_methods_results": false
+  },
+  {
+    "work_id": "W101",
+    "canonical": "https://context4agents.github.io/",
+    "title": "Provenance Discounting of Self-Written Memory in LLM Agents",
+    "evidence": {
+      "patch": {
+        "id": "context4agents.github.io",
+        "key": "Lead",
+        "url": "https://context4agents.github.io/",
+        "locator": "Context4Agents program, accepted papers",
+        "depth": "listing",
+        "boundary": "Methods unresolved. Do not count as evidence of a result."
+      }
+    },
+    "resolution": "Workshop lead only. No paper verified.",
+    "explicit_methods_results": false
+  }
+]

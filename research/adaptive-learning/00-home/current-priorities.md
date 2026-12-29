@@ -1,6 +1,6 @@
 # Current priorities
 
-## Owner decision · 2026-12-28 UTC
+## Earlier question · 2026-12-28 UTC
 
 Decide whether to continue [design work only](../proposals/br-003b/v3/README.md) on the narrowly defined availability effect. Four separate Codex contexts reviewed the earlier design or challenged H5 priority. The revised draft has no independent final review. No pilot, spending, publication, experiment or branch decision. [Latest session](../sessions/2026-12-28.md) · [Original v2](../proposals/br-003b/README.md). The [review](../experiments/br-003a/LITERATURE-REVIEW.md) gives RQ11 first priority. Can an agent that receives a task and neutral memory tools selectively revise knowledge through experience?
 

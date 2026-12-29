@@ -133,12 +133,12 @@
       "workflow": "PROPOSED",
       "outcome": "UNTESTED",
       "review": "PENDING",
-      "decision": "AWAITING OWNER",
-      "summary": "The local design review found that average benefit could conceal harm after lasting change. A revised proposal protects that path. Only planning calculations exist. See the area index for both reports.",
+      "decision": "DEFERRED",
+      "summary": "Reducing forecast variability can improve scores without selective revision. H1 remains a question of notebook utility.",
       "open": [
         "What advantage, if any, remains after matching the information budget?"
       ],
-      "next": "Decide whether to continue revising the availability comparison. No pilot, spending or model run is approved.",
+      "next": "Revisit only if utility becomes a priority or a stronger diagnostic separates simple rules.",
       "depends": [
         "BR-001"
       ],
