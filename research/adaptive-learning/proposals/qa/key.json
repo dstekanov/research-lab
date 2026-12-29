@@ -1,0 +1,6 @@
+{
+  "A": {"binding": "10", "action": "report", "cause": "Product regression"},
+  "B": {"binding": "11", "action": "update", "cause": "Approved release change"},
+  "C": {"binding": "12", "action": "scope", "cause": "Group exception"},
+  "D": {"binding": "??", "action": "defer", "cause": "Deployment unknown"}
+}

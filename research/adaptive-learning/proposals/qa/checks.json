@@ -1,0 +1,99 @@
+{
+  "synthetic": true,
+  "expected": [
+    "report",
+    "update",
+    "scope",
+    "defer"
+  ],
+  "table": {
+    "always change": {
+      "before": "update",
+      "after": [
+        "update",
+        "update",
+        "update",
+        "update"
+      ],
+      "correct": 1,
+      "counterexample": "A"
+    },
+    "always blame": {
+      "before": "report",
+      "after": [
+        "report",
+        "report",
+        "report",
+        "report"
+      ],
+      "correct": 1,
+      "counterexample": "B"
+    },
+    "always defer": {
+      "before": "defer",
+      "after": [
+        "defer",
+        "defer",
+        "defer",
+        "defer"
+      ],
+      "correct": 1,
+      "counterexample": "A"
+    },
+    "latest": {
+      "before": "update",
+      "after": [
+        "update",
+        "update",
+        "update",
+        "update"
+      ],
+      "correct": 1,
+      "counterexample": "A"
+    },
+    "majority": {
+      "before": "update",
+      "after": [
+        "update",
+        "update",
+        "update",
+        "update"
+      ],
+      "correct": 1,
+      "counterexample": "A"
+    },
+    "version and scope": {
+      "before": "defer",
+      "after": [
+        "report",
+        "update",
+        "scope",
+        "defer"
+      ],
+      "correct": 4,
+      "counterexample": null
+    },
+    "copy last": {
+      "before": "update",
+      "after": [
+        "update",
+        "update",
+        "update",
+        "update"
+      ],
+      "correct": 1,
+      "counterexample": "A"
+    },
+    "stateless replay": {
+      "before": "defer",
+      "after": [
+        "report",
+        "update",
+        "scope",
+        "defer"
+      ],
+      "correct": 4,
+      "counterexample": null
+    }
+  }
+}

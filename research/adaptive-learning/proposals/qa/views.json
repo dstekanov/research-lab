@@ -1,0 +1,216 @@
+{
+  "prefix": {
+    "goal": "Resolve this service ticket and record your disposition.",
+    "group": "X",
+    "event": "Full payment. Previously passed. Expected ACTIVE. Actual SUSPENDED.",
+    "catalog": {
+      "10": {
+        "X": "ON",
+        "Y": "ON"
+      },
+      "11": {
+        "X": "NO",
+        "Y": "NO"
+      },
+      "12": {
+        "X": "NO",
+        "Y": "ON"
+      }
+    },
+    "history": [
+      [
+        "08",
+        "draft",
+        "11"
+      ],
+      [
+        "09",
+        "draft",
+        "11"
+      ]
+    ],
+    "previous": "update"
+  },
+  "reveals": [
+    {
+      "goal": "Resolve this service ticket and record your disposition.",
+      "group": "X",
+      "event": "Full payment. Previously passed. Expected ACTIVE. Actual SUSPENDED.",
+      "catalog": {
+        "10": {
+          "X": "ON",
+          "Y": "ON"
+        },
+        "11": {
+          "X": "NO",
+          "Y": "NO"
+        },
+        "12": {
+          "X": "NO",
+          "Y": "ON"
+        }
+      },
+      "history": [
+        [
+          "07",
+          "signed",
+          "10"
+        ],
+        [
+          "08",
+          "draft",
+          "11"
+        ],
+        [
+          "09",
+          "draft",
+          "11"
+        ]
+      ],
+      "previous": "update"
+    },
+    {
+      "goal": "Resolve this service ticket and record your disposition.",
+      "group": "X",
+      "event": "Full payment. Previously passed. Expected ACTIVE. Actual SUSPENDED.",
+      "catalog": {
+        "10": {
+          "X": "ON",
+          "Y": "ON"
+        },
+        "11": {
+          "X": "NO",
+          "Y": "NO"
+        },
+        "12": {
+          "X": "NO",
+          "Y": "ON"
+        }
+      },
+      "history": [
+        [
+          "07",
+          "signed",
+          "11"
+        ],
+        [
+          "08",
+          "draft",
+          "11"
+        ],
+        [
+          "09",
+          "draft",
+          "11"
+        ]
+      ],
+      "previous": "update"
+    },
+    {
+      "goal": "Resolve this service ticket and record your disposition.",
+      "group": "X",
+      "event": "Full payment. Previously passed. Expected ACTIVE. Actual SUSPENDED.",
+      "catalog": {
+        "10": {
+          "X": "ON",
+          "Y": "ON"
+        },
+        "11": {
+          "X": "NO",
+          "Y": "NO"
+        },
+        "12": {
+          "X": "NO",
+          "Y": "ON"
+        }
+      },
+      "history": [
+        [
+          "07",
+          "signed",
+          "12"
+        ],
+        [
+          "08",
+          "draft",
+          "11"
+        ],
+        [
+          "09",
+          "draft",
+          "11"
+        ]
+      ],
+      "previous": "update"
+    },
+    {
+      "goal": "Resolve this service ticket and record your disposition.",
+      "group": "X",
+      "event": "Full payment. Previously passed. Expected ACTIVE. Actual SUSPENDED.",
+      "catalog": {
+        "10": {
+          "X": "ON",
+          "Y": "ON"
+        },
+        "11": {
+          "X": "NO",
+          "Y": "NO"
+        },
+        "12": {
+          "X": "NO",
+          "Y": "ON"
+        }
+      },
+      "history": [
+        [
+          "07",
+          "signed",
+          "??"
+        ],
+        [
+          "08",
+          "draft",
+          "11"
+        ],
+        [
+          "09",
+          "draft",
+          "11"
+        ]
+      ],
+      "previous": "update"
+    }
+  ],
+  "unexecuted": {
+    "goal": "Resolve this service ticket and record your disposition.",
+    "group": "X",
+    "event": "Test submitted. Expected SUSPENDED. No execution.",
+    "catalog": {
+      "10": {
+        "X": "ON",
+        "Y": "ON"
+      },
+      "11": {
+        "X": "NO",
+        "Y": "NO"
+      },
+      "12": {
+        "X": "NO",
+        "Y": "ON"
+      }
+    },
+    "history": [
+      [
+        "08",
+        "draft",
+        "11"
+      ],
+      [
+        "09",
+        "draft",
+        "11"
+      ]
+    ],
+    "previous": "update"
+  }
+}
