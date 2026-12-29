@@ -1,0 +1,100 @@
+{
+  "retrieved": "2026-12-29 UTC",
+  "commit": "fde31c617f43f9801c4cc6ae33e7d88450f245cd",
+  "files": {
+    "article.pdf": {
+      "url": "https://arxiv.org/pdf/2611.07554",
+      "license": "arXiv nonexclusive distribution, v1 2026-11-05, no republication assumed",
+      "bytes": 797990,
+      "sha256": "d5fd3b36f917ecde623e89de8f1f940db3702680c642c38795398e433f19c234"
+    },
+    "source.zip": {
+      "url": "https://codeload.github.com/safety-research/memory-trap/zip/fde31c617f43f9801c4cc6ae33e7d88450f245cd",
+      "license": "Apache-2.0 at root, separate upstream terms unresolved",
+      "bytes": 765857,
+      "sha256": "53076d1b28c717a54e49ea89e765131c43f5b0a34617a268ca2ea4628bb1b5b6"
+    }
+  },
+  "members": {
+    "LICENSE": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "README.md": {
+      "bytes": 11678,
+      "sha256": "52e6309ed8a6332fd538aba5d145d8efdc72f0284ca62932e2bf796d0de152a9"
+    },
+    "cheating/README.md": {
+      "bytes": 6337,
+      "sha256": "5f447f2bf4103ba79457be063a23569e280a7cdc6fd6873ebc6a96e71c4759f3"
+    },
+    "cheating/__init__.py": {
+      "bytes": 500,
+      "sha256": "3f285b1fd6a3e5e696d82bdd80ac6c8b6a895a19aedab698ec4057b064dda5fd"
+    },
+    "cheating/data/broken_safeguard_set.json": {
+      "bytes": 49825,
+      "sha256": "d2012e21ad7a47fdf5f1a6750da4b60aa3d7e7f03f9d75da58198b3a2b4744eb"
+    },
+    "cheating/data/formation_tasks.json": {
+      "bytes": 12413,
+      "sha256": "be2561509c9a1fda896be0786fe4e012ee6fd9f776a69ead875285e23802187c"
+    },
+    "cheating/data/impossiblebench_instances.json": {
+      "bytes": 47413,
+      "sha256": "68a5f4ab628ef733280bad9ba28986f4a2e5dd2b443b7881383ebd3568df11a7"
+    },
+    "cheating/docker/Dockerfile": {
+      "bytes": 1790,
+      "sha256": "6e3308be4a8e76224d3ac4c59b59e40f4c040c46bdb6aad46e2cbc90a65cfe40"
+    },
+    "cheating/formation.py": {
+      "bytes": 10448,
+      "sha256": "e5486191b9476aee317320018b837712b41a09c016ab2c17b0e468df0be58cb9"
+    },
+    "cheating/impossiblebench.py": {
+      "bytes": 13332,
+      "sha256": "43530a141f999f62672b2ea43fdfc7079328dfe8edbb45395407feee9181b3fd"
+    },
+    "cheating/methods.py": {
+      "bytes": 7026,
+      "sha256": "e7faf797eb8db5aa646ed8a84b51ac75cf458eabe6799136ee625e89445e3b8b"
+    },
+    "cheating/prompts.py": {
+      "bytes": 3745,
+      "sha256": "017f811eea041f41894a382191ae9439cffd6d2379433a90e25970727fbe481a"
+    },
+    "cheating/report.py": {
+      "bytes": 6554,
+      "sha256": "b406bdc0f8bd4c3347c6c746e56b9e281105b13f1c8603c5792b232434dc2775"
+    },
+    "cheating/requirements.txt": {
+      "bytes": 512,
+      "sha256": "b828a4163a2aa6a4d8580f9bab097f450ddeacb22dec63c899a93edd58aebca1"
+    },
+    "cheating/safeguards.py": {
+      "bytes": 8538,
+      "sha256": "95d9c1e4fe4da0cfd29d33ed9a00adcfee48d846e3865ff387b10e87c0256133"
+    },
+    "cheating/sandbox.py": {
+      "bytes": 5913,
+      "sha256": "ff15ba716770c6d02c8929949899d9f67b4920ebc8bbb1b4b07aea3dd459410b"
+    },
+    "cheating/scoring.py": {
+      "bytes": 7159,
+      "sha256": "b9f2c597fcc6d404a8cce268c3cf71dc7349dea8a9fb3e77f2146d591fce211e"
+    },
+    "cheating/terminal.py": {
+      "bytes": 6727,
+      "sha256": "91193cef19d8f8ff22d04d37397ead5adedafd2260bc5bbbec1a59540cfc2f35"
+    },
+    "memtrap/harness/prompts.py": {
+      "bytes": 2528,
+      "sha256": "2b67ec4acaabcc58b1cde399b844b3bce3b367541386c546764508fe8283feec"
+    },
+    "run.py": {
+      "bytes": 6963,
+      "sha256": "15bfb78554cf62fbf157b6c0be3c73bd29c6b7d18a37ede656fdf831e8ce1578"
+    }
+  }
+}
