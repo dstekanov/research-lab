@@ -12,7 +12,7 @@ An independent laboratory for computational reproduction and adaptive learning.
 
 **BR-002 · A measurable selection effect.** In the original human sample, removing updates just after unusual outcomes increased the estimated interaction by 8.04% relative to restoring them. The direction held in both contexts. Practical importance remains uncertain. [Paired results](research/adaptive-learning/experiments/br-002/RESULTS.md) · [Independent check](research/adaptive-learning/experiments/br-002/AUDIT.md) · [Reproduce](research/adaptive-learning/experiments/br-002/REPRODUCE.md)
 
-![Research tree showing a partial reproduction, two completed branches and one untested proposal](docs/screenshots/tree-desktop.png)
+![Research tree showing a partial reproduction, three completed branches and one deferred proposal](docs/screenshots/tree-desktop.png)
 
 [Mobile view](docs/screenshots/tree-mobile.png) · [Dataset discovery](research-pipeline/discovery/README.md) · [Novelty assessment](research-pipeline/novelty/README.md) · [Regenerate the tree](research-pipeline/tree/README.md)
 

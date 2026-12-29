@@ -50,7 +50,7 @@ nav button[aria-pressed=true]{border-color:var(--green); color:var(--green)}
 .badge{font:12px var(--mono); border-radius:15px; padding:3px 7px; background:#e5eae6; color:var(--ink)}
 .stage{background:white; border:1px solid var(--line); border-radius:0 14px 14px 14px; box-shadow:0 4px 17px #183e2e06; overflow:clip}
 .workspace{display:grid; grid-template-columns:minmax(0,1fr) clamp(348px,29vw,416px)}
-.map{min-width:0; display:flex; flex-direction:column}
+.map{container-type:inline-size; min-width:0; display:flex; flex-direction:column}
 .toolbar{position:relative; gap:12px; padding:16px 20px; border-bottom:1px solid var(--line)}
 .search{flex:1; min-width:0; color:var(--quiet)}
 .search input{border:0; min-width:0; background:transparent; padding:5px; font-size:14px; flex:1; color:var(--ink)}
@@ -168,6 +168,12 @@ dialog #detail{border:none; padding:18px 20px}
  .control{padding:7px 9px}
  .search input{font-size:16px}
  .search input::placeholder{font-size:14px}
+}
+@container (min-width:770px){
+ .branch{padding-inline:8px}
+ .node{width:min(275px,calc((100cqw - 126px)/3))}
+}
+@container (max-width:769.99px){
  #canvas{padding:22px 17px 24px; overflow-x:auto}
  #forest,.children{display:block; width:100%; max-height:none}
  .branch{padding:0}
@@ -186,6 +192,8 @@ dialog #detail{border:none; padding:18px 20px}
  .thread strong{margin:6px 0}
  .thread .status{font-size:12px}
  .kind{font-size:11px}
+}
+@media(max-width:680px){
  .legend{padding:13px; gap:7px 12px}
  .legend .overline{width:100%}
  footer{flex-direction:column; gap:8px!important}
