@@ -41,6 +41,7 @@ def exercise(browser, width, height, name, shots):
     page.keyboard.press("Enter")
     expect(detail).to_be_visible()
     expect(detail).to_contain_text("BR-002")
+    expect(detail).to_contain_text("Awaiting owner")
     if mobile:
         page.keyboard.press("Escape")
         expect(detail).to_be_hidden()
@@ -52,6 +53,12 @@ def exercise(browser, width, height, name, shots):
     expect(proposal).to_be_visible()
     proposal.click()
     expect(detail).to_contain_text("Untested")
+    expect(detail).to_contain_text("Deferred")
+    if mobile:
+        page.keyboard.press("Escape")
+    page.locator('[data-thread="BR-004"]').click()
+    expect(detail).to_contain_text("Inconclusive")
+    expect(detail).to_contain_text("Concern")
     expect(detail).to_contain_text("Awaiting owner")
     if mobile:
         page.locator("#dismiss").click()

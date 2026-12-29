@@ -43,3 +43,14 @@
 
 - 2026-12-28T01:57:50Z · BR-003B · [Independent design review](sessions/2026-12-28.md) and [H5 priority challenge](proposals/br-003b/h5-review/NOVELTY.md). DESIGN REVISION. PROPOSED / UNTESTED / PENDING / AWAITING OWNER. Local preparation only.
 - 2026-12-29T18:13:47Z · BR-003B · Owner deferred the untested proposal. [Review and findings](reviews/2026-12-29/README.md). No queue transition.
+- 2026-12-29T18:13:48.343929Z · BR-004 · 0000 question · replication → scout · event SHA-256 `23b7a9d0a68325b3fc1e30937faac15e0f3606b340f27c6291b02056a8936160`
+- 2026-12-29T18:15:50.577862Z · BR-004 · 0001 scout · READY → plan · event SHA-256 `9277b1ea83af73681fac3666e7a237681b3023a508c3ea828781ba2a5e6fa28e`
+- 2026-12-29T18:16:20.260351Z · BR-004 · 0002 plan · READY → approve · event SHA-256 `acb4a0ada31a80b9192733b9617843061bc2d39fa55eca58fb22f65fd422b4c5`
+- 2026-12-29T18:16:20.639267Z · BR-004 · 0003 owner · approve → execute · event SHA-256 `ffc3e442031a212f60fe08a0bb047e0928a0c47226580f0f1891a4d5088ddab6`
+- 2026-12-29T19:22:58.601021Z · BR-004 · 0004 execute · CONCERN → audit · event SHA-256 `b647c979b701bf7a5884b3e2c5125dff10d9a98e4ca811e685f99e18b50ce494`
+- 2026-12-29T20:18:27.121437Z · BR-004 · 0005 audit · CONCERN → assess · event SHA-256 `a72fe5f86874eda23c0b99c23a52b26cc0b9ffcbbae883291d783b99f36017a8`
+- 2026-12-29T20:52:08.610478Z · BR-004 · 0006 assess · CONCERN → referee · event SHA-256 `19f300424e0aa86aa4abd1698ccb8c69a9a9163563f110a166be7bfabb14e175`
+- 2026-12-29T20:52:19.633781Z · BR-004 · 0007 referee · CONCERN → ideas · event SHA-256 `289a3202ef5e72d43dbb3389ae7d89203b10ef5d5f2905828e8447faff1c990b`
+- 2026-12-29T20:52:26.691413Z · BR-004 · 0008 ideas · READY → strategy · event SHA-256 `110ffc35ca6017474e0191ddc6a92cffcc708c5d81f9c0086f1c2398ec3b5413`
+- 2026-12-29T20:52:45.850502Z · BR-004 · 0009 strategy · READY → decide · event SHA-256 `ea03464a8e902eed936fe17cc823502b90fee9514e962cedf33e7babcae4c0f0`
+- 2026-12-29T21:02:49Z · [BR-004 methodological audit](experiments/br-004/README.md) at decide. [Three priority claims](reviews/transfer/README.md) blocked. [Synthetic QA shortcut](proposals/qa/README.md) succeeds. No candidate started.

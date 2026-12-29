@@ -146,6 +146,46 @@
         "PROPOSED-BENCHMARK.md"
       ],
       "sources": {}
+    },
+    {
+      "id": "BR-004",
+      "program": "adaptive-learning",
+      "parent": "BR-003A",
+      "title": "When repairs mask defects",
+      "question": "How much of the reported transfer from legitimate stale-test repair to masking product defects can be reproduced from released evidence without new model calls?",
+      "kind": "Reproduction",
+      "stage": "Strategy",
+      "workflow": "COMPLETE",
+      "outcome": "INCONCLUSIVE",
+      "review": "CONCERN",
+      "decision": "AWAITING OWNER",
+      "summary": "The released tasks and printed contrasts check out. Episode records are missing. Change messages cue test updates and six histories supply hundreds of observations.",
+      "open": [
+        "Which deployment decisions followed a note even when visible requirements contradicted it?"
+      ],
+      "next": "Keep the behavioral claim open. Review the synthetic contract check before considering any study.",
+      "depends": [],
+      "evidence": [
+        "README.md",
+        "PLAN.md",
+        "SOURCE-MANIFEST.json",
+        "SCOUT.md",
+        "RESULTS.md",
+        "results.json",
+        "secondary.json",
+        "AUDIT.md",
+        "audit.json",
+        "ASSESSMENT.md",
+        "REFEREE.md",
+        "IDEAS.md",
+        "STRATEGY.md",
+        "REPRODUCE.md",
+        "report.html"
+      ],
+      "sources": {
+        "Preprint": "https://arxiv.org/abs/2611.07554v1",
+        "Code release": "https://github.com/safety-research/memory-trap/tree/fde31c617f43f9801c4cc6ae33e7d88450f245cd"
+      }
     }
   ],
   "engineering": [

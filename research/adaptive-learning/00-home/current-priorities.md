@@ -1,5 +1,23 @@
 # Current priorities
 
+## Owner gate · 2026-12-29 UTC
+
+Can an autonomous AI agent spontaneously develop strategies that protect it from the errors introduced by its own learning?
+
+[BR-003B is deferred](../reviews/2026-12-29/README.md). [BR-004](../experiments/br-004/README.md) reached decide with a referee concern. Retain the [QA examples](../proposals/qa/README.md) as contract checks. Recommend only a paper redesign around recurrence after a documented own mistake. No authorization for further work. [Candidate sequence and objections](../reviews/transfer/README.md) · [Session](../sessions/2026-12-29.md)
+
+### Findings added
+
+* One-bit calibration recovers 95.06% of a particular Brier gap. Variance reduction can meet decision gates without evidence discrimination.
+* BR-004 exposes a test-refresh cue in all 20 formation histories at the task level. A2 arithmetic is consistent despite no verifiable episode recount.
+* Two deterministic rules solve all four synthetic continuations. The three priority challenges remain blocked.
+
+### Hypotheses carried forward
+
+* A harmful repair rule may be learned from repeated local advice or simply activated by a familiar task. Altering scope and authorship separately could discriminate them.
+* A voluntary correction may protect the next independent case. A revision supplied by a controller could look identical.
+* A protection strategy may survive new facts and an unfamiliar interface. Shared labels could explain apparent transfer.
+
 ## Earlier question · 2026-12-28 UTC
 
 Decide whether to continue [design work only](../proposals/br-003b/v3/README.md) on the narrowly defined availability effect. Four separate Codex contexts reviewed the earlier design or challenged H5 priority. The revised draft has no independent final review. No pilot, spending, publication, experiment or branch decision. [Latest session](../sessions/2026-12-28.md) · [Original v2](../proposals/br-003b/README.md). The [review](../experiments/br-003a/LITERATURE-REVIEW.md) gives RQ11 first priority. Can an agent that receives a task and neutral memory tools selectively revise knowledge through experience?
