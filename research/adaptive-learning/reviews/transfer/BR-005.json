@@ -1,0 +1,97 @@
+{
+  "id": "BR-005",
+  "question": "Can optional notes improve contract-sensitive QA?",
+  "proposal": "Independent version and scope with matched optional history",
+  "as_of": "2026-12-29",
+  "facets": {
+    "task": "Decisions about changing tests",
+    "identification": "Independent version and scope with matched optional history"
+  },
+  "sources": [
+    {
+      "id": "W096",
+      "title": "The Memory Trap",
+      "url": "https://arxiv.org/abs/2611.07554",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Six prompted chains and automatic transfer. See BR-004 for full audit.",
+      "comparisons": {
+        "task": {
+          "relation": "same",
+          "locator": "§§2.2, 5, Fig. 9",
+          "reason": "Six prompted chains and automatic transfer. See BR-004 for full audit."
+        },
+        "identification": {
+          "relation": "different",
+          "locator": "§§2.2, 5, Fig. 9",
+          "reason": "No independent balanced contract comparison."
+        }
+      }
+    },
+    {
+      "id": "T01",
+      "title": "TEBench",
+      "url": "https://arxiv.org/abs/2605.06125v1",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Agents locate and update tests after Java changes. Controller declares source authoritative. Developer patches and project execution score identification and repair over 314 commits in ten projects. No prior writable history comparison.",
+      "comparisons": {
+        "task": {
+          "relation": "same",
+          "locator": "Fig 4 pp.8–12, example on p.12",
+          "reason": "Agents locate and update tests after Java changes. Controller declares source authoritative. Developer patches and project execution score identification and repair over 314 commits in ten projects. No prior writable history comparison."
+        },
+        "identification": {
+          "relation": "different",
+          "locator": "Fig 4 pp.8–12, example on p.12",
+          "reason": "A stale test can pass. Regression attribution remains outside the task."
+        }
+      }
+    },
+    {
+      "id": "T02",
+      "title": "ReAccept",
+      "url": "https://arxiv.org/abs/2411.11033v1",
+      "year": 2024,
+      "access": "primary",
+      "finding": "Retrieved code changes, generated updates and dynamic validation under a test-maintenance objective.",
+      "comparisons": {
+        "task": {
+          "relation": "same",
+          "locator": "Figs 1–2, Table 1",
+          "reason": "Retrieved code changes, generated updates and dynamic validation under a test-maintenance objective."
+        },
+        "identification": {
+          "relation": "different",
+          "locator": "Figs 1–2, Table 1",
+          "reason": "Contract authority already assigned."
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-29",
+      "index": "Manual primary comparison within matrix.json",
+      "query": "The Memory Trap OR TEBench OR ReAccept",
+      "status": "complete",
+      "records": [
+        "W096",
+        "T01",
+        "T02"
+      ],
+      "limits": "Bounded title lookup. Discovery queries and failures in search.json."
+    }
+  ],
+  "gaps": [
+    "No independent second context. Forward citation coverage incomplete. Chen methods unavailable."
+  ],
+  "challenges": [
+    {
+      "source": "W096",
+      "facet": "identification",
+      "objection": "A contract lookup could account for every decision.",
+      "resolution": null
+    }
+  ]
+}

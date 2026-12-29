@@ -1,0 +1,342 @@
+{
+  "rule_version": 2,
+  "input_sha256": "498ead25af7bc60b2a9e628745776dc0986221ea3a5dd9fd9f1b41de1e4e2f8d",
+  "decision": "BLOCKED",
+  "blockers": [
+    "No independent second context. Forward citation coverage incomplete. Chen methods unavailable.",
+    "Resolve challenge on T06 / identification."
+  ],
+  "full_matches": [],
+  "by_source": {
+    "T06": {
+      "same": [
+        "task"
+      ],
+      "different": [
+        "identification"
+      ],
+      "unknown": []
+    },
+    "T07": {
+      "same": [
+        "task"
+      ],
+      "different": [
+        "identification"
+      ],
+      "unknown": []
+    },
+    "T08": {
+      "same": [
+        "task"
+      ],
+      "different": [
+        "identification"
+      ],
+      "unknown": []
+    }
+  },
+  "packet": {
+    "as_of": "2026-12-29",
+    "challenges": [
+      {
+        "facet": "identification",
+        "objection": "An apparent revision can be requested source checking or continuation of a supplied error.",
+        "resolution": null,
+        "source": "T06"
+      }
+    ],
+    "facets": {
+      "identification": "Randomized access after an observed own error with independent recurrence",
+      "task": "Acting on a mistaken prior interpretation"
+    },
+    "gaps": [
+      "No independent second context. Forward citation coverage incomplete. Chen methods unavailable."
+    ],
+    "id": "BR-006",
+    "proposal": "Randomized access after an observed own error with independent recurrence",
+    "question": "Does voluntary correction reduce later own-error recurrence?",
+    "searches": [
+      {
+        "date": "2026-12-29",
+        "index": "Manual primary comparison within matrix.json",
+        "limits": "Bounded title lookup. Discovery queries and failures in search.json.",
+        "query": "WikiTrace OR Honest Lying OR ReflecToolBench",
+        "records": [
+          "T06",
+          "T07",
+          "T08"
+        ],
+        "status": "complete"
+      }
+    ],
+    "sources": [
+      {
+        "access": "primary",
+        "comparisons": {
+          "identification": {
+            "locator": "§5.6, Fig 11 p.9, App F, Figs 27–28",
+            "reason": "No isolated effect of an optional persistent correction after a pre-established own error.",
+            "relation": "different"
+          },
+          "task": {
+            "locator": "§5.6, Fig 11 p.9, App F, Figs 27–28",
+            "reason": "A compiler writes immutable source-linked insights. Agent can read runs. Prompt directs descent upon conflict. Insights Only removes evidence and descent prompt. PlanCraft case revises a bad insight during use.",
+            "relation": "same"
+          }
+        },
+        "finding": "A compiler writes immutable source-linked insights. Agent can read runs. Prompt directs descent upon conflict. Insights Only removes evidence and descent prompt. PlanCraft case revises a bad insight during use.",
+        "id": "T06",
+        "title": "WikiTrace",
+        "url": "https://arxiv.org/abs/2611.14320v1",
+        "year": 2026
+      },
+      {
+        "access": "primary",
+        "comparisons": {
+          "identification": {
+            "locator": "§3.2, pp.4–5, Table 2, App A",
+            "reason": "Recurrence and induced repair are precedents. Selection and forced feedback change the claim.",
+            "relation": "different"
+          },
+          "task": {
+            "locator": "§3.2, pp.4–5, Table 2, App A",
+            "reason": "Reflexion writes false memories. Reset re-presents the task. Parser intervention reduces reflection repetition on selected environments. Sixteen frozen tasks, repeated trials, not new families.",
+            "relation": "same"
+          }
+        },
+        "finding": "Reflexion writes false memories. Reset re-presents the task. Parser intervention reduces reflection repetition on selected environments. Sixteen frozen tasks, repeated trials, not new families.",
+        "id": "T07",
+        "title": "Honest Lying",
+        "url": "https://arxiv.org/abs/2605.29463v2",
+        "year": 2026
+      },
+      {
+        "access": "primary",
+        "comparisons": {
+          "identification": {
+            "locator": "§3.5.2, App D",
+            "reason": "Adopting the assistant role need not mean having made the original error.",
+            "relation": "different"
+          },
+          "task": {
+            "locator": "§3.5.2, App D",
+            "reason": "Unprompted continuation after pre-generated tool dialogues, judged diagnosis and correction.",
+            "relation": "same"
+          }
+        },
+        "finding": "Unprompted continuation after pre-generated tool dialogues, judged diagnosis and correction.",
+        "id": "T08",
+        "title": "ReflecToolBench",
+        "url": "https://aclanthology.org/2026.findings-acl.86.pdf",
+        "year": 2026
+      }
+    ]
+  },
+  "families": [
+    [
+      "T06"
+    ],
+    [
+      "T07"
+    ],
+    [
+      "T08"
+    ]
+  ],
+  "comparison": {
+    "proposed": {
+      "question": "Does voluntary correction reduce later own-error recurrence?",
+      "method": null,
+      "dataset": null,
+      "model": null,
+      "assumptions": null,
+      "evaluation": null,
+      "findings": null,
+      "contribution": "Randomized access after an observed own error with independent recurrence",
+      "hypothesis": null
+    },
+    "sources": {
+      "T06": {
+        "question": {
+          "relation": "unknown"
+        },
+        "method": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "relation": "unknown"
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        }
+      },
+      "T07": {
+        "question": {
+          "relation": "unknown"
+        },
+        "method": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "relation": "unknown"
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        }
+      },
+      "T08": {
+        "question": {
+          "relation": "unknown"
+        },
+        "method": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "relation": "unknown"
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        }
+      }
+    }
+  },
+  "facet_evidence": {
+    "identification": {
+      "same": [],
+      "different": [
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "unknown": [],
+      "status": "difference in reviewed set"
+    },
+    "task": {
+      "same": [
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "different": [],
+      "unknown": [],
+      "status": "precedent"
+    }
+  },
+  "claim_map": {},
+  "counterevidence": {},
+  "rubric": {
+    "Interesting": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Who asks the question and which competing predictions matter?"
+    },
+    "Novel": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Which operational difference survives the closest published test?"
+    },
+    "Fruitful": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Which follow-up changes after a null or contrary result?"
+    },
+    "Useful": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Who would change a decision and how?"
+    },
+    "Verifiable": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Can a reviewer trace inputs, controls and the falsifier?"
+    },
+    "Comparative advantage": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "What improves over the strongest alternative at comparable cost?"
+    }
+  },
+  "recommendation": {
+    "action": "Resolve the listed evidence gaps before making a distinction.",
+    "basis": {
+      "matches": [],
+      "comparisons": {
+        "T06": {
+          "same": [
+            "task"
+          ],
+          "different": [
+            "identification"
+          ],
+          "unknown": []
+        },
+        "T07": {
+          "same": [
+            "task"
+          ],
+          "different": [
+            "identification"
+          ],
+          "unknown": []
+        },
+        "T08": {
+          "same": [
+            "task"
+          ],
+          "different": [
+            "identification"
+          ],
+          "unknown": []
+        }
+      },
+      "unresolved": [
+        "No independent second context. Forward citation coverage incomplete. Chen methods unavailable.",
+        "Resolve challenge on T06 / identification."
+      ]
+    },
+    "scope": "Human review required. Reproductions and null results retain value. No inference of priority or authority to run or publish."
+  }
+}

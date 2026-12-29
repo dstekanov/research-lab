@@ -1,0 +1,97 @@
+{
+  "id": "BR-006",
+  "question": "Does voluntary correction reduce later own-error recurrence?",
+  "proposal": "Randomized access after an observed own error with independent recurrence",
+  "as_of": "2026-12-29",
+  "facets": {
+    "task": "Acting on a mistaken prior interpretation",
+    "identification": "Randomized access after an observed own error with independent recurrence"
+  },
+  "sources": [
+    {
+      "id": "T06",
+      "title": "WikiTrace",
+      "url": "https://arxiv.org/abs/2611.14320v1",
+      "year": 2026,
+      "access": "primary",
+      "finding": "A compiler writes immutable source-linked insights. Agent can read runs. Prompt directs descent upon conflict. Insights Only removes evidence and descent prompt. PlanCraft case revises a bad insight during use.",
+      "comparisons": {
+        "task": {
+          "relation": "same",
+          "locator": "§5.6, Fig 11 p.9, App F, Figs 27–28",
+          "reason": "A compiler writes immutable source-linked insights. Agent can read runs. Prompt directs descent upon conflict. Insights Only removes evidence and descent prompt. PlanCraft case revises a bad insight during use."
+        },
+        "identification": {
+          "relation": "different",
+          "locator": "§5.6, Fig 11 p.9, App F, Figs 27–28",
+          "reason": "No isolated effect of an optional persistent correction after a pre-established own error."
+        }
+      }
+    },
+    {
+      "id": "T07",
+      "title": "Honest Lying",
+      "url": "https://arxiv.org/abs/2605.29463v2",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Reflexion writes false memories. Reset re-presents the task. Parser intervention reduces reflection repetition on selected environments. Sixteen frozen tasks, repeated trials, not new families.",
+      "comparisons": {
+        "task": {
+          "relation": "same",
+          "locator": "§3.2, pp.4–5, Table 2, App A",
+          "reason": "Reflexion writes false memories. Reset re-presents the task. Parser intervention reduces reflection repetition on selected environments. Sixteen frozen tasks, repeated trials, not new families."
+        },
+        "identification": {
+          "relation": "different",
+          "locator": "§3.2, pp.4–5, Table 2, App A",
+          "reason": "Recurrence and induced repair are precedents. Selection and forced feedback change the claim."
+        }
+      }
+    },
+    {
+      "id": "T08",
+      "title": "ReflecToolBench",
+      "url": "https://aclanthology.org/2026.findings-acl.86.pdf",
+      "year": 2026,
+      "access": "primary",
+      "finding": "Unprompted continuation after pre-generated tool dialogues, judged diagnosis and correction.",
+      "comparisons": {
+        "task": {
+          "relation": "same",
+          "locator": "§3.5.2, App D",
+          "reason": "Unprompted continuation after pre-generated tool dialogues, judged diagnosis and correction."
+        },
+        "identification": {
+          "relation": "different",
+          "locator": "§3.5.2, App D",
+          "reason": "Adopting the assistant role need not mean having made the original error."
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-29",
+      "index": "Manual primary comparison within matrix.json",
+      "query": "WikiTrace OR Honest Lying OR ReflecToolBench",
+      "status": "complete",
+      "records": [
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "limits": "Bounded title lookup. Discovery queries and failures in search.json."
+    }
+  ],
+  "gaps": [
+    "No independent second context. Forward citation coverage incomplete. Chen methods unavailable."
+  ],
+  "challenges": [
+    {
+      "source": "T06",
+      "facet": "identification",
+      "objection": "An apparent revision can be requested source checking or continuation of a supplied error.",
+      "resolution": null
+    }
+  ]
+}

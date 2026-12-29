@@ -1,0 +1,14 @@
+{
+  "id": "BR-006",
+  "question": "Does voluntary correction reduce later own-error recurrence?",
+  "proposal": "Randomized access after an observed own error with independent recurrence",
+  "as_of": "2026-12-29",
+  "facets": {
+    "task": "Acting on a mistaken prior interpretation",
+    "identification": "Randomized access after an observed own error with independent recurrence"
+  },
+  "sources": [],
+  "searches": [],
+  "gaps": [],
+  "challenges": []
+}

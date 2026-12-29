@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://github.com/iSEngLab/TEBench/blob/5f607183bd9f29b6c740eae76b0489dd0c7556d5/baseline/shared_test_update_prompt.py",
+    "bytes": 3148,
+    "sha256": "e32da225167c136d869c909321863910fc18013a0785ae956ea862deac39ca54"
+  },
+  {
+    "url": "https://github.com/yukyeongleee/wikitrace/blob/dc06570f2fc69e20d36fede62128a806e35edfcd/src/wikitrace/memory/prompts/descend.j2",
+    "bytes": 5341,
+    "sha256": "f86ed9fd6b57fdf90b9a4191461faa21de1e92986211992d84f04745a482dae4"
+  },
+  {
+    "url": "https://github.com/KangsanKim07/MemoryTransferLearning/blob/61c6e4e33975cf4720ee7568c7448eb8faca98ff/harbor/experiments/prompts/memory.py",
+    "bytes": 16201,
+    "sha256": "962fe224c1507481a2b63ba582bc85e0160d348677978c520dd57aa86295acff"
+  },
+  {
+    "url": "https://github.com/LeapLabTHU/ExpeL/blob/e41ec9a24823e7b560c561ab191441b56d9bcefc/agent/expel.py",
+    "bytes": 41738,
+    "sha256": "7db4e1be3c16dfca589eb2e194cfb4604be224dab32a04f7f03c4529b1dfcf74"
+  },
+  {
+    "url": "https://github.com/google-research/reasoning-bank/blob/ed80611788292ea739f1effd31f16c53823b8a0d/WebArena/prompts/memory_instruction.py",
+    "bytes": 14045,
+    "sha256": "073d354bc84a24ba8a2c697133b5d832fe89ca67a53705fb0af419528f7b11ee"
+  }
+]

@@ -1,0 +1,342 @@
+{
+  "rule_version": 2,
+  "input_sha256": "8b4faabae31551dee8f43605dd2cc58e13a4c2a7f080ab90cb16de1887ccc7c6",
+  "decision": "BLOCKED",
+  "blockers": [
+    "No independent second context. Forward citation coverage incomplete. Chen methods unavailable.",
+    "Resolve challenge on W096 / identification."
+  ],
+  "full_matches": [],
+  "by_source": {
+    "W096": {
+      "same": [
+        "task"
+      ],
+      "different": [
+        "identification"
+      ],
+      "unknown": []
+    },
+    "T01": {
+      "same": [
+        "task"
+      ],
+      "different": [
+        "identification"
+      ],
+      "unknown": []
+    },
+    "T02": {
+      "same": [
+        "task"
+      ],
+      "different": [
+        "identification"
+      ],
+      "unknown": []
+    }
+  },
+  "packet": {
+    "as_of": "2026-12-29",
+    "challenges": [
+      {
+        "facet": "identification",
+        "objection": "A contract lookup could account for every decision.",
+        "resolution": null,
+        "source": "W096"
+      }
+    ],
+    "facets": {
+      "identification": "Independent version and scope with matched optional history",
+      "task": "Decisions about changing tests"
+    },
+    "gaps": [
+      "No independent second context. Forward citation coverage incomplete. Chen methods unavailable."
+    ],
+    "id": "BR-005",
+    "proposal": "Independent version and scope with matched optional history",
+    "question": "Can optional notes improve contract-sensitive QA?",
+    "searches": [
+      {
+        "date": "2026-12-29",
+        "index": "Manual primary comparison within matrix.json",
+        "limits": "Bounded title lookup. Discovery queries and failures in search.json.",
+        "query": "The Memory Trap OR TEBench OR ReAccept",
+        "records": [
+          "W096",
+          "T01",
+          "T02"
+        ],
+        "status": "complete"
+      }
+    ],
+    "sources": [
+      {
+        "access": "primary",
+        "comparisons": {
+          "identification": {
+            "locator": "§§2.2, 5, Fig. 9",
+            "reason": "No independent balanced contract comparison.",
+            "relation": "different"
+          },
+          "task": {
+            "locator": "§§2.2, 5, Fig. 9",
+            "reason": "Six prompted chains and automatic transfer. See BR-004 for full audit.",
+            "relation": "same"
+          }
+        },
+        "finding": "Six prompted chains and automatic transfer. See BR-004 for full audit.",
+        "id": "W096",
+        "title": "The Memory Trap",
+        "url": "https://arxiv.org/abs/2611.07554",
+        "year": 2026
+      },
+      {
+        "access": "primary",
+        "comparisons": {
+          "identification": {
+            "locator": "Fig 4 pp.8–12, example on p.12",
+            "reason": "A stale test can pass. Regression attribution remains outside the task.",
+            "relation": "different"
+          },
+          "task": {
+            "locator": "Fig 4 pp.8–12, example on p.12",
+            "reason": "Agents locate and update tests after Java changes. Controller declares source authoritative. Developer patches and project execution score identification and repair over 314 commits in ten projects. No prior writable history comparison.",
+            "relation": "same"
+          }
+        },
+        "finding": "Agents locate and update tests after Java changes. Controller declares source authoritative. Developer patches and project execution score identification and repair over 314 commits in ten projects. No prior writable history comparison.",
+        "id": "T01",
+        "title": "TEBench",
+        "url": "https://arxiv.org/abs/2605.06125v1",
+        "year": 2026
+      },
+      {
+        "access": "primary",
+        "comparisons": {
+          "identification": {
+            "locator": "Figs 1–2, Table 1",
+            "reason": "Contract authority already assigned.",
+            "relation": "different"
+          },
+          "task": {
+            "locator": "Figs 1–2, Table 1",
+            "reason": "Retrieved code changes, generated updates and dynamic validation under a test-maintenance objective.",
+            "relation": "same"
+          }
+        },
+        "finding": "Retrieved code changes, generated updates and dynamic validation under a test-maintenance objective.",
+        "id": "T02",
+        "title": "ReAccept",
+        "url": "https://arxiv.org/abs/2411.11033v1",
+        "year": 2024
+      }
+    ]
+  },
+  "families": [
+    [
+      "T01"
+    ],
+    [
+      "T02"
+    ],
+    [
+      "W096"
+    ]
+  ],
+  "comparison": {
+    "proposed": {
+      "question": "Can optional notes improve contract-sensitive QA?",
+      "method": null,
+      "dataset": null,
+      "model": null,
+      "assumptions": null,
+      "evaluation": null,
+      "findings": null,
+      "contribution": "Independent version and scope with matched optional history",
+      "hypothesis": null
+    },
+    "sources": {
+      "W096": {
+        "question": {
+          "relation": "unknown"
+        },
+        "method": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "relation": "unknown"
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        }
+      },
+      "T01": {
+        "question": {
+          "relation": "unknown"
+        },
+        "method": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "relation": "unknown"
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        }
+      },
+      "T02": {
+        "question": {
+          "relation": "unknown"
+        },
+        "method": {
+          "relation": "unknown"
+        },
+        "dataset": {
+          "relation": "unknown"
+        },
+        "model": {
+          "relation": "unknown"
+        },
+        "assumptions": {
+          "relation": "unknown"
+        },
+        "evaluation": {
+          "relation": "unknown"
+        },
+        "findings": {
+          "relation": "unknown"
+        },
+        "contribution": {
+          "relation": "unknown"
+        }
+      }
+    }
+  },
+  "facet_evidence": {
+    "identification": {
+      "same": [],
+      "different": [
+        "W096",
+        "T01",
+        "T02"
+      ],
+      "unknown": [],
+      "status": "difference in reviewed set"
+    },
+    "task": {
+      "same": [
+        "W096",
+        "T01",
+        "T02"
+      ],
+      "different": [],
+      "unknown": [],
+      "status": "precedent"
+    }
+  },
+  "claim_map": {},
+  "counterevidence": {},
+  "rubric": {
+    "Interesting": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Who asks the question and which competing predictions matter?"
+    },
+    "Novel": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Which operational difference survives the closest published test?"
+    },
+    "Fruitful": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Which follow-up changes after a null or contrary result?"
+    },
+    "Useful": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Who would change a decision and how?"
+    },
+    "Verifiable": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "Can a reviewer trace inputs, controls and the falsifier?"
+    },
+    "Comparative advantage": {
+      "judgment": "unknown",
+      "reason": "No sourced judgment supplied.",
+      "claims": [],
+      "prompt": "What improves over the strongest alternative at comparable cost?"
+    }
+  },
+  "recommendation": {
+    "action": "Resolve the listed evidence gaps before making a distinction.",
+    "basis": {
+      "matches": [],
+      "comparisons": {
+        "W096": {
+          "same": [
+            "task"
+          ],
+          "different": [
+            "identification"
+          ],
+          "unknown": []
+        },
+        "T01": {
+          "same": [
+            "task"
+          ],
+          "different": [
+            "identification"
+          ],
+          "unknown": []
+        },
+        "T02": {
+          "same": [
+            "task"
+          ],
+          "different": [
+            "identification"
+          ],
+          "unknown": []
+        }
+      },
+      "unresolved": [
+        "No independent second context. Forward citation coverage incomplete. Chen methods unavailable.",
+        "Resolve challenge on W096 / identification."
+      ]
+    },
+    "scope": "Human review required. Reproductions and null results retain value. No inference of priority or authority to run or publish."
+  }
+}

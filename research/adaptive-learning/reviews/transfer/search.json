@@ -1,0 +1,326 @@
+[
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "test oracle problem stale tests requirements evolution test co-evolution fault attribution ICSE ASE ISSTA FSE TEBench",
+    "screened": [
+      "https://tbok.istqb.org/view-pdf/id/7",
+      "https://arxiv.science/abs/2605.06125",
+      "https://paperity.org/p/374319065/breaking-stale-or-missing-benchmarking-coding-agents-on-project-level-test-evolution",
+      "https://web.eecs.umich.edu/~weimerw/2024-481F/readings/testoracles.pdf#page=1",
+      "https://www.researchgate.net/publication/305793864_Test_Oracle_Strategies_for_Model-Based_Testing"
+    ],
+    "disposition": "TEBench"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org LLM stale tests regression specification change benchmark contract test maintenance agents memory",
+    "screened": [
+      "https://arxiv.org/abs/2605.06527"
+    ],
+    "disposition": "S02 inherited background"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "\"TEBench\" test evolution citing benchmark agents 2605.06125",
+    "screened": [
+      "https://arxiv.org/abs/2605.06125",
+      "https://huggingface.co/datasets/iSEngLab/TEBench",
+      "https://www.alphaxiv.org/abs/2605.06125",
+      "https://mlsanity.com/paper/2605.06125/",
+      "https://awesomepapers.io/ai-for-code/papers/2605.06125"
+    ],
+    "disposition": "TEBench, duplicate listings"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "\"Provenance Discounting of Self-Written Memory\" Chen Chen PDF",
+    "screened": [
+      "https://context4agents.github.io/",
+      "https://borowiecki.dev/pdf/2612.41075#page=6"
+    ],
+    "disposition": "Chen listing only"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:openreview.net LLM agents self correction own errors memory negative transfer recurrence ICLR NeurIPS",
+    "screened": [
+      "https://openreview.net/pdf"
+    ],
+    "disposition": "No additional primary comparison retained. Unrelated task, duplicate or secondary source."
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:aclanthology.org language agent self-generated errors memory self-correction without external critique source monitoring",
+    "screened": [
+      "https://aclanthology.org/2026.findings-acl.86/",
+      "https://aclanthology.org/2024.tacl-1.78/",
+      "https://aclanthology.org/2026.aacl-long.133/",
+      "https://aclanthology.org/2026.aacl-tutorials.4.pdf#page=2",
+      "https://aclanthology.org/volumes/2024.findings-emnlp/"
+    ],
+    "disposition": "ReflecToolBench"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org \"Reflexion\" self correction agents repeated errors voluntary strategic memory recurrence",
+    "screened": [
+      "https://arxiv.org/pdf/2404.10952#page=5"
+    ],
+    "disposition": "No additional primary comparison retained. Unrelated task, duplicate or secondary source."
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:proceedings.mlr.press concept drift selective forgetting memory interference belief revision exception learning ICML",
+    "screened": [
+      "https://proceedings.mlr.press/v235/steinmann24a.html",
+      "https://proceedings.mlr.press/v306/kim26ah.html",
+      "https://proceedings.mlr.press/v260/zhang25d.html",
+      "https://proceedings.mlr.press/v306/su26l.html",
+      "https://proceedings.mlr.press/v266/eliades25a.html"
+    ],
+    "disposition": "Drift to Coherence"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org autonomous language agent learned strategy induction cross-domain transfer negative transfer memory ExpeL ReasoningBank Dynamic Cheatsheet",
+    "screened": [
+      "https://arxiv.org/pdf/2508.17281#page=19"
+    ],
+    "disposition": "No additional primary comparison retained. Unrelated task, duplicate or secondary source."
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org \"Lessons from Luck\" learning from failure protective strategy transfer between tasks",
+    "screened": [
+      "https://arxiv.org/abs/2610.33029"
+    ],
+    "disposition": "Lessons from Luck"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "agent experience transfer across domains \"ReasoningBank\" \"ExpeL\" COLM memory generalization controlled transfer",
+    "screened": [
+      "https://www.preprints.org/manuscript/202610.0937",
+      "https://www.alphaxiv.org/abs/2611.recursive-self-improvement-llm-agents.pdf#page=15",
+      "https://bytez.com/docs/arxiv/2610.19581/paper",
+      "https://github.com/Shiyao-Huang/awesome-agent-evolution/blob/main/paper-reviews/review-2509.25140-reasoningbank.md",
+      "https://pith.science/paper/2308.10144"
+    ],
+    "disposition": "ExpeL"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "LLM agent epistemic vigilance self correction memory counterfactual \"self-generated\" error learning from failure repeated mistakes benchmark 2026",
+    "screened": [
+      "https://arxiv.org/abs/2605.29463",
+      "https://huggingface.co/papers",
+      "https://www.preprints.org/manuscript/202608.0265",
+      "https://borowiecki.dev/pdf/2611.08644#page=1",
+      "https://aclanthology.org/2025.emnlp-main.1231.pdf#page=1"
+    ],
+    "disposition": "Honest Lying"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "\"ScrambleToolBench\" \"DejaVuBench\" HABIT-Bench memory agent benchmark updates",
+    "screened": [
+      "https://huggingface.co/papers",
+      "https://huggingface.co/papers",
+      "https://aibenchmarkradar.com/topics/agents"
+    ],
+    "disposition": "No additional primary comparison retained. Unrelated task, duplicate or secondary source."
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:pivotal-research.org/projects memory agent safety persona evidence",
+    "screened": [
+      "https://www.pivotal-research.org/projects",
+      "https://www.pivotal-research.org/projects",
+      "https://www.pivotal-research.org/projects",
+      "https://www.pivotal-research.org/projects",
+      "https://www.pivotal-research.org/projects"
+    ],
+    "disposition": "Pivotal framing project only"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org \"The Memory Trap\" \"Liang\" overgeneralize agents memory citing",
+    "screened": [
+      "https://arxiv.org/abs/2611.07554"
+    ],
+    "disposition": "Memory Trap only"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "\"Honest Lying\" \"memory confabulation\" agent correction arxiv cited 2026",
+    "screened": [
+      "https://arxiv.org/abs/2605.29463",
+      "https://scirate.com/search",
+      "https://mlsanity.com/paper/2605.29463/",
+      "https://huggingface.co/papers",
+      "https://huggingface.co/papers"
+    ],
+    "disposition": "Honest Lying duplicates"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org \"ExpeL\" \"cross-domain\" memory skill transfer agent negative transfer strategy induction",
+    "screened": [
+      "no usable URL"
+    ],
+    "disposition": "No additional primary comparison retained. Unrelated task, duplicate or secondary source."
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org \"TEBench\" test evolution \"Shang\" test maintenance stale",
+    "screened": [
+      "https://arxiv.org/abs/2605.06125"
+    ],
+    "disposition": "TEBench"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:dl.acm.org ICSE FSE ASE ISSTA test co-evolution stale tests broken oracle repair",
+    "screened": [
+      "https://dl.acm.org/doi/pdf/10.1145/3635713#page=2",
+      "https://dl.acm.org/doi/pdf/10.1145/3832232"
+    ],
+    "disposition": "No additional primary comparison retained. Unrelated task, duplicate or secondary source."
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:openreview.net COLM agents \"memory\" experience transfer failure learning",
+    "screened": [
+      "https://openreview.net/pdf",
+      "https://openreview.net/search"
+    ],
+    "disposition": "No additional primary comparison retained. Unrelated task, duplicate or secondary source."
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org \"Provenance Discounting\" \"Chen\" memory",
+    "screened": [
+      "no usable URL"
+    ],
+    "disposition": "No arXiv result"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:github.com \"Honest Lying\" \"Memory Confabulation\" Reflexion RRR",
+    "screened": [
+      "https://github.com/VladimirGutuev/cross-agent-memory/blob/main/RESEARCH.md",
+      "https://github.com/hleserg/atman/issues/1749",
+      "https://github.com/xiaohuiyan/awesome-experience-driven-agents",
+      "https://github.com/EuniAI/awesome-code-agents/issues/304",
+      "https://github.com/trionlabs/awesome-ai-memory"
+    ],
+    "disposition": "No verified author code"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "\"Reuse or Adapt?\" \"Verified Procedural Memory\" Xiang task shifts",
+    "screened": [
+      "https://context4agents.github.io/",
+      "https://huggingface.co/papers",
+      "https://huggingface.co/papers",
+      "https://arxiv-troller.com/",
+      "https://huggingface.co/papers"
+    ],
+    "disposition": "Workshop lead only"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "\"TEBench\" \"test evolution\" benchmark follow-up \"test-breaking\" 2026 other agents",
+    "screened": [
+      "https://arxiv.org/abs/2605.06125",
+      "https://github.com/iSEngLab/TEBench/blob/main/README.md",
+      "https://arxiv.science/abs/2605.06125",
+      "https://huggingface.co/papers",
+      "https://www.researchgate.net/publication/404627758_Breaking_Stale_or_Missing_Benchmarking_Coding_Agents_on_Project-Level_Test_Evolution"
+    ],
+    "disposition": "TEBench, no independent citation verified"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "\"ExpeL\" \"ReasoningBank\" transferable memory strategies cross-domain benchmark ablation 2026 arxiv.org",
+    "screened": [
+      "https://www.preprints.org/frontend/manuscript/08389532438bf603271f7ec7d703438e/download_pub#page=16",
+      "https://www.preprints.org/manuscript/202610.0937",
+      "https://www.scribd.com/document/1070097793/Google",
+      "https://arxiv.cnoctave.top/pdf/2611.14320#page=5",
+      "https://www.alphaxiv.org/audio/2308.10144"
+    ],
+    "disposition": "WikiTrace and ExpeL"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "arxiv agents automatic self-repair memory false generalization \"confabulation\" Dixit transfer learned mistakes",
+    "screened": [
+      "https://arxiv.org/abs/2605.29463",
+      "https://owu.terracat.net/search/",
+      "https://stacks.braintank.ai/p/2605.29463.html",
+      "https://www.roboticscenter.ai/research/papers/honest-lying-understanding-memory-confabulation-in-reflexive-agents-2605",
+      "https://huggingface.co/papers"
+    ],
+    "disposition": "Honest Lying"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "\"REACCEPT\" Chi automated co-evolution production tests arxiv ISSTA",
+    "screened": [
+      "https://arxiv.org/abs/2411.11033",
+      "https://ink.library.smu.edu.sg/sis_research/10286/",
+      "https://www.researchgate.net/publication/392913721_REACCEPT_Automated_Co-evolution_of_Production_and_Test_Code_Based_on_Dynamic_Validation_and_Large_Language_Models",
+      "https://dblp.dagstuhl.de/rec/journals/pacmse/ChiWHYCSS25.html",
+      "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-02/junsun-CV.pdf#page=7"
+    ],
+    "disposition": "ReAccept"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org \"WikiTrace\" memory conflicts agent insights prior tasks revision",
+    "screened": [
+      "https://arxiv.org/abs/2611.14320"
+    ],
+    "disposition": "WikiTrace"
+  },
+  {
+    "date": "2026-12-29",
+    "index": "public web",
+    "query": "site:arxiv.org \"memory\" agent \"negative transfer\" strategy cross-domain skill provenance learning control benchmark",
+    "screened": [
+      "https://arxiv.org/abs/2604.14004",
+      "https://arxiv.org/pdf/2207.10131#page=11",
+      "https://arxiv.org/abs/2103.04224"
+    ],
+    "disposition": "Memory Transfer Learning"
+  }
+]
