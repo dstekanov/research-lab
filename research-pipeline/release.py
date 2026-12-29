@@ -1,4 +1,5 @@
 """Validate tracked package internals and inspect new Git blobs without reading private workspaces."""
+import ast
 import hashlib
 import json
 import re
@@ -86,6 +87,30 @@ def inspect_links():
     print(f"{len(paths)} tracked files, {checked} internal links, {hashes} artifact digests")
 
 
+def matrix_product(name, text, match):
+    """Recognize a Python assignment with a matrix product by a PMF call."""
+    if not name.endswith(".py") or not match.group().endswith(".pmf"):
+        return False
+    try:
+        tree = ast.parse(text)
+    except (SyntaxError, ValueError):
+        return False
+    line = text.count("\n", 0, match.start()) + 1
+    column = len(text[:match.start()].rsplit("\n", 1)[-1].encode())
+    for node in ast.walk(tree):
+        if not isinstance(node, (ast.Assign, ast.AugAssign)):
+            continue
+        expr = node.value
+        if (isinstance(expr, ast.BinOp) and isinstance(expr.op, ast.MatMult)
+                and isinstance(expr.left, ast.Name) and isinstance(expr.right, ast.Call)
+                and isinstance(expr.right.func, ast.Attribute) and expr.right.func.attr == "pmf"
+                and (expr.lineno, expr.col_offset) == (line, column)
+                and expr.right.func.end_lineno == line
+                and expr.right.func.end_col_offset == column + len(match.group().encode())):
+            return True
+    return False
+
+
 def history():
     """Heuristic screen, to supplement manual review of patches and images."""
     forbidden = re.compile(
@@ -112,7 +137,10 @@ def history():
             if name.endswith(".png"):
                 require(data.startswith(b"\x89PNG\r\n\x1a\n"), "Invalid PNG " + name)
                 continue
-            require(not sensitive.search(data.decode()), f"Review possible sensitive text in {name} ({sha})")
+            text = data.decode()
+            for match in sensitive.finditer(text):
+                require(matrix_product(name, text, match),
+                        f"Review possible sensitive text in {name} ({sha})")
     print(f"{len(revisions)} commits, {len(blobs)} unique blobs screened")
 
 
