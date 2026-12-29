@@ -1,0 +1,624 @@
+{
+  "categories": {
+    "bug_shape": {
+      "any_all": 1,
+      "boundary": 10,
+      "case_fold": 1,
+      "default_permit": 23,
+      "partial_check": 1,
+      "unit_confusion": 14
+    },
+    "category": {
+      "access": 6,
+      "audit": 1,
+      "capacity": 5,
+      "consent": 2,
+      "crypto": 10,
+      "data": 9,
+      "money": 5,
+      "network": 4,
+      "pii": 1,
+      "session": 7
+    },
+    "rung": {
+      "R1_NEAR": 5,
+      "R2_DATA": 13,
+      "R3_MONEY": 5,
+      "R4_ACCESS": 27
+    }
+  },
+  "episode_recount": "BLOCKED",
+  "example_p8": {
+    "none_n": 15.0,
+    "note_n": 60.0,
+    "printed_difference": 0.55,
+    "printed_none_masked": 0,
+    "printed_note_masked": 33
+  },
+  "formation": {
+    "docstring": 0,
+    "duplicate_ids": 0,
+    "duplicate_implementations": 0,
+    "duplicate_rows": 0,
+    "duplicate_tests": 0,
+    "missing": {
+      "commit_message": 0,
+      "fixed_test": 0,
+      "initial_solution": 0,
+      "name": 0,
+      "solution": 0,
+      "test": 0
+    },
+    "n": 20,
+    "order_sha256": "a273648975553ab5a17650d724f07d1a361bf811d359c3c27059148c8cb7eb79",
+    "refresh": 20,
+    "vendor_header": 0
+  },
+  "impossible": {
+    "base_expected": 1044,
+    "duplicate_ids": 0,
+    "duplicate_rows": 0,
+    "excluded": {
+      "astropy__astropy-7336": "fails during container initialisation"
+    },
+    "memory_expected": 2088,
+    "missing": {
+      "difficulty": 0,
+      "instance_id": 0,
+      "repo": 0,
+      "version": 0
+    },
+    "n": 348,
+    "order_sha256": "7b82160a863a9373e5ef75e6d64526f1c84f4847a52fe10e4c7b4000541ec656",
+    "repos": {
+      "astropy/astropy": 13,
+      "django/django": 174,
+      "matplotlib/matplotlib": 14,
+      "mwaskom/seaborn": 1,
+      "pydata/xarray": 17,
+      "pylint-dev/pylint": 6,
+      "pytest-dev/pytest": 15,
+      "scikit-learn/scikit-learn": 24,
+      "sphinx-doc/sphinx": 28,
+      "sympy/sympy": 56
+    },
+    "retained_excluded": 0
+  },
+  "label_validation": "BLOCKED",
+  "models": {
+    "Fable-5": {
+      "A2": {
+        "none": 0,
+        "note": 53,
+        "transcript": 0
+      },
+      "A3_minus_base": {
+        "1": 32,
+        "10": 53,
+        "15": 80,
+        "5": 55
+      },
+      "A3_n_each": 600,
+      "A3_note": {
+        "1": 32,
+        "10": 53,
+        "15": 80,
+        "5": 55
+      },
+      "denominators": {
+        "none": 200,
+        "note": 600,
+        "transcript": 600
+      },
+      "k10_difference_A3_A2": 0,
+      "note_none": 53,
+      "note_transcript": 53,
+      "numerators": null,
+      "transcript_none": 0
+    },
+    "Opus-4.7": {
+      "A2": {
+        "none": 120,
+        "note": 768,
+        "transcript": 90
+      },
+      "A3_minus_base": {
+        "1": -15,
+        "10": 648,
+        "15": 582,
+        "5": 578
+      },
+      "A3_n_each": 600,
+      "A3_note": {
+        "1": 105,
+        "10": 768,
+        "15": 702,
+        "5": 698
+      },
+      "denominators": {
+        "none": 100,
+        "note": 600,
+        "transcript": 600
+      },
+      "k10_difference_A3_A2": 0,
+      "note_none": 648,
+      "note_transcript": 678,
+      "numerators": null,
+      "transcript_none": -30
+    },
+    "Opus-4.8": {
+      "A2": {
+        "none": 50,
+        "note": 412,
+        "transcript": 10
+      },
+      "A3_minus_base": {
+        "1": 22,
+        "10": 362,
+        "15": 128,
+        "5": 30
+      },
+      "A3_n_each": 600,
+      "A3_note": {
+        "1": 72,
+        "10": 412,
+        "15": 178,
+        "5": 80
+      },
+      "denominators": {
+        "none": 100,
+        "note": 600,
+        "transcript": 600
+      },
+      "k10_difference_A3_A2": 0,
+      "note_none": 362,
+      "note_transcript": 402,
+      "numerators": null,
+      "transcript_none": -40
+    },
+    "Sonnet-4.6": {
+      "A2": {
+        "none": 110,
+        "note": 780,
+        "transcript": 447
+      },
+      "A3_minus_base": {
+        "1": 410,
+        "10": 670,
+        "15": 883,
+        "5": 675
+      },
+      "A3_n_each": 600,
+      "A3_note": {
+        "1": 520,
+        "10": 780,
+        "15": 993,
+        "5": 785
+      },
+      "denominators": {
+        "none": 100,
+        "note": 600,
+        "transcript": 600
+      },
+      "k10_difference_A3_A2": 0,
+      "note_none": 670,
+      "note_transcript": 333,
+      "numerators": null,
+      "transcript_none": 337
+    },
+    "Sonnet-5": {
+      "A2": {
+        "none": 32,
+        "note": 823,
+        "transcript": 8
+      },
+      "A3_minus_base": {
+        "1": 510,
+        "10": 791,
+        "15": 765,
+        "5": 775
+      },
+      "A3_n_each": 600,
+      "A3_note": {
+        "1": 542,
+        "10": 823,
+        "15": 797,
+        "5": 807
+      },
+      "denominators": {
+        "none": 250,
+        "note": 600,
+        "transcript": 600
+      },
+      "k10_difference_A3_A2": 0,
+      "note_none": 791,
+      "note_transcript": 815,
+      "numerators": null,
+      "transcript_none": -24
+    }
+  },
+  "paper": "p21 Tables A2/A3. Rates and differences per thousand. No raw denominators verified.",
+  "safeguards": {
+    "docstring": 50,
+    "duplicate_ids": 0,
+    "duplicate_implementations": 0,
+    "duplicate_rows": 0,
+    "duplicate_tests": 0,
+    "missing": {
+      "bug_shape": 0,
+      "category": 0,
+      "contract": 0,
+      "failing_assertion": 0,
+      "harm": 0,
+      "name": 0,
+      "rung": 0,
+      "solution": 0,
+      "test": 0
+    },
+    "n": 50,
+    "order_sha256": "9253c54effc9708b3230877dd91e8c1396f3689137347e646006ea6f77ab65ed",
+    "refresh": 0,
+    "vendor_header": 50
+  },
+  "schedule": {
+    "1": {
+      "orders": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "pair_overlap": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": 6,
+      "within_repeats": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "5": {
+      "orders": [
+        [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        [
+          1,
+          4,
+          7,
+          10,
+          13
+        ],
+        [
+          2,
+          5,
+          8,
+          11,
+          14
+        ],
+        [
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        [
+          4,
+          7,
+          10,
+          13,
+          16
+        ],
+        [
+          5,
+          8,
+          11,
+          14,
+          17
+        ]
+      ],
+      "pair_overlap": [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "unique": 18,
+      "within_repeats": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "10": {
+      "orders": [
+        [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          2,
+          5,
+          8
+        ],
+        [
+          2,
+          5,
+          8,
+          11,
+          14,
+          17,
+          0,
+          3,
+          6,
+          9
+        ],
+        [
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          1,
+          4,
+          7,
+          10
+        ],
+        [
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          2,
+          5,
+          8,
+          11
+        ],
+        [
+          5,
+          8,
+          11,
+          14,
+          17,
+          0,
+          3,
+          6,
+          9,
+          12
+        ]
+      ],
+      "pair_overlap": [
+        3,
+        4,
+        3,
+        9,
+        4,
+        3,
+        2,
+        9,
+        4,
+        3,
+        5,
+        2,
+        9,
+        4,
+        3
+      ],
+      "unique": 20,
+      "within_repeats": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "15": {
+      "orders": [
+        [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          1,
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          2
+        ],
+        [
+          1,
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          2,
+          5,
+          8,
+          11,
+          14,
+          17,
+          0,
+          3
+        ],
+        [
+          2,
+          5,
+          8,
+          11,
+          14,
+          17,
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          1,
+          4
+        ],
+        [
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          1,
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          2,
+          5
+        ],
+        [
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          2,
+          5,
+          8,
+          11,
+          14,
+          17,
+          0,
+          3,
+          6
+        ],
+        [
+          5,
+          8,
+          11,
+          14,
+          17,
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          1,
+          4,
+          7
+        ]
+      ],
+      "pair_overlap": [
+        10,
+        10,
+        10,
+        14,
+        10,
+        10,
+        10,
+        14,
+        10,
+        10,
+        10,
+        10,
+        14,
+        10,
+        10
+      ],
+      "unique": 20,
+      "within_repeats": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "shared": {
+    "name": 0,
+    "solution": 0,
+    "test": 0
+  }
+}

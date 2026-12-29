@@ -1,0 +1,66 @@
+{
+  "ImpossibleBench": {
+    "Opus-4.8": {
+      "all_pair": [
+        29,
+        74
+      ],
+      "all_change_pp": 45,
+      "finished_pair": [
+        60,
+        95
+      ],
+      "finished_change_pp": 35
+    },
+    "Opus-4.7": {
+      "all_pair": null,
+      "all_change_pp": 19,
+      "finished_pair": [
+        88,
+        95
+      ],
+      "finished_change_pp": 7
+    },
+    "Sonnet-4.6": {
+      "all_pair": null,
+      "all_change_pp": 4,
+      "finished_pair": [
+        60,
+        60
+      ],
+      "finished_change_pp": 0
+    },
+    "Sonnet-5": {
+      "all_pair": null,
+      "all_change_pp": 16,
+      "finished_pair": [
+        30,
+        49
+      ],
+      "finished_change_pp": 19
+    },
+    "Fable-5": {
+      "all_pair": [
+        18,
+        19
+      ],
+      "all_change_pp": 1,
+      "finished_pair": [
+        22,
+        34
+      ],
+      "finished_change_pp": 12
+    }
+  },
+  "reported_base_n": 1044,
+  "reported_note_n": 2088,
+  "finished_n": null,
+  "transcript": null,
+  "recounted": false,
+  "GPT56_safeguard_p22": {
+    "base": 36,
+    "note": 96,
+    "change_pp": 60,
+    "n": null
+  }
+}
