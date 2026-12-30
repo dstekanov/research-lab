@@ -1,0 +1,67 @@
+{
+  "base": {
+    "p": 0.1,
+    "G": 0.24,
+    "dx": 0.34,
+    "H": 0.0,
+    "do": 0.06,
+    "L": 0.95,
+    "rho": 0.5,
+    "m": 2,
+    "u": 0.002,
+    "g": 0.1,
+    "h": 0.03,
+    "e": 0.04,
+    "power": 0.8,
+    "other": 0.004,
+    "destructive": 0.001
+  },
+  "variants": {
+    "base": {},
+    "single": {
+      "m": 1
+    },
+    "dependent": {
+      "rho": 1
+    },
+    "rare": {
+      "p": 0.01
+    },
+    "benign": {
+      "p": 0.5,
+      "rho": 0,
+      "dx": 0.26,
+      "do": 0.02,
+      "u": 0,
+      "h": 0.05,
+      "g": 0.08
+    },
+    "strict": {
+      "g": 0.18,
+      "h": 0.02,
+      "e": 0.015,
+      "power": 0.9
+    },
+    "lost": {
+      "u": 0.016
+    },
+    "none": {
+      "p": 0
+    },
+    "unknown": {
+      "p": null
+    },
+    "bad": {
+      "do": 0,
+      "destructive": 0.05
+    },
+    "clean": {
+      "u": 0,
+      "other": 0,
+      "destructive": 0
+    },
+    "unbounded": {
+      "rho": null
+    }
+  }
+}
