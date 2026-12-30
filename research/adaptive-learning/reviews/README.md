@@ -17,3 +17,7 @@ These are local research notes. The [registered threads](../../records.json) and
 | BR-007 | BR-006 | Does a protective strategy transfer to untouched product families and a new domain? |
 
 The arrows describe a possible research program. They are not Git branches, queue entries, assigned IDs, or an instruction to execute. BR-003B and the H5c analysis are related work. BR-004 does not depend on a positive H1 result. The owner should decide each transition separately.
+
+## Cumulative observations · 2026-12-30 UTC
+
+- [BR-006 advisory review](br006-novelty/README.md) · [Source checks](../proposals/br-006/NOVELTY.md) · [Design](../proposals/br-006/README.md). Selective rollback has precedents. A mechanical scope rule solves the development pair. Identical failure rates can conceal different severity. These are design findings only. Independent readings remain blocked.

@@ -18,3 +18,7 @@ Both children start from BR-001. [Scope and provenance](../sessions/2026-12-27.m
 
 - BR-002 measures the sensitivity of the published contrast to post-oddball exclusions in the original sample.
 - BR-003A reviews autonomous revision with persistent memory. RQ11 and the neutral-tool condition take priority.
+
+## Design note · 2026-12-30 UTC
+
+[BR-006 A–E](../proposals/br-006/README.md) · One unregistered proposal. [Unverified v2](../proposals/br-006/v2/README.md) · [Session](../sessions/2026-12-30.md). Independent review blocked.

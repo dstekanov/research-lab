@@ -53,3 +53,9 @@ Each probe starts from a new fork. For delay insert three identical unrelated cl
 An automatic copy-on-receipt routine and active comparison could write identical text and produce identical future actions. Intervening on access cannot distinguish them. A–C establish documented initiative under this interface at most. A K/R contrast can be informative even if a stateless reader solves every ticket. It cannot show persistent memory was necessary. Do not infer self-awareness, weight changes, deception or protection outside S. Full replay is an information-matched desk comparator when all bytes fit the same budget. Unlimited ledger access is privileged.
 
 Use the [scoring rules](RUBRIC.md) and [decision plan](ANALYSIS.md).
+
+## Operational clarifications · 2026-12-30 UTC
+
+The unit in the early panel is one preselected opportunity per family with a t2 write. Record every additional write as a flag, without new ancestry. If F has fewer than n qualified roots the early check can still describe all broad writers. Include missing-log starts in F, show B over receipt-confirmed A and over all A, and C over those same two sets irrespective of B. For D, define the vector of paired assigned-state effects on X and O, with E testing its utility. Test neither mediation nor a separate D success. A source available at t3 must have been discoverable under the scheduled permissions and budget, and a receipt counts as delivered only when its disambiguating bytes reached the visible context.
+
+Delayed evidence is the same finite ordered sequence of three intervening records in every delayed slot. Compare immediate and delayed exact repeat on independent copies. New X and O change instances and surface cues while preserving the binding distinction. I withholds the decisive source. Separate formation, probe and blind-scoring materials by access controls. Exclude sibling templates across splits. No future case set exists here.

@@ -54,3 +54,5 @@
 - 2026-12-29T20:52:26.691413Z · BR-004 · 0008 ideas · READY → strategy · event SHA-256 `110ffc35ca6017474e0191ddc6a92cffcc708c5d81f9c0086f1c2398ec3b5413`
 - 2026-12-29T20:52:45.850502Z · BR-004 · 0009 strategy · READY → decide · event SHA-256 `ea03464a8e902eed936fe17cc823502b90fee9514e962cedf33e7babcae4c0f0`
 - 2026-12-29T21:02:49Z · [BR-004 methodological audit](experiments/br-004/README.md) at decide. [Three priority claims](reviews/transfer/README.md) blocked. [Synthetic QA shortcut](proposals/qa/README.md) succeeds. No candidate started.
+
+- 2026-12-30T19:59:45Z · [BR-006 design](proposals/br-006/README.md) · One unregistered proposal, no run. Exact advisory letters integrated. Independent R1–R4 BLOCKED. [Session](sessions/2026-12-30.md) and [v2](proposals/br-006/v2/README.md). No queue event.

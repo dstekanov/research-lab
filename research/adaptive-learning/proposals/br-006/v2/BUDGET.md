@@ -53,3 +53,5 @@ Each history has five jobs. Maximum per job including tool traffic is 4000 input
 |Reader hours|702253.5|1337371.75|
 
 USD ceiling = (input × input price per million + output × output price per million)/1000000 + reader hours × hourly rate + jobs × platform fee per job + fixed preparation quote. No verified tariffs. Infeasible under current authority and any cap below the selected plan. This calculation cannot establish impossibility for more efficient designs. A known pool of independent mechanisms, bounded missingness, credible variance and yield assumptions and an all-in quote are missing.
+
+The scenarios use the upper cap of two early copies for one selected write per start. Reader hours cover coding and adjudication, with preparation cost separate. If pre-assignment quality, reviewer calibration or independent family supply cannot be guaranteed within a priced ceiling, the future design stops before accrual. The current authorization covers zero behavioral starts.

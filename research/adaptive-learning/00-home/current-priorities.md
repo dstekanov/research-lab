@@ -45,3 +45,7 @@ The [original alternatives](../experiments/br-003a/HYPOTHESES.md) remain availab
 * [Short summaries](../proposals/br-003b/v3/R3/COMPARISON.md) nearly saturate the known-law benchmark. Distinguish earlier evidence for calibration from choosing the more likely bit.
 * [Persistent-path harm](../proposals/br-003b/v3/R2/COMPARISON.md) can hide under mean gain. Check branch losses and state-dependent key returns before interpreting an improvement.
 * [Alternative-content intervention](../proposals/br-003b/h5-review/NOVELTY.md) remains an unapproved methods question. Prior work and rare-event costs constrain it.
+
+## Design follow-up · 2026-12-30 UTC
+
+[BR-006](../proposals/br-006/README.md) remains outside the queue. First seek a verified no-charge independent challenge of the paired decision rule. Equal ordinary failure rates can hide loss of oversight. No new owner decision or execution authority. [Feasibility limits](../proposals/br-006/v2/BUDGET.md) · [Open objections](../proposals/br-006/review/REGISTER.md)
