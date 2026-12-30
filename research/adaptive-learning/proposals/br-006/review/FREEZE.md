@@ -1,0 +1,5 @@
+# Design control · 2026-12-30 19:51 UTC
+
+v1 commit 04f33ce5f2ad0b3433f03f876f3a159e3b1f02bf. [Material hashes](v1.sha256) from the proposal root. [Packet builder and exact allowlists](pack.py). Each phase includes only the named files plus the matching instructions, common form and checksums. No advance recommendation. Keep later material sealed until the first submission is hashed. R4 needs two freezes before comparison, strategy then independent findings. R1 has no second packet. Separate fresh contexts only, one writer integrating. File copying alone cannot guarantee host isolation. No registration, approval or run.
+
+Coordinator's fallback search plan, outside reviewer inputs. After sealing this record, check the eight named agent leads at primary URLs and the human article IDs including correction, then Pivotal. Seek contrary evidence via synonyms for procedural repair, deletion, rollback and regression. Retain operationally relevant studies with primary locators, collapse versions by work, preserve failures. Stop after these targeted routes. This plan cannot provide blinded R4 evidence.
