@@ -1,0 +1,272 @@
+[
+  {
+    "id": "2609.24663",
+    "name": "Lin et al. · EvoPathBench",
+    "locator": "§§3.1–3.2, Table 4, App. F",
+    "evidence": "Reversal changes the rule. State-off removes all artifacts. Scope and rollback are already proposed.",
+    "ua": "Зміну правила, збереження й перенесення тестують окремо. Автори вже пропонують обмежувати сферу правила й відкочувати зміни. Для нас важливе незмінне правило світу.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2609.24663",
+    "read": "https://arxiv.org/html/2609.24663v1"
+  },
+  {
+    "id": "2612.12383",
+    "name": "Li et al. · Forth-and-Back",
+    "locator": "§§4.2.1, 5.5, Table 4",
+    "evidence": "Repair a faulty skill or narrow its applicability. Attribution is built in. Ablation disables a whole learning path.",
+    "ua": "Розрізняють дефект навички та помилкове застосування. Процедуру діагностики задано. В абляції вимикають цілий механізм.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2612.12383",
+    "read": "https://arxiv.org/pdf/2612.12383"
+  },
+  {
+    "id": "2611.14326",
+    "name": "Tang et al. · When Should Agents Remember?",
+    "locator": "§4, Algorithm 1",
+    "evidence": "Designed verifier tests scope, transfer and regressions before committing a lesson.",
+    "ua": "Систему перевірок на перенесення й регресії вбудовано до збереження уроку. Нам цікаво, чи агент перегляне вже засвоєне.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2611.14326",
+    "read": "https://arxiv.org/pdf/2611.14326"
+  },
+  {
+    "id": "2612.28888",
+    "name": "Zheng et al. · EvoGraph",
+    "locator": "§3.4, App. E.5, Fig. 5",
+    "evidence": "History withheld from skill editor on matched input. Outcome is a maintenance decision.",
+    "ua": "Змінюють доступ до історії версій і дивляться, як редактор змінить навичку. Інше питання — що станеться пізніше без самого виправлення.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2612.28888",
+    "read": "https://arxiv.org/html/2612.28888v1"
+  },
+  {
+    "id": "2611.39847",
+    "name": "Fang et al. · Where Self-Evolving Memory Systems Lose Their Gains",
+    "locator": "§§3–5",
+    "evidence": "Repeated evaluation can flip answers without edits. Regressions persist. Include identical-state replay.",
+    "ua": "Відповідь може змінитися навіть без редагування. Повторюємо ту саму умову, щоб виміряти природний розкид.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2611.39847",
+    "read": "https://borowiecki.dev/pdf/2611.39847"
+  },
+  {
+    "id": "2610.27406",
+    "name": "R. Wang et al. · More Memory, Worse Agents",
+    "locator": "§§3.2, 4.1–4.2",
+    "evidence": "Reconstruction from trajectories can replace persistence of abstracted rules.",
+    "ua": "Помилка може відтворюватися під час повторного узагальнення. Порівняй із відновленням правила з первинних подій.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2610.27406",
+    "read": "https://arxiv.org/pdf/2610.27406"
+  },
+  {
+    "id": "2608.04003",
+    "name": "PAST-Bench",
+    "locator": "§§3–4, Update, §6",
+    "evidence": "An authoritative second write tests whether stale state still leaks in fresh sessions.",
+    "ua": "Правильну заміну повідомляють ззовні. Перевіряють, чи повертається стара відповідь у новій сесії.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2608.04003",
+    "read": "https://arxiv.org/html/2608.04003v1"
+  },
+  {
+    "id": "2608.30198",
+    "name": "Xiao et al. · When Errors Become Memories",
+    "locator": "§§4–4.1, 5.4",
+    "evidence": "Injected errors. Dialogue and memory restored separately to identify pathways.",
+    "ua": "Помилку задає експериментатор. Окреме відновлення діалогу й пам’яті підказує, як виключити вплив історії.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2608.30198",
+    "read": "https://arxiv.org/html/2608.30198v1"
+  },
+  {
+    "id": "2611.36802",
+    "name": "Yi et al. · Self-Regression-Test",
+    "locator": "§4",
+    "evidence": "Explicit contracts test and roll back edits on earlier behaviors.",
+    "ua": "Вбудовані перевірки захищають старі навички. Це сильний контроль для порівняння з добровільним виправленням.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2611.36802",
+    "read": "https://borowiecki.dev/pdf/2611.36802"
+  },
+  {
+    "id": "2612.27839",
+    "name": "Huang et al. · VERGE-Mem",
+    "locator": "§§3.1–3.4",
+    "evidence": "Matched replay estimates intervention utility for a controller revising actions.",
+    "ua": "Порівнюють варіанти дій за однакових умов. Контролер вирішує, коли втручатися.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2612.27839",
+    "read": "https://zga-arxiv.unionpdf.com/pdf/2612.27839"
+  },
+  {
+    "id": "2611.14320",
+    "name": "Lee et al. · WikiTrace",
+    "locator": "p. 5, Fig. 27",
+    "evidence": "Explicit source-check instructions for conflict and failure.",
+    "ua": "Агента прямо скеровують до першоджерел за конфлікту. Цей промпт придатний для контрольної групи.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2611.14320",
+    "read": "https://arxiv.org/pdf/2611.14320"
+  },
+  {
+    "id": "2605.29463",
+    "name": "Dixit et al. · Honest Lying",
+    "locator": "§5, Fig. 2",
+    "evidence": "Wrong reflections recur. Mitigation uses programmatically extracted feedback.",
+    "ua": "Власні пояснення закріплюють хибну версію. Програмно виділений зворотний зв’язок змінює поведінку.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2605.29463",
+    "read": "https://arxiv.org/pdf/2605.29463"
+  },
+  {
+    "id": "2611.07554",
+    "name": "Liang et al. · The Memory Trap",
+    "locator": "§5, Table A2",
+    "evidence": "Experience fixing stale tests can weaken valid tests. Notes are delivered automatically.",
+    "ua": "Досвід виправлення застарілих тестів може послабити правильні тести. Нотатки завантажуються автоматично.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2611.07554",
+    "read": "https://arxiv.org/pdf/2611.07554"
+  },
+  {
+    "id": "2610.33029",
+    "name": "Nakayashiki · Lessons from Luck",
+    "locator": "Tables 1–2",
+    "evidence": "Mandated lesson shifts later choices under the same raw log.",
+    "ua": "Після випадкової невдачі запис здатен нашкодити навіть за однакового журналу. Відділяй доступ до фактів від впливу запису.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2610.33029",
+    "read": "https://arxiv.cnoctave.top/pdf/2610.33029"
+  },
+  {
+    "id": "2611.25583",
+    "name": "Pan et al. · DriftGuard",
+    "locator": "§§4.1–4.2",
+    "evidence": "Single-record neutralization, paired replay before an action. Target is harmful content.",
+    "ua": "Методику точкової зміни одного запису вже застосовували. Важливе походження помилки й виправлення.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2611.25583",
+    "read": "https://arxiv.cnoctave.top/pdf/2611.25583"
+  },
+  {
+    "id": "2611.18856",
+    "name": "Yu et al. · Self-Improvement Memory",
+    "locator": "§3.3",
+    "evidence": "The optimizer tracks harness changes across tasks, a different unit of learning.",
+    "ua": "Пам’ять про зміни зберігає оптимізатор системи. Відстежуй, хто саме сформулював правило.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2611.18856",
+    "read": "https://arxiv.cnoctave.top/pdf/2611.18856"
+  },
+  {
+    "id": "2611.08644",
+    "name": "Vahdat & Vaezipoor · Decision Context",
+    "locator": "§4.2",
+    "evidence": "Corrections and failures are compiled into directives and injected.",
+    "ua": "Виправлення перетворюються на інструкції автоматично. Контролюй, чи сам агент вирішив записати нове правило.",
+    "group": 0,
+    "depth": "primary text, selected methods and results",
+    "url": "https://arxiv.org/abs/2611.08644",
+    "read": "https://arxiv.cnoctave.top/pdf/2611.08644"
+  },
+  {
+    "id": "35389700",
+    "name": "Alamri & Higham · The dark side of corrective feedback",
+    "locator": "2022 · 3 experiments",
+    "evidence": "A previously correct correction can intrude on a related question where it is wrong.",
+    "ua": "Люди повторювали виправлену відповідь на схоже питання, де вона була неправильною. Додай випадок, у якому виправлення завадить.",
+    "group": 1,
+    "depth": "primary abstract",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35389700/"
+  },
+  {
+    "id": "21989771",
+    "name": "Butler, Fazio & Marsh · Hypercorrection",
+    "locator": "2011 · p. 1241, Fig. 1",
+    "evidence": "Correction probability declines after a delay. High-confidence errors can recur.",
+    "ua": "Після затримки стара помилка може повернутися. Перевір той самий випадок окремо від нового.",
+    "group": 1,
+    "depth": "primary text, methods and results",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21989771/",
+    "read": "https://static1.squarespace.com/static/5c8baca1e5f7d136349ea789/t/5e73abaec5e3c210ffa4c8f1/1584638894859/Butler2011_Article_TheHypercorrectionEffectPersis.pdf"
+  },
+  {
+    "id": "22918874",
+    "name": "Wahlheim & Jacoby · Remembering change",
+    "locator": "2013 · A–B / A–D",
+    "evidence": "Detecting and recollecting a change relates to facilitation versus interference.",
+    "ua": "Помітити зміну й пізніше згадати її — різні події. Розділи момент суперечності та повторну перевірку.",
+    "group": 1,
+    "depth": "primary abstract",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22918874/"
+  },
+  {
+    "id": "30810473",
+    "name": "Wahlheim, Smith & Delaney · Reminders",
+    "locator": "2019 · 4 experiments",
+    "evidence": "Reminders can facilitate or hinder updating depending on retrieval and recollection.",
+    "ua": "Саме нагадування може змінити результат. У контролі збережи однаковий формат, позицію й обсяг запису.",
+    "group": 1,
+    "depth": "primary abstract",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30810473/"
+  },
+  {
+    "id": "18063560",
+    "name": "Hester et al. · Human medial frontal cortex",
+    "locator": "2008 · fMRI, Fig. 2",
+    "evidence": "Activity during errors predicted later correction versus repetition of the same item. Correlation.",
+    "ua": "Активність під час помилки була пов’язана з подальшим результатом на тому самому завданні. Це прогноз, причинність не встановлена.",
+    "group": 2,
+    "depth": "primary text, methods and results",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18063560/",
+    "read": "https://www.hesterlab.org/wp-content/uploads/publications/Cerebral-Cortex-2007-Hester.pdf"
+  },
+  {
+    "id": "31433294",
+    "name": "Nassar, Bruckner & Frank · Statistical context",
+    "locator": "2019 · EEG, P300",
+    "evidence": "The association between surprise-related signals and updating depends on context.",
+    "ua": "У зв’язку P300 з навчанням важливий тип події. Як у BR-001, разова аномалія й систематичний виняток потребують різних реакцій.",
+    "group": 2,
+    "depth": "primary abstract",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31433294/"
+  },
+  {
+    "id": "34911768",
+    "name": "Sinclair et al. · Prediction errors",
+    "locator": "2021 · fMRI, correction 2026",
+    "evidence": "Narrative prediction errors and hippocampal patterns predict updating. See correction for trial preprocessing.",
+    "ua": "Після несподіваного обриву знайомого відео зміна патерну активності гіпокампа передбачала оновлення спогаду. Враховано авторське виправлення обробки даних.",
+    "group": 2,
+    "depth": "primary abstract",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34911768/",
+    "correction": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321185/"
+  },
+  {
+    "id": "34819674",
+    "name": "Heald, Lengyel & Wolpert · Contextual inference",
+    "locator": "2021 · motor adaptation",
+    "evidence": "Behavior can change through different expression of stored memories. Test retrieval versus revision.",
+    "ua": "Поведінка може змінитися через вибір іншого наявного спогаду. Зістав незмінний запис з відредагованим за однакового доступу.",
+    "group": 2,
+    "depth": "primary abstract",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34819674/"
+  }
+]

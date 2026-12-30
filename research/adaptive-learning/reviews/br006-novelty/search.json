@@ -1,0 +1,2505 @@
+{
+ "date": "2026-12-30",
+ "scope": "Main search only. No result parsed for ag. Selected primary lookups and reviewer leads separately in evidence.json and README. Pointer matching by ID, then arXiv number or URL. Occurrences are not unique studies. Unused URLs not adjudicated exclusions.",
+ "queries": [
+  [
+   "a",
+   "web",
+   "\"memory\" agent \"overgeneralization\" self correction self-written errors correction LLM failures 2026 repair experience"
+  ],
+  [
+   "b",
+   "arXiv",
+   "LLM agents learned procedural memory negative transfer overgeneralized lessons repair erroneous rules revision prevention failures unseen tasks"
+  ],
+  [
+   "c",
+   "web",
+   "LLM agents \"memory\" \"self-correction\" revising memories stale learned mistakes contradictory evidence agent 2026 autonomous"
+  ],
+  [
+   "d",
+   "web",
+   "LLM agent persistent memory learning from failure generalization selective forgetting false rules ablation failure recurrence procedural update agent 2026"
+  ],
+  [
+   "e",
+   "web",
+   "LLM memory agent \"self-generated\" wrong memory feedback self correction intervention repeated errors memory updates autonomous 2026 benchmarks"
+  ],
+  [
+   "f",
+   "web",
+   "\"memory\" agentic \"overgeneralization\" negative transfer from experience failure held-out LLM agents \"2026\" automatic skill refinement"
+  ],
+  [
+   "g",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov hypercorrection return of errors delayed test high confidence wrong feedback Butler Karpicke Metcalfe"
+  ],
+  [
+   "h",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov transfer correction errors feedback generalization new related questions hypercorrection transfer learning errors concept"
+  ],
+  [
+   "i",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov neuroscience memory updating prediction errors hippocampus reactivation integration differentiation old new memory human fMRI updating"
+  ],
+  [
+   "j",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov correction errors feedback error memory neural mechanisms repeated errors error related activity future correction human fMRI Hester"
+  ],
+  [
+   "k",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov causal inference sensorimotor learning memories context inference spontaneous recovery Heald latent causes old learning humans"
+  ],
+  [
+   "l",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov Nassar Bruckner oddball learning surprise EEG 2019 statistical context"
+  ],
+  [
+   "m",
+   "web",
+   "site:pmc.ncbi.nlm.nih.gov human \"predicts\" learning from errors Hester feedback correct repeated human fMRI future errors"
+  ],
+  [
+   "n",
+   "web",
+   "site:pmc.ncbi.nlm.nih.gov \"Prediction errors disrupt hippocampal representations\" episodic memories results"
+  ],
+  [
+   "o",
+   "web",
+   "site:pmc.ncbi.nlm.nih.gov reactivation competition corrected information feedback errors reinstatement intrusions memory corrections reminding memory updating Jacoby Wahlheim"
+  ],
+  [
+   "p",
+   "web",
+   "site:pmc.ncbi.nlm.nih.gov \"contextual inference\" sensorimotor repertoires Heald learning"
+  ],
+  [
+   "q",
+   "web",
+   "\"Self-Evolving Agents Can Repair Failures\" 2610.22984 generalization patch"
+  ],
+  [
+   "r",
+   "web",
+   "\"LLM\" agent self-evolving skill library \"regression\" \"repair\" prevent forgetting self-evolution validation benchmark software agents continual learning 2026"
+  ],
+  [
+   "s",
+   "web",
+   "LLM agent \"lessons\" \"scope\" negative transfer verification overgeneralization writing rules skills agents \"memory\" 2026"
+  ],
+  [
+   "t",
+   "web",
+   "\"Memory\" \"agent\" self correction self-repair repeated mistakes erroneous belief LLM memory conflicting evidence corrected without explicit feedback 2026"
+  ],
+  [
+   "u",
+   "web",
+   "Wahlheim Jacoby remembering change proactive interference facilitation detection recollection A-B A-D pubmed"
+  ],
+  [
+   "v",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov reminders of errors enhance correction learning memory reminding correction erroneous responses feedback"
+  ],
+  [
+   "w",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov selective transfer feedback correction memory retrieval errors generalization novel related questions incorrect knowledge generalization test corrective feedback"
+  ],
+  [
+   "x",
+   "web",
+   "site:pubmed.ncbi.nlm.nih.gov learning from errors brain fMRI which errors will be corrected Hester repeating errors 2008"
+  ],
+  [
+   "y",
+   "web",
+   "\"Correction for Sinclair\" \"conclusions\" prediction errors updated memories findings correction 2026 PMC"
+  ],
+  [
+   "z",
+   "web",
+   "site:arxiv.org memory \"spontaneous\" \"self-correction\" agents free choice revision counterfactual correction updating self-generated memories benchmark accumulated experience reversal"
+  ],
+  [
+   "aa",
+   "arXiv",
+   "\"self-written\" agent memory correction \"errors\" conflicting evidence editable memory self-correction natural feedback agent prior knowledge errors"
+  ],
+  [
+   "ab",
+   "arXiv",
+   "LLM agent counterfactual ablation memory correction learned skill causal editing delayed recurrence self correction errors fixed policy retention"
+  ],
+  [
+   "ac",
+   "web",
+   "agentic memory \"self-correction\" \"repeated\" procedural rules rule revision benchmark agent online memory error correction learned 2026 lessons revising skills"
+  ],
+  [
+   "ad",
+   "web",
+   "LLM self-improving agents \"overcorrection\" \"memory\" prevent overcorrection update side effects unrelated preservation knowledge correction LLM agents 2026"
+  ],
+  [
+   "ae",
+   "web",
+   "site:arxiv.org memory agent \"mistakes\" self-written errors \"recurrence\" lessons correcting future decisions retrieval self-evolving agents 2026"
+  ],
+  [
+   "af",
+   "web",
+   "site:arxiv.org agent memory \"self-generated\" revising learned rules induced skills self-generated lesson intervention generalization unseen conditions automatic agents 2026"
+  ],
+  [
+   "ag",
+   "web",
+   "\"Forth-and-Back\" \"EvoPathBench\" self-evolution LLM agents repair rollback learned skill counterfactual"
+  ],
+  [
+   "ah",
+   "web",
+   "\"The dark side of corrective feedback\" Alamri Higham PDF Experiment 3 second test Southampton"
+  ],
+  [
+   "ai",
+   "web",
+   "\"The hypercorrection effect persists\" Butler Fazio Marsh pdf retest confidence"
+  ],
+  [
+   "aj",
+   "web",
+   "\"Human medial frontal cortex activity predicts learning from errors\" Hester pdf later corrected errors"
+  ]
+ ],
+ "columns": [
+  "query",
+  "position",
+  "URL without fragment",
+  "matched evidence ID by URL",
+  "seen"
+ ],
+ "hits": [
+  [
+   "a",
+   1,
+   "https://www.alphaxiv.org/abs/2611.07554",
+   "2611.07554",
+   "first"
+  ],
+  [
+   "a",
+   2,
+   "https://www.alphaxiv.org/am/abs/2605.12978",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "a",
+   3,
+   "https://arxiv.cnoctave.top/pdf/2611.07554",
+   "2611.07554",
+   "repeat"
+  ],
+  [
+   "a",
+   4,
+   "https://www.alphaxiv.org/audio/2605.12978v1",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "a",
+   5,
+   "https://www.alphaxiv.org/he/abs/2605.12978",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "a",
+   6,
+   "https://pith.science/paper/2611.07554",
+   "2611.07554",
+   "repeat"
+  ],
+  [
+   "a",
+   7,
+   "https://www.alphaxiv.org/vi/abs/2605.12978",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "a",
+   8,
+   "https://www.emergentmind.com/papers/2605.12978",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "a",
+   9,
+   "https://huggingface.co/papers?q=deferred+feedback",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "a",
+   10,
+   "https://www.maximem.ai/blog/agent-memory-scope-overgeneralization",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "b",
+   1,
+   "https://arxiv.org/abs/2610.22984",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "b",
+   2,
+   "https://arxiv.org/abs/2610.20926",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "b",
+   3,
+   "https://arxiv.org/abs/2611.08644",
+   "2611.08644",
+   "first"
+  ],
+  [
+   "b",
+   4,
+   "https://arxiv.org/abs/2612.23474",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "b",
+   5,
+   "https://arxiv.org/abs/2607.26598",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "b",
+   6,
+   "https://arxiv.org/abs/2610.20926",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "b",
+   7,
+   "https://arxiv.org/abs/2610.29357",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "b",
+   8,
+   "https://arxiv.org/abs/2611.18890",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "b",
+   9,
+   "https://arxiv.org/abs/2607.27733",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "b",
+   10,
+   "https://arxiv.org/abs/2609.27067",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   1,
+   "https://arxiv.org/abs/2607.13884",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   2,
+   "https://aclanthology.org/volumes/2026.realm-1/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   3,
+   "https://www.alphaxiv.org/abs/2605.05583",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   4,
+   "https://huggingface.co/papers?q=self-consistency+overhead",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   5,
+   "https://www.researchgate.net/publication/405428521_Honest_Lying_Understanding_Memory_Confabulation_in_Reflexive_Agents",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   6,
+   "https://huggingface.co/papers?q=memory+failure+modes",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   7,
+   "https://huggingface.co/papers?q=Pre-Analytical+Recollection",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   8,
+   "https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2026.1998090/full",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   9,
+   "https://huggingface.co/papers?q=memory+errors",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "c",
+   10,
+   "https://huggingface.co/papers?q=memory+failure",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "d",
+   1,
+   "https://arxiv.org/abs/2610.27406",
+   "2610.27406",
+   "first"
+  ],
+  [
+   "d",
+   2,
+   "https://arxiv.org/abs/2608.10502",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "d",
+   3,
+   "https://arxiv.org/abs/2611.08644",
+   "2611.08644",
+   "repeat"
+  ],
+  [
+   "d",
+   4,
+   "https://arxiv.org/abs/2605.12978",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "d",
+   5,
+   "https://lavaei.ieor.berkeley.edu/CICM_2026_1.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "d",
+   6,
+   "https://www.alphaxiv.org/abs/2610.27406",
+   "2610.27406",
+   "repeat"
+  ],
+  [
+   "d",
+   7,
+   "https://arxiv.t3mt.com/html/2610.02994v1",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "d",
+   8,
+   "https://link.springer.com/article/10.1007/s44336-026-00044-1",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "d",
+   9,
+   "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA4LjEwNTAydjEjUzQuU1MwLlNTUzAuUHgy",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "d",
+   10,
+   "https://www.alphaxiv.org/abs/2606.31121",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "e",
+   1,
+   "https://arxiv.org/abs/2609.36647",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "e",
+   2,
+   "https://arxiv.org/abs/2607.23927",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "e",
+   3,
+   "https://huggingface.co/papers?q=self-consistency+overhead",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "e",
+   4,
+   "https://huggingface.co/papers?q=memory+failure",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "e",
+   5,
+   "https://huggingface.co/papers?q=persistent+observers",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "e",
+   6,
+   "https://aclanthology.org/events/realm-2026/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "e",
+   7,
+   "https://huggingface.co/papers?q=success%2Ffailure+memories",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "e",
+   8,
+   "https://huggingface.co/papers?q=tool-result+persistence",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "e",
+   9,
+   "https://huggingface.co/papers?q=self-revision+mechanism",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "e",
+   10,
+   "https://huggingface.co/papers?q=registration+recall",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "f",
+   1,
+   "https://www.alphaxiv.org/am/abs/2605.12978",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "f",
+   2,
+   "https://www.alphaxiv.org/audio/2605.12978v1",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "f",
+   3,
+   "https://www.alphaxiv.org/abs/2611.07554",
+   "2611.07554",
+   "repeat"
+  ],
+  [
+   "f",
+   4,
+   "https://www.alphaxiv.org/he/abs/2605.12978",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "f",
+   5,
+   "https://www.emergentmind.com/papers/2605.12978",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "f",
+   6,
+   "https://www.alphaxiv.org/vi/abs/2605.12978",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "f",
+   7,
+   "https://arxivsignals.io/papers/2611.07554",
+   "2611.07554",
+   "repeat"
+  ],
+  [
+   "f",
+   8,
+   "https://pith.science/paper/2611.07554",
+   "2611.07554",
+   "repeat"
+  ],
+  [
+   "f",
+   9,
+   "https://huggingface.co/papers?q=memory+feedback",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "f",
+   10,
+   "https://arxiv.cnoctave.top/pdf/2611.07554",
+   "2611.07554",
+   "repeat"
+  ],
+  [
+   "g",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/11713883/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "g",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/21989771/",
+   "21989771",
+   "first"
+  ],
+  [
+   "g",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/18194050/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "g",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/27648988/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "g",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/18605878/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "g",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/22452558/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "g",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/19933453/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "g",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/14561464/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "g",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/28671026/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "g",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/25832741/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "h",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/29781391/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "h",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/27648988/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "h",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/28671026/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "h",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/36776579/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "h",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/24422352/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "h",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/23797971/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "h",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/9100341/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "h",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/32043921/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "h",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/22161209/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "h",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/30261206/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/41047330/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/34911768/",
+   "34911768",
+   "first"
+  ],
+  [
+   "i",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/27287939/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/18685148/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/42421582/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/28115478/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/24191059/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/22399768/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/30535262/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "i",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/41933851/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/18063560/",
+   "18063560",
+   "first"
+  ],
+  [
+   "j",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/19494138/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/34807707/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/15182316/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/16024258/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/40800448/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/31494976/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/36878457/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/18189005/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "j",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/38488873/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/34819674/",
+   "34819674",
+   "first"
+  ],
+  [
+   "k",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/16719659/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/14570517/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/11700545/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/36435674/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/22198929/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/10467594/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/27466328/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/32459391/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "k",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/28986938/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/31433294/",
+   "31433294",
+   "first"
+  ],
+  [
+   "l",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/30792892/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/30208339/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/23063292/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/33929323/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/30375159/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/34013316/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/34725370/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/30030588/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "l",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/30980899/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   1,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6666478/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   2,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2329680/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   3,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7584453/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   4,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4821804/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   5,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4331622/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   6,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11782628/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   7,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7079158/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   8,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5059768/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   9,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5381756/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "m",
+   10,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492746/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "n",
+   1,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8713973/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "n",
+   2,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321185/",
+   "correction",
+   "first"
+  ],
+  [
+   "n",
+   3,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321185/pdf/",
+   "correction",
+   "repeat"
+  ],
+  [
+   "n",
+   4,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321185/pdf/",
+   "correction",
+   "repeat"
+  ],
+  [
+   "n",
+   5,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321185/pdf/",
+   "correction",
+   "repeat"
+  ],
+  [
+   "n",
+   6,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9178037/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "n",
+   7,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10527410/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   1,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677482/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   2,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1838545/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   3,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12125627/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   4,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4829656/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   5,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4339638/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   6,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3432313/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   7,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3358000/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   8,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8740636/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   9,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12569790/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "o",
+   10,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3562993/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   1,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8809113/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   2,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12746714/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   3,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10349940/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   4,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13667926/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   5,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9635873/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   6,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685817/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   7,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293869/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   8,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13667926/pdf/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   9,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13072620/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "p",
+   10,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9789331/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "q",
+   1,
+   "https://arxiv.org/abs/2610.22984",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "q",
+   2,
+   "https://www.alphaxiv.org/abs/2610.22984",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "q",
+   3,
+   "https://huggingface.co/papers?q=failure-driven+self-evolution",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "q",
+   4,
+   "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602204012204653",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "q",
+   5,
+   "https://huggingface.co/papers?q=self-evolution+regime",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "q",
+   6,
+   "https://huggingface.co/papers?q=iterative+self-repair",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "q",
+   7,
+   "https://sex8x8.com/__proxy/arxiv.org/abs/2610.22984",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "q",
+   8,
+   "https://academy.dair.ai/papers/self-evolving-agents-can-repair-failures-but-struggle-to-generalize-from-them-2610.22984",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "q",
+   9,
+   "https://owd-ai.github.io/awesome-open-world-discovery/papers/6f75779fcd87792a/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "q",
+   10,
+   "https://huggingface.co/papers?q=repair+behavior",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   1,
+   "https://arxiv.org/abs/2611.36802",
+   "2611.36802",
+   "first"
+  ],
+  [
+   "r",
+   2,
+   "https://arxiv.org/abs/2607.26643",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   3,
+   "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA2LjA3NDEydjE",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   4,
+   "https://academicpublishers.net/index.php/aaj/article/view/170",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   5,
+   "https://papervantage.com/papers/16673",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   6,
+   "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjExLjQxODc5djEjUzQ",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   7,
+   "https://arxiv.org/abs/2611.20856",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   8,
+   "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA1LjI3MzY2djI",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   9,
+   "https://www.researchgate.net/publication/406360391_Socratic-SWE_Self-Evolving_Coding_Agents_via_Trace-Derived_Agent_Skills",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "r",
+   10,
+   "https://huggingface.co/papers?q=Self-evolving+Evaluation+loop",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "s",
+   1,
+   "https://arxiv.org/abs/2612.07857",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "s",
+   2,
+   "https://www.reddit.com/r/AI_Agents/comments/1xe3yaq/are_your_agents_actually_learning_or_are_you_just/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "s",
+   3,
+   "https://www.scixa.com/article?lang=en&slug=selectivity-what-agents-remember",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "s",
+   4,
+   "https://paperlayer.ai/abs/2611.07554v1",
+   "2611.07554",
+   "repeat"
+  ],
+  [
+   "s",
+   5,
+   "https://arxiv.cnoctave.top/pdf/2611.14326",
+   "2611.14326",
+   "first"
+  ],
+  [
+   "s",
+   6,
+   "https://www.alphaxiv.org/he/abs/2606.24428",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "s",
+   7,
+   "https://www.preprints.org/manuscript/202610.0937",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "s",
+   8,
+   "https://pith.science/paper/2611.14326",
+   "2611.14326",
+   "repeat"
+  ],
+  [
+   "s",
+   9,
+   "https://www.alphaxiv.org/abs/2612.07857",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "s",
+   10,
+   "https://www.alphaxiv.org/nl/abs/2606.24428",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "t",
+   1,
+   "https://arxiv.org/abs/2611.39847",
+   "2611.39847",
+   "first"
+  ],
+  [
+   "t",
+   2,
+   "https://arxiv.org/abs/2608.05906",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "t",
+   3,
+   "https://arxiv.org/abs/2607.10608",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "t",
+   4,
+   "https://arxiv.org/abs/2611.14320",
+   "2611.14320",
+   "first"
+  ],
+  [
+   "t",
+   5,
+   "https://www.alphaxiv.org/abs/2608.10502",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "t",
+   6,
+   "https://huggingface.co/papers?q=self-consistency+overhead",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "t",
+   7,
+   "https://arxiv.cnoctave.top/pdf/2611.21019",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "t",
+   8,
+   "https://www.alphaxiv.org/abs/2608.00017",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "t",
+   9,
+   "https://bytez.com/docs/arxiv/2610.27406/paper",
+   "2610.27406",
+   "repeat"
+  ],
+  [
+   "t",
+   10,
+   "https://modelcurrent.com/article/self-improving-agent-memory-reward-inflation",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "u",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/22918874/",
+   "22918874",
+   "first"
+  ],
+  [
+   "u",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/26010827/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "u",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/39455478/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "u",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/21264624/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "u",
+   5,
+   "https://www.larryjacoby.ca/images/wahlheim%20%26%20jacoby%20%282012%29.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "u",
+   6,
+   "https://www.larryjacoby.ca/images/wahlheim%20%26%20jacoby%20%282012%29.pdf",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "u",
+   7,
+   "https://libres.uncg.edu/ir/uncg/f/C_Wahlheim_Remembering_2013.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "u",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/11394674/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "u",
+   9,
+   "https://larryjacoby.ca/images/jacoby%2C%20wahlheim%2C%20yonelinas%20%282013%29.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "u",
+   10,
+   "https://libres.uncg.edu/ir/uncg/f/C_Wahlheim_Remembering_2013.pdf",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "v",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/30810473/",
+   "30810473",
+   "first"
+  ],
+  [
+   "v",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/31944809/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "v",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/18605878/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "v",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/27648988/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "v",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/29781391/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "v",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/15641900/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "v",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/31999838/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "v",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/34242048/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "v",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/11713883/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "v",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/17694905/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "w",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/35389700/",
+   "35389700",
+   "first"
+  ],
+  [
+   "w",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/18605878/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "w",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/28671026/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "w",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/31944809/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "w",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/29781391/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "w",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/23815457/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "w",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/22640417/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "w",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/22161209/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "w",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/11713883/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "w",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/32043921/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "x",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/18063560/",
+   "18063560",
+   "repeat"
+  ],
+  [
+   "x",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/36878457/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "x",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/19494138/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "x",
+   4,
+   "https://pubmed.ncbi.nlm.nih.gov/18189005/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "x",
+   5,
+   "https://pubmed.ncbi.nlm.nih.gov/31494976/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "x",
+   6,
+   "https://pubmed.ncbi.nlm.nih.gov/16024258/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "x",
+   7,
+   "https://pubmed.ncbi.nlm.nih.gov/18444753/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "x",
+   8,
+   "https://pubmed.ncbi.nlm.nih.gov/23999403/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "x",
+   9,
+   "https://pubmed.ncbi.nlm.nih.gov/31811845/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "x",
+   10,
+   "https://pubmed.ncbi.nlm.nih.gov/34242048/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "y",
+   1,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321185/",
+   "correction",
+   "repeat"
+  ],
+  [
+   "y",
+   2,
+   "https://www.pnas.org/doi/pdf/10.1073/pnas.2618281123",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "y",
+   3,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321185/pdf/",
+   "correction",
+   "repeat"
+  ],
+  [
+   "y",
+   4,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10962951/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "y",
+   5,
+   "https://machinelifelab.org/library/pmc-pmc13321185",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "z",
+   1,
+   "https://arxiv.org/pdf/2503.09567",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "z",
+   2,
+   "https://arxiv.org/pdf/2503.09567",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "z",
+   3,
+   "https://arxiv.org/pdf/1606.08506",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "z",
+   4,
+   "https://arxiv.org/pdf/1812.03936",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   1,
+   "https://arxiv.org/abs/2404.12045",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   2,
+   "https://arxiv.org/abs/2605.31264",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   3,
+   "https://arxiv.org/abs/2610.19366",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   4,
+   "https://arxiv.org/abs/2608.23045",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   5,
+   "https://arxiv.org/abs/2412.12513",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   6,
+   "https://arxiv.org/abs/2603.28889",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   7,
+   "https://arxiv.org/abs/2609.27175",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   8,
+   "https://arxiv.org/abs/2511.10674",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   9,
+   "https://arxiv.org/abs/2611.00076",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aa",
+   10,
+   "https://arxiv.org/abs/2303.11366",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ab",
+   1,
+   "https://arxiv.org/abs/2609.34649",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ab",
+   2,
+   "https://arxiv.org/abs/2610.35089",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ab",
+   3,
+   "https://arxiv.org/abs/2610.41809",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ab",
+   4,
+   "https://arxiv.org/abs/2611.18856",
+   "2611.18856",
+   "first"
+  ],
+  [
+   "ab",
+   5,
+   "https://arxiv.org/abs/2612.27839",
+   "2612.27839",
+   "first"
+  ],
+  [
+   "ab",
+   6,
+   "https://arxiv.org/abs/2608.04003",
+   "2608.04003",
+   "first"
+  ],
+  [
+   "ab",
+   7,
+   "https://arxiv.org/abs/2605.08693",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ab",
+   8,
+   "https://arxiv.org/abs/2609.02170",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ab",
+   9,
+   "https://arxiv.org/abs/2609.30909",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ab",
+   10,
+   "https://arxiv.org/abs/2607.16621",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ac",
+   1,
+   "https://aclanthology.org/volumes/2026.realm-1/",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ac",
+   2,
+   "https://www.recohut.com/docs/concepts/recursive-self-improvement",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ac",
+   3,
+   "https://openreview.net/pdf/883b2b5c3ac94b0fb53ec7fc88c5bea0c59653f6.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ac",
+   4,
+   "https://huggingface.co/papers?q=retrying-till-success+behaviors",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ac",
+   5,
+   "https://huggingface.co/papers?q=self-revision+mechanism",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ac",
+   6,
+   "https://link.springer.com/article/10.1007/s10791-026-10743-4",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ac",
+   7,
+   "https://huggingface.co/papers?q=self-consistency+overhead",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ac",
+   8,
+   "https://pith.science/paper/2501.11425",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ac",
+   9,
+   "https://theseus-labs-rsi.github.io/research/2609.11873v1.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ac",
+   10,
+   "https://borowiecki.dev/pdf/2609.29144",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   1,
+   "https://www.sciencedirect.com/science/article/abs/pii/S0957417425045373",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   2,
+   "https://huggingface.co/papers?q=probability+of+improvement",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   3,
+   "https://huggingface.co/papers?q=correction+reasoning",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   4,
+   "https://huggingface.co/papers?q=revision+process",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   5,
+   "https://huggingface.co/papers?q=debate+method",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   6,
+   "https://academic.oup.com/jamia/advance-article/doi/10.1093/jamia/ocag179/8944177?searchresult=1",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   7,
+   "https://huggingface.co/papers?q=local+feedback+error",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   8,
+   "https://huggingface.co/papers?q=final+revision",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   9,
+   "https://huggingface.co/papers?q=disagreement+rate",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ad",
+   10,
+   "https://huggingface.co/papers?q=self-corrective+decision+process",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ae",
+   1,
+   "https://arxiv.org/pdf/math/0408222",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ae",
+   2,
+   "https://arxiv.org/pdf/1910.03166",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ae",
+   3,
+   "https://arxiv.org/pdf/0905.2974",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ae",
+   4,
+   "https://arxiv.org/pdf/2609.21217",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ae",
+   5,
+   "https://arxiv.org/pdf/2205.07532",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ae",
+   6,
+   "https://arxiv.org/pdf/cond-mat/0703233",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "af",
+   1,
+   "https://arxiv.org/pdf/2211.15068",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "af",
+   2,
+   "https://arxiv.org/pdf/2607.06786",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "af",
+   3,
+   "https://arxiv.org/pdf/2504.18839",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "af",
+   4,
+   "https://arxiv.org/pdf/2608.17596",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "af",
+   5,
+   "https://arxiv.org/pdf/2506.23260",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "af",
+   6,
+   "https://arxiv.org/pdf/2506.23844",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "af",
+   7,
+   "https://arxiv.org/pdf/2506.23844",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ah",
+   1,
+   "https://pubmed.ncbi.nlm.nih.gov/35389700/",
+   "35389700",
+   "repeat"
+  ],
+  [
+   "ah",
+   2,
+   "https://eprints.soton.ac.uk/468607/1/Aeshah_Alamri_PhD_thesis_final_copy_unsigned.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ah",
+   3,
+   "https://eric.ed.gov/?id=EJ1373473",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ah",
+   4,
+   "https://eprints.soton.ac.uk/468607/1/Aeshah_Alamri_PhD_thesis_final_copy_unsigned.pdf",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ah",
+   5,
+   "https://www.researchgate.net/publication/358924031_The_dark_side_of_corrective_feedback_Controlled_and_automatic_influences_of_retrieval_practice",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ah",
+   6,
+   "https://eprints.soton.ac.uk/468607/1/Aeshah_Alamri_PhD_thesis_final_copy_unsigned.pdf",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ah",
+   7,
+   "https://www.academia.edu/87946229/The_Dark_Side_of_Corrective_Feedback_Controlled_and_Automatic_Influences_of_Retrieval_Practice",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ah",
+   8,
+   "https://eprints.soton.ac.uk/468607/1/Aeshah_Alamri_PhD_thesis_final_copy_unsigned.pdf",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ah",
+   9,
+   "https://eprints.soton.ac.uk/468607/1/Aeshah_Alamri_PhD_thesis_final_copy_unsigned.pdf",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ah",
+   10,
+   "https://faculty.ksu.edu.sa/en/aealamri/publication/408433",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ai",
+   1,
+   "https://link.springer.com/content/pdf/10.3758%2Fs13423-011-0173-y.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ai",
+   2,
+   "https://static1.squarespace.com/static/5c8baca1e5f7d136349ea789/t/5e73abaec5e3c210ffa4c8f1/1584638894859/Butler2011_Article_TheHypercorrectionEffectPersis.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ai",
+   3,
+   "https://pubmed.ncbi.nlm.nih.gov/21989771/",
+   "21989771",
+   "repeat"
+  ],
+  [
+   "ai",
+   4,
+   "https://static1.squarespace.com/static/5c8baca1e5f7d136349ea789/t/5e73abaec5e3c210ffa4c8f1/1584638894859/Butler2011_Article_TheHypercorrectionEffectPersis.pdf",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ai",
+   5,
+   "https://static1.squarespace.com/static/5c8baca1e5f7d136349ea789/t/5e73abaec5e3c210ffa4c8f1/1584638894859/Butler2011_Article_TheHypercorrectionEffectPersis.pdf",
+   "not relied upon by this URL",
+   "repeat"
+  ],
+  [
+   "ai",
+   6,
+   "https://vetmed.tamu.edu/peer/wp-content/uploads/sites/72/2020/01/ADAPTED-RESEARCH-REPORT-Persistence_of_False_Memories.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ai",
+   7,
+   "https://www.lkfazio.com/pubs",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ai",
+   8,
+   "https://cdn.ymaws.com/www.psychonomic.org/resource/resmgr/Annual_Meeting/Past_and_Future_Meetings/2010/Abstracts10.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ai",
+   9,
+   "https://paperity.org/p/10256176/the-hypercorrection-effect-persists-over-a-week-but-high-confidence-errors-return",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "ai",
+   10,
+   "https://scholars.duke.edu/publication/736161",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   1,
+   "https://www.hesterlab.org/wp-content/uploads/publications/Cerebral-Cortex-2007-Hester.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   2,
+   "https://pubmed.ncbi.nlm.nih.gov/18063560/",
+   "18063560",
+   "repeat"
+  ],
+  [
+   "aj",
+   3,
+   "https://academic.oup.com/cercor/article-abstract/18/8/1933/286420",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   4,
+   "https://www.academia.edu/17442453/Human_Medial_Frontal_Cortex_Activity_Predicts_Learning_from_Errors",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   5,
+   "https://academic.oup.com/cercor/issue/18/8",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   6,
+   "https://orca.cardiff.ac.uk/id/eprint/31326/",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   7,
+   "https://www.hesterlab.org/wp-content/uploads/publications/Journal-of-Neuroscience-2009-Hester.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   8,
+   "https://openalex.org/W2098489499",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   9,
+   "https://www.jneurosci.org/content/jneuro/29/22/7158.full.pdf",
+   "not relied upon by this URL",
+   "first"
+  ],
+  [
+   "aj",
+   10,
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6666478/",
+   "not relied upon by this URL",
+   "repeat"
+  ]
+ ],
+ "reviewerQueries": [
+  "skill revision regression agent self-evolving skills behavioral tests old cases",
+  "counterfactual memory entries removal evaluation individual lessons",
+  "agent memory memory surgery ablation individual harmful rules",
+  "\"self-written\" memories memory repair agent errors counterevidence feedback future tasks overgeneralized",
+  "\"Forth-and-Back\" memory failures repair skill evaluation arxiv 2612"
+ ]
+}
