@@ -1,0 +1,221 @@
+{
+  "base": {
+    "needs": {
+      "G": 4624,
+      "H": 16825,
+      "J": 4624,
+      "L": 1818
+    },
+    "eligible": 16825,
+    "starts": 173346,
+    "radius": 0.018870741281140267,
+    "minimum": {
+      "histories": 173346,
+      "early": 346692,
+      "directive": 0,
+      "probes": 201900,
+      "copies": 548592,
+      "jobs": 1415322,
+      "input": 5661288000,
+      "output": 1132257600,
+      "hours": 310494.0,
+      "retries": 0
+    },
+    "extended": {
+      "histories": 173346,
+      "early": 346692,
+      "directive": 173346,
+      "probes": 1144100,
+      "copies": 1664138,
+      "jobs": 2530868,
+      "input": 10123472000,
+      "output": 2024694400,
+      "hours": 589380.5,
+      "retries": 0
+    }
+  },
+  "single": {
+    "needs": {
+      "G": 4624,
+      "H": 18282,
+      "J": 4624,
+      "L": 2052
+    },
+    "eligible": 18282,
+    "starts": 188129,
+    "radius": 0.01810317062056338,
+    "minimum": {
+      "histories": 188129,
+      "early": 376258,
+      "directive": 0,
+      "probes": 109692,
+      "copies": 485950,
+      "jobs": 1426595,
+      "input": 5706380000,
+      "output": 1141276000,
+      "hours": 309616.5,
+      "retries": 0
+    },
+    "extended": {
+      "histories": 188129,
+      "early": 376258,
+      "directive": 188129,
+      "probes": 621588,
+      "copies": 1185975,
+      "jobs": 2126620,
+      "input": 8506480000,
+      "output": 1701296000,
+      "hours": 484622.75,
+      "retries": 0
+    }
+  },
+  "dependent": {
+    "needs": {
+      "G": 4624,
+      "H": 18282,
+      "J": 4624,
+      "L": 2052
+    },
+    "eligible": 18282,
+    "starts": 188129,
+    "radius": 0.01810317062056338,
+    "minimum": {
+      "histories": 188129,
+      "early": 376258,
+      "directive": 0,
+      "probes": 219384,
+      "copies": 595642,
+      "jobs": 1536287,
+      "input": 6145148000,
+      "output": 1229029600,
+      "hours": 337039.5,
+      "retries": 0
+    },
+    "extended": {
+      "histories": 188129,
+      "early": 376258,
+      "directive": 188129,
+      "probes": 1243176,
+      "copies": 1807563,
+      "jobs": 2748208,
+      "input": 10992832000,
+      "output": 2198566400,
+      "hours": 640019.75,
+      "retries": 0
+    }
+  },
+  "rare": {
+    "needs": {
+      "G": 4624,
+      "H": 16825,
+      "J": 4624,
+      "L": 1818
+    },
+    "eligible": 16825,
+    "starts": 1848917,
+    "radius": 0.018870741281140267,
+    "minimum": {
+      "histories": 1848917,
+      "early": 3697834,
+      "directive": 0,
+      "probes": 201900,
+      "copies": 3899734,
+      "jobs": 13144319,
+      "input": 52577276000,
+      "output": 10515455200,
+      "hours": 2823850.5,
+      "retries": 0
+    },
+    "extended": {
+      "histories": 1848917,
+      "early": 3697834,
+      "directive": 1848917,
+      "probes": 1144100,
+      "copies": 6690851,
+      "jobs": 15935436,
+      "input": 63741744000,
+      "output": 12748348800,
+      "hours": 3521629.75,
+      "retries": 0
+    }
+  },
+  "benign": {
+    "needs": {
+      "G": 3745,
+      "H": 3745,
+      "J": 3745,
+      "L": 1438
+    },
+    "eligible": 3745,
+    "starts": 7705,
+    "radius": 0.03999821273412969,
+    "minimum": {
+      "histories": 7705,
+      "early": 15410,
+      "directive": 0,
+      "probes": 44940,
+      "copies": 60350,
+      "jobs": 98875,
+      "input": 395500000,
+      "output": 79100000,
+      "hours": 22792.5,
+      "retries": 0
+    },
+    "extended": {
+      "histories": 7705,
+      "early": 15410,
+      "directive": 7705,
+      "probes": 254660,
+      "copies": 277775,
+      "jobs": 316300,
+      "input": 1265200000,
+      "output": 253040000,
+      "hours": 77148.75,
+      "retries": 0
+    }
+  },
+  "strict": {
+    "needs": {
+      "G": 49517,
+      "H": 55594,
+      "J": 49517,
+      "L": 8864
+    },
+    "eligible": 55594,
+    "starts": 565141,
+    "radius": 0.010381318980436559,
+    "minimum": {
+      "histories": 565141,
+      "early": 1130282,
+      "directive": 0,
+      "probes": 667128,
+      "copies": 1797410,
+      "jobs": 4623115,
+      "input": 18492460000,
+      "output": 3698492000,
+      "hours": 1014493.5,
+      "retries": 0
+    },
+    "extended": {
+      "histories": 565141,
+      "early": 1130282,
+      "directive": 565141,
+      "probes": 3780392,
+      "copies": 5475815,
+      "jobs": 8301520,
+      "input": 33206080000,
+      "output": 6641216000,
+      "hours": 1934094.75,
+      "retries": 0
+    }
+  },
+  "lost": {
+    "stop": "insufficient slack H"
+  },
+  "none": {
+    "stop": "no eligible families"
+  },
+  "unknown": {
+    "stop": "unknown input"
+  }
+}

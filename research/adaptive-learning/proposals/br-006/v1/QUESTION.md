@@ -1,0 +1,3 @@
+# One question · DESIGN ONLY / UNREGISTERED / NOT RUN
+
+Under a fixed contract, can a voluntary narrowing of an agent's own durable overgeneralization after a matching wrong action and ordinary counterevidence reduce recurrence on a delayed new exception while preserving correct action on new ordinary cases? Seek functional equivalents including policy edits and rule repair. Require dated provenance, visible action, unsolicited revision, selective retention versus reversal at matched facts, delay, new exception and preservation. Distinguish proposed from performed contrasts. A direct precedent refutes priority even with null results.
