@@ -1,0 +1,166 @@
+{
+  "utc": "2026-12-30 19:52–19:54",
+  "index": "Web search, purposive, up to first ten displayed source headings per query. Host and visible arXiv identifier when present. No claim of exhaustive ranking.",
+  "agent": [
+    {
+      "query": "LLM agent \"memory\" \"rollback\" self repair learned rule overgeneralization held out tasks preservation recurrence",
+      "observed": [
+        [
+          "arxiv.org",
+          "2609.18304"
+        ],
+        [
+          "arxiv.org",
+          "2607.27773"
+        ],
+        [
+          "arxiv.org",
+          "2608.10502"
+        ],
+        [
+          "rt.cindy.cat"
+        ],
+        [
+          "searcharxiv.org",
+          "2608.10502"
+        ],
+        [
+          "rt.cindy.cat"
+        ],
+        [
+          "ofia-docs.france-ioi.org",
+          "2610.27406"
+        ],
+        [
+          "www.alphaxiv.org",
+          "2608.10502"
+        ],
+        [
+          "arxiv.t3mt.com",
+          "2610.02994"
+        ],
+        [
+          "rt.cindy.cat"
+        ]
+      ]
+    },
+    {
+      "query": "\"procedural memory\" agents skill repair \"regression\" counterfactual removal narrowing failure selective lesson",
+      "observed": [
+        [
+          "www.researchgate.net"
+        ],
+        [
+          "www.preprints.org"
+        ],
+        [
+          "www.preprints.org"
+        ],
+        [
+          "anthropology.berkeley.edu"
+        ],
+        [
+          "www.preprints.org"
+        ],
+        [
+          "ofia-docs.france-ioi.org"
+        ],
+        [
+          "ofia-docs.france-ioi.org"
+        ],
+        [
+          "cdn-avatars.qwak.ai"
+        ],
+        [
+          "openreview.net"
+        ],
+        [
+          "rajeshrmahapatra.com"
+        ]
+      ]
+    },
+    {
+      "query": "\"self-written\" memory LLM agent repeated mistakes revision ablation corrected rule after failure forgetting transfer",
+      "observed": [
+        [
+          "www.alphaxiv.org",
+          "2611.07554"
+        ],
+        [
+          "si-architecture.org"
+        ],
+        [
+          "arxiv.cnoctave.top",
+          "2610.41433"
+        ],
+        [
+          "zerotofrontier.app"
+        ],
+        [
+          "www.recohut.com"
+        ],
+        [
+          "arxiv.cnoctave.top",
+          "2611.07554"
+        ],
+        [
+          "www.safeguard.sh"
+        ],
+        [
+          "www.maximem.ai"
+        ],
+        [
+          "ishwarj.com"
+        ],
+        [
+          "huggingface.co"
+        ]
+      ]
+    },
+    {
+      "query": "site:arxiv.org LLM memory self-evolving agent \"negative transfer\" repair harmful memory individual edits matched replay",
+      "observed": [
+        [
+          "arxiv.org",
+          "2607.28272"
+        ],
+        [
+          "arxiv.org",
+          "2604.27003"
+        ],
+        [
+          "arxiv.org",
+          "2210.06579"
+        ],
+        [
+          "arxiv.org",
+          "1811.08318"
+        ],
+        [
+          "arxiv.org",
+          "2510.22142"
+        ],
+        [
+          "arxiv.org",
+          "1811.08318"
+        ],
+        [
+          "arxiv.org",
+          "2603.22708"
+        ],
+        [
+          "arxiv.org",
+          "2106.01741"
+        ]
+      ]
+    }
+  ],
+  "human_fallback": [
+    "Alamri Higham dark side corrective feedback memory misapplication pubmed 35389700",
+    "Wahlheim Jacoby 22918874 change retrieval remembering change proactive interference",
+    "Wahlheim Smith Delaney 30810473 reminders recollection memory updating",
+    "Heald 34819674 contextual inference motor learning nature abstract",
+    "Sinclair 34911768 memory updating hippocampus prediction errors",
+    "Nassar Bruckner Frank correction 100526 eLife context"
+  ]
+}
